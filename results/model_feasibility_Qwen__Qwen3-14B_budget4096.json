@@ -1,0 +1,94 @@
+{
+  "purpose": "model feasibility only; not a performance measurement",
+  "dataset_revision": "71e854248c3af4f12ad04abfb85848a0d648ae9e",
+  "model_id": "Qwen/Qwen3-14B",
+  "model_revision_arg": null,
+  "model_resolved_sha": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+  "quantization": "4bit",
+  "article_token_budget": 4096,
+  "max_new_tokens": 64,
+  "articles_per_language": 1,
+  "environment": {
+    "torch": "2.14.0+cu130",
+    "transformers": "5.17.0",
+    "cuda_before_load": {
+      "cuda_available": true,
+      "device": "NVIDIA GeForce RTX 5060 Ti",
+      "memory_free_mib": 15174.0,
+      "memory_total_mib": 16310.6,
+      "memory_allocated_mib": 0.0,
+      "memory_reserved_mib": 0.0
+    },
+    "cuda_after_load": {
+      "cuda_available": true,
+      "device": "NVIDIA GeForce RTX 5060 Ti",
+      "memory_free_mib": 4880.0,
+      "memory_total_mib": 16310.6,
+      "memory_allocated_mib": 10093.0,
+      "memory_reserved_mib": 10268.0
+    }
+  },
+  "records": [
+    {
+      "language": "bo",
+      "article_id": "81556",
+      "raw_article_tokens": 1196,
+      "article_token_budget": 4096,
+      "clipped": false,
+      "actual_prompt_tokens": 1230,
+      "generated_tokens": 64,
+      "seconds": 6.398,
+      "tokens_per_second": 10.003,
+      "cuda_after_generate": {
+        "cuda_available": true,
+        "device": "NVIDIA GeForce RTX 5060 Ti",
+        "memory_free_mib": 4306.0,
+        "memory_total_mib": 16310.6,
+        "memory_allocated_mib": 10125.1,
+        "memory_reserved_mib": 10830.0
+      },
+      "prediction_preview": "འཛམགླིང་གི་རིམས་ནད་བྱུང་བའི་ནད་པ་གྲངས་གསར་པ་གཞི་ག�"
+    },
+    {
+      "language": "mn",
+      "article_id": "15957",
+      "raw_article_tokens": 4103,
+      "article_token_budget": 4096,
+      "clipped": true,
+      "actual_prompt_tokens": 4130,
+      "generated_tokens": 64,
+      "seconds": 7.612,
+      "tokens_per_second": 8.408,
+      "cuda_after_generate": {
+        "cuda_available": true,
+        "device": "NVIDIA GeForce RTX 5060 Ti",
+        "memory_free_mib": 3066.0,
+        "memory_total_mib": 16310.6,
+        "memory_allocated_mib": 10125.1,
+        "memory_reserved_mib": 11796.0
+      },
+      "prediction_preview": "ᠮᠣᠩᠭᠤᠯ ᠤᠨ ᠪᠠᠷᠠᠭᠤᠨ ᠮᠣᠩᠭᠤᠯ ᠤᠨ ᠤᠳᠤ ᠦᠶ᠎ᠡ ᠶᠢᠨ ᠦᠷ᠎ᠡ"
+    },
+    {
+      "language": "ug",
+      "article_id": "47886",
+      "raw_article_tokens": 2608,
+      "article_token_budget": 4096,
+      "clipped": false,
+      "actual_prompt_tokens": 2642,
+      "generated_tokens": 60,
+      "seconds": 6.134,
+      "tokens_per_second": 9.782,
+      "cuda_after_generate": {
+        "cuda_available": true,
+        "device": "NVIDIA GeForce RTX 5060 Ti",
+        "memory_free_mib": 3066.0,
+        "memory_total_mib": 16310.6,
+        "memory_allocated_mib": 10125.1,
+        "memory_reserved_mib": 11796.0
+      },
+      "prediction_preview": "شىنجاڭ دۆلەت كارخانىلىرى ئىسلاھاتى ئۈچ يىللىق ھەرىكىتى A دەرىجىلىك بولۇپ باھالاندى"
+    }
+  ],
+  "load_seconds": 44.365
+}

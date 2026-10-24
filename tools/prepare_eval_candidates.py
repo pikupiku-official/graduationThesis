@@ -11,10 +11,15 @@ import unicodedata
 from collections import Counter
 from pathlib import Path
 
+from transformers import AutoTokenizer
+
 
 REVISION = "71e854248c3af4f12ad04abfb85848a0d648ae9e"
 LANGUAGES = ("bo", "mn", "ug")
 N_PER_LANGUAGE = 200
+TOKENIZER_MODEL = "Qwen/Qwen3-8B"
+TOKENIZER_REVISION = "b968826d9c46dd6066d109eabc6255188de91218"
+MAX_CONTENT_TOKENS = 8192
 
 
 def normalized_hash(value):
@@ -32,12 +37,19 @@ def main():
     dev = json.loads((workspace / "experiments/cmhg_dev_ids.json").read_text(encoding="utf-8"))
     if dev["revision"] != REVISION:
         raise ValueError("Dataset revision mismatch")
+    tokenizer = AutoTokenizer.from_pretrained(TOKENIZER_MODEL, revision=TOKENIZER_REVISION)
     report = {
-        "status": "candidate only; do not use before near-duplicate and domain review",
+        "status": "candidate only; do not use before near-duplicate and source-domain review",
         "dataset_id": "KEVVVV/CMHG",
         "dataset_revision": REVISION,
-        "selection_rule": "200 lowest SHA-256 of cmhg-eval-v1|language|normalized-content-hash, after exclusions",
+        "selection_rule": "200 lowest SHA-256 of cmhg-eval-v1|language|normalized-content-hash, after exclusions including content token limit",
         "score_rule": "average_score > 4; score exactly 4 is excluded to follow the paper's stated boundary",
+        "token_limit_rule": {
+            "field": "content",
+            "max_content_tokens": MAX_CONTENT_TOKENS,
+            "tokenizer_model": TOKENIZER_MODEL,
+            "tokenizer_revision": TOKENIZER_REVISION,
+        },
         "languages": {},
     }
     for language in LANGUAGES:
@@ -76,11 +88,15 @@ def main():
             if article_id in dev_ids or content_hash in dev_contents:
                 excluded["development_id_or_content"] += 1
                 continue
+            content_tokens = len(tokenizer.encode(content, add_special_tokens=False))
+            if content_tokens > MAX_CONTENT_TOKENS:
+                excluded["content_tokens_over_8192"] += 1
+                continue
             rank = hashlib.sha256(
                 f"cmhg-eval-v1|{language}|{content_hash}".encode("ascii")
             ).hexdigest()
             candidate = {"id": article_id, "normalized_content_sha256": content_hash,
-                         "average_score": score, "rank": rank}
+                         "average_score": score, "content_tokens": content_tokens, "rank": rank}
             if content_hash in eligible:
                 excluded["duplicate_content_within_high_score"] += 1
                 if (rank, article_id) < (eligible[content_hash]["rank"], eligible[content_hash]["id"]):
