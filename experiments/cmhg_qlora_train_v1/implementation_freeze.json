@@ -1,0 +1,22 @@
+{
+  "config_id": "cmhg_qlora_train_v1",
+  "design_freeze_sha256": "c2f1ac1a112e8141f2b8780c0f0620c038ffb124674b18e661705cf1dd68a18c",
+  "test_evidence_sha256": "9ba819c1adbd1c7281b594c17b1158e1724e5a35bd4d6867560b1ae58c557efd",
+  "checkpoint_every_optimizer_updates": 10,
+  "checkpoint_rule": "every ten updates and each validated epoch boundary; save only after complete accumulation windows",
+  "retention": "keep every committed checkpoint and unfinished staging directory; no pruning",
+  "rng": "torch CPU/CUDA and Python global; sampler uses separate deterministic language/epoch RNGs",
+  "order_sha256": {
+    "0": "921e428cc90b88d512a6a4b9d4854cde84c2925bcbd025e1d258cad6f168eb98",
+    "1": "8a2fbfbd9f11f97b67036d1e310e11307de685a6bdbc15792670d5294643aca6"
+  },
+  "code_sha256": {
+    "tools/run_cmhg_qlora_train.py": "9746b54ff0da407a671b8a11ca01cafdc6a527c67bbfa9bbe4b6c4cc7b8c9fb9",
+    "tools/cmhg_qlora_training.py": "57a5d717a56942aeb3e3044e26bb24b95e65e9a1f9a5cb6842eaff39cc5c728d",
+    "tools/test_cmhg_qlora_training.py": "7f65b9e9ed2d9c9f687fa38c5b1ee2e8063b904fcd52d7b47954acb7748af7e3",
+    "tools/cmhg_qlora_runtime.py": "126de73cb9cdd594d6a79475c421abd51874a58936a479b47259ad449ad5674d",
+    "tools/probe_cmhg_qlora_resource.py": "4f4d5bf366a217b8b6511b713a2e7286fdd270556863b7db8a40d14a8df28bba",
+    "tools/cmhg_main_common.py": "f348bfb1ea5a44efa07ea6c3e04b75d07765649ab28ad03c45f1c6924b2a4a5b",
+    "tools/run_cmhg_main.py": "0236ab9be6a109b88fc88348ed0a28cf0c0d7e1b384a325a9b576fae31a7201d"
+  }
+}

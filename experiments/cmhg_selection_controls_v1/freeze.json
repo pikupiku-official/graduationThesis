@@ -1,0 +1,29 @@
+{
+  "config_id": "cmhg_selection_controls_v1",
+  "frozen_at_utc": "2026-12-02T10:34:42.311734+00:00",
+  "files": {
+    "protocol.json": "e254c706c460b8828631de1ded278f5a9afa0d5910041a11423b50beffa90df2"
+  },
+  "sources": {
+    "base_freeze_sha256": "da9f33dfcca420403a17574f3c448567332bb35d15dcf2653856602ee394476a",
+    "base_selection_sha256": "2f9980166852fb79e2cd4b24ec7d3b09e71488a829fa32de2aa65d987bc6eed1",
+    "base_completion_sha256": "8e7553a42a07ab4285c9b53e83c0e5d904f01064711acec2f0887df39d5bcd03",
+    "base_generation_config_sha256": "9f4e0117ff1a8f13f52f96c20f5907dec0c6361d4fba5804483e301143306512",
+    "base_run_identity": "4cef9cdaf52c5d718cd8408af346c316a84156d190ad3807c57bb6c655566dd2",
+    "base_frozen_files": {
+      "protocol.json": "5d5895bad9436ba893d420602b9ceb9871f54d53d377f9e23242caf2c978086a",
+      "cohort.json": "3200748c0747581f15f77ca501c5cec9f885ccad6c5749e8d527918e463a3454",
+      "selection.json": "c688327f6398b1f113948fa6ff553213faa87908df7d4f3482abcdb28f7cd59e",
+      "audit.json": "6bc7d6e685af2e41e6876018dc32c0d1d4fa8afda753cadf1e455c031633987d"
+    }
+  },
+  "code_sha256": {
+    "tools/cmhg_selection_controls.py": "a7c923c34094e1a20b869f2179152a012c0cf08b3ce58e6ceaebc492187acdb0",
+    "tools/prepare_cmhg_selection_controls.py": "fa07d187ffb11f6d82007effe44591420ae959f86f35ec989eac9f8bc2968b6b",
+    "tools/run_cmhg_main.py": "0236ab9be6a109b88fc88348ed0a28cf0c0d7e1b384a325a9b576fae31a7201d",
+    "tools/cmhg_main_common.py": "f348bfb1ea5a44efa07ea6c3e04b75d07765649ab28ad03c45f1c6924b2a4a5b"
+  },
+  "n_articles": 1500,
+  "new_predictions": 10500,
+  "reused_predictions": 1500
+}

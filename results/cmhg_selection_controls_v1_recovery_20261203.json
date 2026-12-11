@@ -1,0 +1,33 @@
+{
+  "config_id": "cmhg_selection_controls_v1",
+  "recorded_at_utc": "2026-12-03T04:24:46.461582+00:00",
+  "run_identity": "08abb28ed7a1afe265c19ce23a239bd06c6787887a73129c9b30918d6de18b8e",
+  "interruption": {
+    "last_successful_progress_at_utc": "2026-12-02T16:40:34.106424+00:00",
+    "cause": "PermissionError WinError 5 replacing progress.tmp with progress.json after prediction fsync",
+    "saved_predictions": 9008,
+    "displayed_predictions": 9007
+  },
+  "recovery": {
+    "recorded_at_utc": "2026-12-03T04:22:53.458125+00:00",
+    "run_identity": "08abb28ed7a1afe265c19ce23a239bd06c6787887a73129c9b30918d6de18b8e",
+    "validated_predictions_before_resume": 9008,
+    "prediction_bytes_before_resume": 9033934,
+    "prediction_prefix_sha256": "90454503228f0e6fbbf570ecce7dfb59a58bf6487155bdb500dfa9f284727877",
+    "frozen_code_sha256": {
+      "tools/run_cmhg_selection_controls.py": "44edfa65e0bf66fddd476c7fa3d81f832c1d8b92167d70816018f9bced56c172",
+      "tools/cmhg_selection_controls.py": "a7c923c34094e1a20b869f2179152a012c0cf08b3ce58e6ceaebc492187acdb0",
+      "tools/cmhg_main_common.py": "f348bfb1ea5a44efa07ea6c3e04b75d07765649ab28ad03c45f1c6924b2a4a5b",
+      "tools/run_cmhg_main.py": "0236ab9be6a109b88fc88348ed0a28cf0c0d7e1b384a325a9b576fae31a7201d"
+    },
+    "launcher_sha256": "ebcb305d71ed25f35a2e264a5dede1c0909daa4dce1086d50dd1fda6e1f4e2fa",
+    "workaround": "retry only progress.tmp -> progress.json PermissionError; after 8 failures defer that display update",
+    "inference_parameters_changed": false
+  },
+  "current_saved_predictions": 9008,
+  "original_prediction_prefix_preserved": true,
+  "recovery_tests_passed": 4,
+  "selection_control_tests_passed": 7,
+  "status": "resume launched; saved-row count is a time-stamped snapshot, final result unconfirmed",
+  "source_recovery_record_sha256": "163c03dbb631775439c805cca1a4048e504e9e10f02d6ecc778a3de4944109ec"
+}

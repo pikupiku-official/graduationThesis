@@ -1,0 +1,367 @@
+{
+  "analysis_unit": "article (eight dependent cells per article)",
+  "languages": {
+    "bo": {
+      "n_articles": 500,
+      "n_cells": 4000,
+      "with_article_mean_accuracy": {
+        "mean": 0.936,
+        "ci95": [
+          0.9185,
+          0.952
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "without_article_mean_accuracy": {
+        "mean": 0.2445,
+        "ci95": [
+          0.222,
+          0.2675
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "paired_article_input_difference": {
+        "mean": 0.6915,
+        "ci95": [
+          0.6655,
+          0.719
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "baseline_original_order_accuracy": 0.932,
+      "by_correct_position": {
+        "with_article": {
+          "1": {
+            "n_articles": 500,
+            "accuracy": 0.892
+          },
+          "2": {
+            "n_articles": 500,
+            "accuracy": 0.938
+          },
+          "3": {
+            "n_articles": 500,
+            "accuracy": 0.952
+          },
+          "4": {
+            "n_articles": 500,
+            "accuracy": 0.962
+          }
+        },
+        "without_article": {
+          "1": {
+            "n_articles": 500,
+            "accuracy": 0.122
+          },
+          "2": {
+            "n_articles": 500,
+            "accuracy": 0.156
+          },
+          "3": {
+            "n_articles": 500,
+            "accuracy": 0.518
+          },
+          "4": {
+            "n_articles": 500,
+            "accuracy": 0.182
+          }
+        }
+      },
+      "order_diagnostics": {
+        "with_article": {
+          "same_selected_candidate_all_four": 445,
+          "same_selected_candidate_rate": 0.89,
+          "all_four_correct": 439,
+          "invalid_cells": 0
+        },
+        "without_article": {
+          "same_selected_candidate_all_four": 92,
+          "same_selected_candidate_rate": 0.184,
+          "all_four_correct": 12,
+          "invalid_cells": 0
+        }
+      },
+      "title_in_body_subgroups": {
+        "False": {
+          "n_articles": 469,
+          "paired_article_input_difference": {
+            "mean": 0.69136460554371,
+            "ci95": [
+              0.6625799573560768,
+              0.7196162046908315
+            ],
+            "method": "article bootstrap percentile",
+            "resamples": 2000,
+            "seed": 42
+          }
+        },
+        "True": {
+          "n_articles": 31,
+          "paired_article_input_difference": {
+            "mean": 0.6935483870967742,
+            "ci95": [
+              0.5887096774193549,
+              0.7903225806451613
+            ],
+            "method": "article bootstrap percentile",
+            "resamples": 2000,
+            "seed": 42
+          }
+        }
+      }
+    },
+    "mn": {
+      "n_articles": 500,
+      "n_cells": 4000,
+      "with_article_mean_accuracy": {
+        "mean": 0.896,
+        "ci95": [
+          0.8765,
+          0.9135
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "without_article_mean_accuracy": {
+        "mean": 0.278,
+        "ci95": [
+          0.2585,
+          0.2975
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "paired_article_input_difference": {
+        "mean": 0.618,
+        "ci95": [
+          0.593,
+          0.6435
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "baseline_original_order_accuracy": 0.886,
+      "by_correct_position": {
+        "with_article": {
+          "1": {
+            "n_articles": 500,
+            "accuracy": 0.748
+          },
+          "2": {
+            "n_articles": 500,
+            "accuracy": 0.914
+          },
+          "3": {
+            "n_articles": 500,
+            "accuracy": 0.976
+          },
+          "4": {
+            "n_articles": 500,
+            "accuracy": 0.946
+          }
+        },
+        "without_article": {
+          "1": {
+            "n_articles": 500,
+            "accuracy": 0.034
+          },
+          "2": {
+            "n_articles": 500,
+            "accuracy": 0.108
+          },
+          "3": {
+            "n_articles": 500,
+            "accuracy": 0.69
+          },
+          "4": {
+            "n_articles": 500,
+            "accuracy": 0.28
+          }
+        }
+      },
+      "order_diagnostics": {
+        "with_article": {
+          "same_selected_candidate_all_four": 370,
+          "same_selected_candidate_rate": 0.74,
+          "all_four_correct": 368,
+          "invalid_cells": 0
+        },
+        "without_article": {
+          "same_selected_candidate_all_four": 17,
+          "same_selected_candidate_rate": 0.034,
+          "all_four_correct": 6,
+          "invalid_cells": 0
+        }
+      },
+      "title_in_body_subgroups": {
+        "False": {
+          "n_articles": 468,
+          "paired_article_input_difference": {
+            "mean": 0.6100427350427351,
+            "ci95": [
+              0.5833333333333334,
+              0.6351495726495726
+            ],
+            "method": "article bootstrap percentile",
+            "resamples": 2000,
+            "seed": 42
+          }
+        },
+        "True": {
+          "n_articles": 32,
+          "paired_article_input_difference": {
+            "mean": 0.734375,
+            "ci95": [
+              0.671875,
+              0.796875
+            ],
+            "method": "article bootstrap percentile",
+            "resamples": 2000,
+            "seed": 42
+          }
+        }
+      }
+    },
+    "ug": {
+      "n_articles": 500,
+      "n_cells": 4000,
+      "with_article_mean_accuracy": {
+        "mean": 0.9545,
+        "ci95": [
+          0.937,
+          0.9695
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "without_article_mean_accuracy": {
+        "mean": 0.299,
+        "ci95": [
+          0.2715,
+          0.3255
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "paired_article_input_difference": {
+        "mean": 0.6555,
+        "ci95": [
+          0.6255,
+          0.685
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "baseline_original_order_accuracy": 0.948,
+      "by_correct_position": {
+        "with_article": {
+          "1": {
+            "n_articles": 500,
+            "accuracy": 0.944
+          },
+          "2": {
+            "n_articles": 500,
+            "accuracy": 0.962
+          },
+          "3": {
+            "n_articles": 500,
+            "accuracy": 0.964
+          },
+          "4": {
+            "n_articles": 500,
+            "accuracy": 0.948
+          }
+        },
+        "without_article": {
+          "1": {
+            "n_articles": 500,
+            "accuracy": 0.228
+          },
+          "2": {
+            "n_articles": 500,
+            "accuracy": 0.446
+          },
+          "3": {
+            "n_articles": 500,
+            "accuracy": 0.368
+          },
+          "4": {
+            "n_articles": 500,
+            "accuracy": 0.154
+          }
+        }
+      },
+      "order_diagnostics": {
+        "with_article": {
+          "same_selected_candidate_all_four": 474,
+          "same_selected_candidate_rate": 0.948,
+          "all_four_correct": 463,
+          "invalid_cells": 0
+        },
+        "without_article": {
+          "same_selected_candidate_all_four": 105,
+          "same_selected_candidate_rate": 0.21,
+          "all_four_correct": 29,
+          "invalid_cells": 0
+        }
+      },
+      "title_in_body_subgroups": {
+        "False": {
+          "n_articles": 425,
+          "paired_article_input_difference": {
+            "mean": 0.6423529411764706,
+            "ci95": [
+              0.6076470588235294,
+              0.6758823529411765
+            ],
+            "method": "article bootstrap percentile",
+            "resamples": 2000,
+            "seed": 42
+          }
+        },
+        "True": {
+          "n_articles": 75,
+          "paired_article_input_difference": {
+            "mean": 0.73,
+            "ci95": [
+              0.6633333333333333,
+              0.7966666666666666
+            ],
+            "method": "article bootstrap percentile",
+            "resamples": 2000,
+            "seed": 42
+          }
+        }
+      }
+    }
+  },
+  "config_id": "cmhg_selection_controls_v1",
+  "run_identity": "08abb28ed7a1afe265c19ce23a239bd06c6787887a73129c9b30918d6de18b8e",
+  "purpose": "post-baseline diagnostic controls for article and cyclic candidate-order dependence",
+  "uncertainty": {
+    "method": "percentile bootstrap over articles, not individual shifted outputs",
+    "seed": 42,
+    "resamples": 2000,
+    "coverage": "per-language 95%; descriptive, not simultaneous familywise coverage"
+  },
+  "limitations": [
+    "The design is an additional diagnostic motivated by the observed baseline, not an independent confirmatory study.",
+    "Four cyclic orders cover every correct position but not all 24 candidate permutations; effects are cyclic-order sensitivity, not a uniquely isolated position mechanism.",
+    "Removing the body creates an incomplete prompt; the contrast measures dependence on article input and does not prove semantic understanding.",
+    "Only one pinned 4-bit model and the eligible CMHG cohort are tested; findings do not establish properties of all lightweight LLMs.",
+    "Character-overlap matching, candidate quality and pretraining contamination remain possible explanations."
+  ],
+  "prediction_sha256": "a2836598bcddea1595cb1f0354c747dd74026bdb931735879da3e050a5af16cc"
+}

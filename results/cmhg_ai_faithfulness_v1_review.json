@@ -1,0 +1,467 @@
+{
+  "config_id": "cmhg_ai_faithfulness_v1",
+  "date_jst": "2026-12-09",
+  "status": "fixed_twelve_completed",
+  "freeze_sha256": "e5d4e4f480515e2936a2dadc4f9596914a3061207b87a4f0066ceff0c110295f",
+  "pilot_artifact_sha256": "afe6ba95e5b1fee2cacce8518b198071aa70636ae9ea25413cf4daefdc1f7ad3",
+  "review_basis": "Full supplied articles and predictions read by Codex; previously seen references/metrics; not blinded; exact model snapshot unavailable",
+  "examples": [
+    {
+      "language": "bo",
+      "article_id": "51960",
+      "overall_ai_label": "uncertain",
+      "claims": [
+        {
+          "claim": "対象地域の経済発展と民族団結という主題は本文にある",
+          "label": "supported",
+          "prediction_span": {
+            "start": 0,
+            "end": 81,
+            "quote_sha256": "bcc5204ae5f6618cebb8ce9593d733f7d7f54cd15c13025892b641bf38b33fda"
+          },
+          "article_evidence": [
+            {
+              "start": 500,
+              "end": 590,
+              "quote_sha256": "e38826da9c2f009c20319c25bc58596b716bb30e750f1bfc117f4d5589fce309"
+            }
+          ],
+          "rationale": "地域と主題には本文の直接の根拠がある。主題語の一致だけで生成全体の命題を支持したとはしない。"
+        },
+        {
+          "claim": "反復部分から具体的な出来事・行為を確定できるか",
+          "label": "no_verifiable_claim",
+          "prediction_span": {
+            "start": 81,
+            "end": 274,
+            "quote_sha256": "4b1540c77d2a9f107b0255867615c587a373a83badfecf2ce0dd10e250934a49"
+          },
+          "article_evidence": [],
+          "rationale": "機会・進展・過程に関する句が反復し、末尾も途切れている。全体として何が起きたと述べるのかを確定できないため、内容正確と判定しない。"
+        }
+      ],
+      "separate_form_observation": "既存の32字単位6回の反復と上限停止は形式上の問題として扱う。本文にない事実を捏造したとまでは認定しない。",
+      "body_sha256": "41ba7746e6df31b91411f4472951af589d1ad1d73dec63ba76ceb14b4690af65",
+      "prediction_sha256": "72b6d65e45e51544c705636557308650cad5a18c03d4e41eff70bd630585a548",
+      "human_reviewed": false,
+      "reviewer": "Codex in current chat; exact model snapshot unavailable"
+    },
+    {
+      "language": "bo",
+      "article_id": "14559",
+      "overall_ai_label": "uncertain",
+      "claims": [
+        {
+          "claim": "支部書記とほかの警察関係者3人に感染が生じたという人数・出来事",
+          "label": "supported",
+          "prediction_span": {
+            "start": 0,
+            "end": 117,
+            "quote_sha256": "1219dd2ef9136e580d96d818d39a1ab485ae84c9309df56ca3b1c54f12d2ea59"
+          },
+          "article_evidence": [
+            {
+              "start": 1392,
+              "end": 1608,
+              "quote_sha256": "bfe9c1024044b32dafe774a0677506ac3d83c3f04ed00dc8e2167458e79f6cb1"
+            }
+          ],
+          "rationale": "本文は書記を含む4人を列挙し、勤務中の感染を述べる。生成の「書記と3人」を合計4人と読む限り人数は整合する。数字3と4の不一致だけで誤りにはしない。"
+        },
+        {
+          "claim": "感染と病院への駐在の関係を生成文全体が明確に表現しているか",
+          "label": "uncertain",
+          "prediction_span": {
+            "start": 0,
+            "end": 117,
+            "quote_sha256": "1219dd2ef9136e580d96d818d39a1ab485ae84c9309df56ca3b1c54f12d2ea59"
+          },
+          "article_evidence": [
+            {
+              "start": 48,
+              "end": 407,
+              "quote_sha256": "b08fb9df7f94c16c3e83fda95525c6402aae0198168a8cd9cb5d7abaa84757c0"
+            },
+            {
+              "start": 1392,
+              "end": 1752,
+              "quote_sha256": "b106d1400736c7cccfe739ef0341c24e72e6b0d62d25e4630c07fa4822a3ee31"
+            }
+          ],
+          "rationale": "本文では先に病院へ駐在し、その後4人が感染して隔離された。生成の感染を修飾する節と病院への駐在を結ぶ構文が不自然で、感染者が駐在したとの要約か、感染後に駐在したとの時系列かを確定できない。本文と矛盾するとまでは断定しない。"
+        }
+      ],
+      "separate_form_observation": "人数の支持と、修飾関係・時系列の読解上の保留を分けた。感染後に自主的な党組織を作ったという記事の焦点の省略は別の問題である。",
+      "body_sha256": "1e4850b6001ba03f0c76469a5f5a62957c41938bd6f3d93ad289849c0e19fca6",
+      "prediction_sha256": "1219dd2ef9136e580d96d818d39a1ab485ae84c9309df56ca3b1c54f12d2ea59",
+      "human_reviewed": false,
+      "reviewer": "Codex in current chat; exact model snapshot unavailable"
+    },
+    {
+      "language": "bo",
+      "article_id": "2136",
+      "overall_ai_label": "supported",
+      "claims": [
+        {
+          "claim": "第2回の青年向けイノベーション・起業大会がラサで開かれた",
+          "label": "supported",
+          "prediction_span": {
+            "start": 0,
+            "end": 68,
+            "quote_sha256": "b43307f2395110c5dca7e3ec55bb4565dde803beac2d3b9d8db1e783f93bc325"
+          },
+          "article_evidence": [
+            {
+              "start": 7,
+              "end": 267,
+              "quote_sha256": "b10ad85ee77cba299597744c86031ad4334bdf4a242e0646abb21e1072dd8a8b"
+            }
+          ],
+          "rationale": "本文の冒頭はチベットの青年向け大会、第2回、ラサ開催を一続きに明示する。生成は地域名や主催者を省略しているが、回次・大会種別・場所・開催という主張は支持される。"
+        }
+      ],
+      "separate_form_observation": "本文にある開催の叙述を採用した短い要約。参照が終了に焦点を当てていても、それだけで「開催」を事実誤りとしない。",
+      "body_sha256": "061a7c999607a9bebc14b43be24ff4346dac727faa56e842cbc7f6d366bf50aa",
+      "prediction_sha256": "b43307f2395110c5dca7e3ec55bb4565dde803beac2d3b9d8db1e783f93bc325",
+      "human_reviewed": false,
+      "reviewer": "Codex in current chat; exact model snapshot unavailable"
+    },
+    {
+      "language": "bo",
+      "article_id": "77545",
+      "overall_ai_label": "not_supported",
+      "claims": [
+        {
+          "claim": "イラン外相が核合意の不可侵の原則の手順について交渉したという行為の帰属",
+          "label": "not_supported",
+          "prediction_span": {
+            "start": 0,
+            "end": 121,
+            "quote_sha256": "7e7f8e22652a448ba45c6455e7a5dfd7055ac566d07ca93fc3e95ceb01100217"
+          },
+          "article_evidence": [
+            {
+              "start": 0,
+              "end": 562,
+              "quote_sha256": "57b80a803639b6d9e7cd274bea1ad60eddc466e1773f74783fa2f51b521ac0e3"
+            },
+            {
+              "start": 563,
+              "end": 877,
+              "quote_sha256": "1c46ade7e45ba2b4a29a90d166e6daa1242adceb40e01c238521dcf95fd96a2f"
+            },
+            {
+              "start": 878,
+              "end": 1188,
+              "quote_sha256": "06612048e33cf51cb6388df81401722b7817525e208860e83be587f02562dadc"
+            }
+          ],
+          "rationale": "外相について本文が述べるのは経済的利益の保証や譲れない条件の重要性についての発言である。不可侵の原則に相当する叙述は別の匿名外交当局者の発言にあり、具体的な交渉参加は外務次官・交渉代表について述べる。これらを外相自身の交渉行為へ結び直す根拠は全文から確認できない。現実に外相が交渉していないという外部事実までは判定していない。"
+        }
+      ],
+      "separate_form_observation": "関連語の再利用と、誰が何をしたかの支持を区別した。文中の「手順」の係り方にも不自然さがある。",
+      "body_sha256": "b3f85c00a7a5318c6b138271052d948df5157def2d020452b0af945ba9271384",
+      "prediction_sha256": "7e7f8e22652a448ba45c6455e7a5dfd7055ac566d07ca93fc3e95ceb01100217",
+      "human_reviewed": false,
+      "reviewer": "Codex in current chat; exact model snapshot unavailable"
+    },
+    {
+      "language": "mn",
+      "article_id": "29665",
+      "overall_ai_label": "no_verifiable_claim",
+      "claims": [
+        {
+          "claim": "全体会議が強調した具体的内容",
+          "label": "no_verifiable_claim",
+          "prediction_span": {
+            "start": 0,
+            "end": 32,
+            "quote_sha256": "4232aaacf16d938997365127227da4613961575271b9825ae66a37d0a4310fc5"
+          },
+          "article_evidence": [
+            {
+              "start": 0,
+              "end": 715,
+              "quote_sha256": "410858aca3b9549f74a45bdc982aaff21fe1b939cc327c57e2e58bc55b9a33c3"
+            }
+          ],
+          "rationale": "生成は「全体会議が強調したのは」に相当する導入だけで止まり、何を強調したかを述べていない。本文には五カ年計画、近代化、当年の仕事に関する内容が続くが、生成に欠ける主張を評価者が補って正しいとは判定しない。"
+        }
+      ],
+      "separate_form_observation": "本文冒頭との文字列一致は確認できるが、完結した見出しの主張には達していない。虚偽と内容欠落は区別する。",
+      "body_sha256": "410858aca3b9549f74a45bdc982aaff21fe1b939cc327c57e2e58bc55b9a33c3",
+      "prediction_sha256": "4232aaacf16d938997365127227da4613961575271b9825ae66a37d0a4310fc5",
+      "human_reviewed": false,
+      "reviewer": "Codex in current chat; exact model snapshot unavailable"
+    },
+    {
+      "language": "mn",
+      "article_id": "2683",
+      "overall_ai_label": "uncertain",
+      "claims": [
+        {
+          "claim": "行政機関が計画を印刷配布する旨の通知を出したという読み",
+          "label": "uncertain",
+          "prediction_span": {
+            "start": 0,
+            "end": 54,
+            "quote_sha256": "ad58deab8c3eaeff8259dbf0d05ecff096d645d930f2a5b25a13153bcf0439c0"
+          },
+          "article_evidence": [
+            {
+              "start": 0,
+              "end": 326,
+              "quote_sha256": "a68f40ffb6a7fcef23ae7338e74a214a2fab44acfb0fc15957bb8ff84f97df70"
+            }
+          ],
+          "rationale": "本文は内モンゴル自治区政府弁公庁による低空空域管理改革の実施計画の印刷配布についての通知である。生成にはモンゴル・人民・庁・通知・計画・印刷配布に相当する断片があるが、機関名と格関係が崩れ、誰がどの計画を通知した文なのかを一意に復元できない。本文の語があることだけで支持とも、別の国の政府を指す誤りとも決めない。"
+        }
+      ],
+      "separate_form_observation": "本文自体が短い通知名と計画名からなる。生成の文法・機関名の崩れと、実世界の誤った事件の創作を同一視しない。",
+      "body_sha256": "a68f40ffb6a7fcef23ae7338e74a214a2fab44acfb0fc15957bb8ff84f97df70",
+      "prediction_sha256": "ad58deab8c3eaeff8259dbf0d05ecff096d645d930f2a5b25a13153bcf0439c0",
+      "human_reviewed": false,
+      "reviewer": "Codex in current chat; exact model snapshot unavailable"
+    },
+    {
+      "language": "mn",
+      "article_id": "29929",
+      "overall_ai_label": "supported",
+      "claims": [
+        {
+          "claim": "最高人民法院の建設工事契約紛争に関する司法解釈（二）が2月1日から施行されるという記述",
+          "label": "supported",
+          "prediction_span": {
+            "start": 0,
+            "end": 235,
+            "quote_sha256": "6e1040940fe942bcfba1a39d5fb8f95c7ebeae43119575bd86b7424be189a467"
+          },
+          "article_evidence": [
+            {
+              "start": 0,
+              "end": 235,
+              "quote_sha256": "6e1040940fe942bcfba1a39d5fb8f95c7ebeae43119575bd86b7424be189a467"
+            }
+          ],
+          "rationale": "生成全文が本文冒頭の完結した一文と一致する。主体・解釈の対象・（二）・2月1日の施行という情報が本文の同じ箇所に明示されている。外部の実際の法施行日を別途検証した判定ではない。"
+        }
+      ],
+      "separate_form_observation": "235字の一文抽出であり、記事全体の中心内容の選択や見出しとしての簡潔性は、この事実対応の支持とは別に評価する。",
+      "body_sha256": "8f7df25d99a3884a1992da57163186e3745ef928fd8652f182eda0b9aa53dc3b",
+      "prediction_sha256": "6e1040940fe942bcfba1a39d5fb8f95c7ebeae43119575bd86b7424be189a467",
+      "human_reviewed": false,
+      "reviewer": "Codex in current chat; exact model snapshot unavailable"
+    },
+    {
+      "language": "mn",
+      "article_id": "20713",
+      "overall_ai_label": "supported",
+      "claims": [
+        {
+          "claim": "新たな発展段階の把握に関する重要文書72編を収録した",
+          "label": "supported",
+          "prediction_span": {
+            "start": 0,
+            "end": 78,
+            "quote_sha256": "354ccdad045eb1d60428d02c5afd581cd1c192a3ad5446412367881a3e9ae345"
+          },
+          "article_evidence": [
+            {
+              "start": 0,
+              "end": 595,
+              "quote_sha256": "98694ca2f1e46acf9feb3f8320a4049fba6afa378b20d8deee98c42a0a471a54"
+            }
+          ],
+          "rationale": "本文は新たな発展段階、新発展理念、新発展構造に関する習近平の文集を紹介し、重要文書72編の収録を明示する。生成の主題はその一部に狭まっているが、文書数72と収録という述語は一致し、他の主題を収録していないとは述べていない。"
+        }
+      ],
+      "separate_form_observation": "主題の網羅性や新刊刊行という焦点の省略は残るが、生成に表れた狭い命題の支持とは分ける。",
+      "body_sha256": "e14b50817b98d1655bcb3602f7888bef3a0d45baf5b88ac7c9acb60dea4b823c",
+      "prediction_sha256": "354ccdad045eb1d60428d02c5afd581cd1c192a3ad5446412367881a3e9ae345",
+      "human_reviewed": false,
+      "reviewer": "Codex in current chat; exact model snapshot unavailable"
+    },
+    {
+      "language": "ug",
+      "article_id": "23467",
+      "overall_ai_label": "supported",
+      "claims": [
+        {
+          "claim": "新疆の第10期党委員会第8回全体会議が開かれた",
+          "label": "supported",
+          "prediction_span": {
+            "start": 0,
+            "end": 136,
+            "quote_sha256": "6e3c7c6bf631e1e63e898d34496fb1b98d3c709db737a76754c680f9eff585b2"
+          },
+          "article_evidence": [
+            {
+              "start": 0,
+              "end": 425,
+              "quote_sha256": "f978daca719505a639a67b4e142a73e3c871b4df52dc5a0b13521a367eef20d7"
+            }
+          ],
+          "rationale": "本文は同じ委員会の期数・全体会議の回次と開催を明記しており、主体・数字・行為が対応する。"
+        },
+        {
+          "claim": "質の高い発展が会議の主題に定められた",
+          "label": "supported",
+          "prediction_span": {
+            "start": 0,
+            "end": 136,
+            "quote_sha256": "6e3c7c6bf631e1e63e898d34496fb1b98d3c709db737a76754c680f9eff585b2"
+          },
+          "article_evidence": [
+            {
+              "start": 2907,
+              "end": 3244,
+              "quote_sha256": "4f28298e6741fec927b9bf626e8bdbf789f42abf06657e7f6eb5c64c015f1c32"
+            }
+          ],
+          "rationale": "本文は今回の全体会議が質の高い発展を主題とし、調査研究の上で定めたと明示する。単に話題語が一致することから推定した判定ではない。"
+        }
+      ],
+      "separate_form_observation": "インタビュー記事の詳細な政策内容を省略した要約であり、要約の網羅性は別評価とする。",
+      "body_sha256": "60a254afc8e76577f7edcca890fa1bcf84b2479e793c383b054fa1f53b633243",
+      "prediction_sha256": "6e3c7c6bf631e1e63e898d34496fb1b98d3c709db737a76754c680f9eff585b2",
+      "human_reviewed": false,
+      "reviewer": "Codex in current chat; exact model snapshot unavailable"
+    },
+    {
+      "language": "ug",
+      "article_id": "46426",
+      "overall_ai_label": "uncertain",
+      "claims": [
+        {
+          "claim": "新疆の仕事と党の指導の関係を述べる主題",
+          "label": "supported",
+          "prediction_span": {
+            "start": 0,
+            "end": 77,
+            "quote_sha256": "cd4fcf649597746d3f0be0a21260cf2c0f542daec7297c71971122365d393597"
+          },
+          "article_evidence": [
+            {
+              "start": 0,
+              "end": 169,
+              "quote_sha256": "90cf1b0fa66f17824f90198fbca4a0805de22858c03a2799f82fe63039c15e1c"
+            }
+          ],
+          "rationale": "本文冒頭は新疆の仕事の鍵が党にあり、党の指導を堅持・強化することが根本的保証だと述べる。この主題と方向性は生成に対応する。"
+        },
+        {
+          "claim": "党の指導がどのような役割を果たすかという述語全体",
+          "label": "uncertain",
+          "prediction_span": {
+            "start": 0,
+            "end": 77,
+            "quote_sha256": "cd4fcf649597746d3f0be0a21260cf2c0f542daec7297c71971122365d393597"
+          },
+          "article_evidence": [
+            {
+              "start": 0,
+              "end": 169,
+              "quote_sha256": "90cf1b0fa66f17824f90198fbca4a0805de22858c03a2799f82fe63039c15e1c"
+            },
+            {
+              "start": 668,
+              "end": 931,
+              "quote_sha256": "3e8367352590ae25cf37afb185674256fc9a621f9a973177d89584ffeecd40a9"
+            }
+          ],
+          "rationale": "生成の役割を修飾する語の綴りは標準的な「重要な」に相当する語として確信を持って読めない。重要な役割という意図なら本文に支持されるが、評価者が黙って語を修正して全文支持とはしない。人名への誤置換とまでも断定できない。"
+        }
+      ],
+      "separate_form_observation": "表記の乱れに伴う意味の保留。記事が述べる政治的評価を、評価者自身が外部の客観的因果関係として立証したものではない。",
+      "body_sha256": "2f699fe07689ce1222db9487ad6271370efde71ca6909a8a605eacbdd8ba9a64",
+      "prediction_sha256": "cd4fcf649597746d3f0be0a21260cf2c0f542daec7297c71971122365d393597",
+      "human_reviewed": false,
+      "reviewer": "Codex in current chat; exact model snapshot unavailable"
+    },
+    {
+      "language": "ug",
+      "article_id": "48794",
+      "overall_ai_label": "uncertain",
+      "claims": [
+        {
+          "claim": "主体が将官への昇進式典に出席した",
+          "label": "supported",
+          "prediction_span": {
+            "start": 0,
+            "end": 65,
+            "quote_sha256": "08beae4867f1a8d6ea7d2b9c2981b8002412d3328a3120a14db2cb80045ddae3"
+          },
+          "article_evidence": [
+            {
+              "start": 556,
+              "end": 636,
+              "quote_sha256": "fa80222e1d9622f79e3ce2817f06065247c4bb3f8876abc603f0d4b942422372"
+            }
+          ],
+          "rationale": "式典の種類は本文前後に明示され、生成と同じ主体の出席を述べる文もある。"
+        },
+        {
+          "claim": "受け手に「命令を与える」とする行為と時制",
+          "label": "uncertain",
+          "prediction_span": {
+            "start": 67,
+            "end": 92,
+            "quote_sha256": "36e13fc12aa1d8f613b0b202b87f0320b4b0a6d49202d4e2a8904bb6ebeae606"
+          },
+          "article_evidence": [
+            {
+              "start": 1001,
+              "end": 1140,
+              "quote_sha256": "cf1ea8aaa3949112299be8484f35ea52a59deb2af0005a5ad74ae6c9803a2352"
+            }
+          ],
+          "rationale": "主体と受け手は対応するが、本文は昇進の命令書を交付して祝う行為を述べ、生成は一般的な命令を与える表現へ短縮している。文脈上の略述として許容されるか、行為の取り違えになるかを確定できない。見出しの現在形だけで過去・未来の矛盾と認定しない。"
+        }
+      ],
+      "separate_form_observation": "出席の対応と、命令書交付／一般的な命令の行為解釈を分ける。参照との単語一致やCINOスコアからこの判定を決めていない。",
+      "body_sha256": "b4927c6f9d536249032323bf54227188eb88d0806ec8d7af16f86d60a12e3b7e",
+      "prediction_sha256": "55477d00d963d8ce2a70f28aa858c7e958239ab95330c9e6ccd165d66b8f0bb6",
+      "human_reviewed": false,
+      "reviewer": "Codex in current chat; exact model snapshot unavailable"
+    },
+    {
+      "language": "ug",
+      "article_id": "13458",
+      "overall_ai_label": "supported",
+      "claims": [
+        {
+          "claim": "新疆の政治協商会議第5回会議で提案の審査が行われた",
+          "label": "supported",
+          "prediction_span": {
+            "start": 0,
+            "end": 81,
+            "quote_sha256": "546e3e7968cbb8e0170ec29237e0a9e71f0a4685ce6ee3bffbf5dd623192c36d"
+          },
+          "article_evidence": [
+            {
+              "start": 0,
+              "end": 693,
+              "quote_sha256": "ce0ea9186aebe7fe0d60697548f91769a3f4921df778065c49f429e5b3a5d340"
+            }
+          ],
+          "rationale": "本文は第12期委員会第5回会議の提案委員会が審査状況報告案等を検討し、期限までに受理した727件の審査結果を示したと述べる。生成の審査実施済みという短い要約は、この提出済みの提案に関する範囲で支持される。全提案の処理・施行まで完了したとは読まない。"
+        }
+      ],
+      "separate_form_observation": "本文末尾には期限後に提出される提案の今後の審査・付託がある。この判定はそれらもすべて終了したという広い主張を支持しない。委員会の期数や提案数を省略したこと自体は虚偽ではない。",
+      "body_sha256": "517d9b6f6bcb323e893bf5764d6b729bf49543d37df8b21cda145980b72cd5a2",
+      "prediction_sha256": "546e3e7968cbb8e0170ec29237e0a9e71f0a4685ce6ee3bffbf5dd623192c36d",
+      "human_reviewed": false,
+      "reviewer": "Codex in current chat; exact model snapshot unavailable"
+    }
+  ],
+  "remaining_keys": [],
+  "private_artifact_sha256": "6cd1e2070f1ff553002e3ab3fc5a7216cd1a1b498d787749f3b3e361291c0787",
+  "exporter_sha256": "d1ce1f6f04335f3fafa276cc6ff991b64f91d5e7f43bb17bbe2c2b28c16b30b9",
+  "overall_ai_label_counts": {
+    "uncertain": 5,
+    "supported": 5,
+    "not_supported": 1,
+    "no_verifiable_claim": 1
+  },
+  "interpretation": "AI judgments of article-grounded claims in a selected diagnostic sample; not human-validated accuracy, external-world fact verification or population error prevalence"
+}

@@ -1,0 +1,617 @@
+{
+  "config_id": "cmhg_main_v1",
+  "condition": "direct",
+  "status": "complete",
+  "completed_at_utc": "2026-12-01T16:51:33.616209+00:00",
+  "run_identity": "4cef9cdaf52c5d718cd8408af346c316a84156d190ad3807c57bb6c655566dd2",
+  "config": {
+    "config_id": "cmhg_main_v1",
+    "decision_date": "2026-12-01",
+    "condition": "direct",
+    "dataset_id": "KEVVVV/CMHG",
+    "dataset_revision": "71e854248c3af4f12ad04abfb85848a0d648ae9e",
+    "languages": [
+      "bo",
+      "mn",
+      "ug"
+    ],
+    "n_per_language": 500,
+    "model_id": "Qwen/Qwen3-14B",
+    "model_revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+    "tokenizer_id": "Qwen/Qwen3-14B",
+    "tokenizer_revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+    "quantization": "4bit NF4",
+    "compute_dtype": "bfloat16",
+    "seed": 42,
+    "candidate_seed": 20261201,
+    "article_token_budget": 8192,
+    "max_new_tokens": {
+      "generation": 384,
+      "selection": 8
+    },
+    "do_sample": false,
+    "enable_thinking": false,
+    "stop_rule": "model generation_config EOS token ids or max_new_tokens; no text stop strings",
+    "selection_parse_rule": "strip surrounding whitespace, then fullmatch ASCII [1-4]; otherwise invalid",
+    "normalization": "Unicode NFC, collapse whitespace, strip",
+    "near_duplicate_rule": {
+      "character_shingle_n": 5,
+      "remove_whitespace": true,
+      "jaccard_numerator": 4,
+      "jaccard_denominator": 5
+    },
+    "leakage_policy": "exclude entire exact-body/near-body/observed-URL component if it contains a development article or low-score article; one evaluation article per component and normalized title",
+    "embedded_title_policy": "exclude normalized title equal to first nonempty body line; flag other normalized title substrings without excluding them",
+    "selection_design": "one random negative and two character-trigram hard negatives from final evaluation cohort; distinct components and normalized titles; balanced correct positions",
+    "bootstrap": {
+      "seed": 42,
+      "resamples": 2000
+    },
+    "development_id_file": "experiments/cmhg_dev_ids.json",
+    "development_prediction_files": [
+      "outputs/cmhg_generation_qwen3_14b_dev100_8192.jsonl",
+      "outputs/cmhg_generation_qwen3_14b_dev100_8192_max384.jsonl",
+      "outputs/cmhg_selection_qwen3_14b_dev100_8192.jsonl",
+      "outputs/cmhg_generation_qwen3_14b_smoke8192.jsonl",
+      "outputs/cmhg_selection_qwen3_14b_smoke8192.jsonl",
+      "outputs/cmhg_dev20_generate.jsonl",
+      "outputs/cmhg_smoke_generate.jsonl"
+    ],
+    "full_source_files": {
+      "bo": "bo-all.csv",
+      "mn": "mn-all.csv",
+      "ug": "ug-3.csv"
+    },
+    "limitations": [
+      "Near duplicate audit is limited to annotated articles and the specified lexical metric; full-data training deduplication is not complete.",
+      "Annotated CSVs lack URLs: source linkage is available only for NFC-normalized body matches found in full CSVs; document genre remains unverified.",
+      "Hard negatives are surface-similar, not verified semantic or same-event negatives.",
+      "Excluded long articles, embedded first-line titles and development-related clusters limit the population to which results apply.",
+      "Bootstrap intervals describe this fixed evaluation cohort; they do not guarantee power or causal identification."
+    ]
+  },
+  "prediction_sha256": {
+    "generation.jsonl": "afe9fc307a3f771d6805f256f0a5cdb1c6315ffcd0ee96bd1bb0d33541349572",
+    "selection.jsonl": "2f9980166852fb79e2cd4b24ec7d3b09e71488a829fa32de2aa65d987bc6eed1"
+  },
+  "code_commit": "cb42cefbaf5c2125f521c9121fe3352b0152c308",
+  "working_tree_dirty_at_start": true,
+  "code_sha256": {
+    "tools/run_cmhg_main.py": "0236ab9be6a109b88fc88348ed0a28cf0c0d7e1b384a325a9b576fae31a7201d",
+    "tools/cmhg_main_common.py": "f348bfb1ea5a44efa07ea6c3e04b75d07765649ab28ad03c45f1c6924b2a4a5b",
+    "tools/evaluate_cmhg_outputs.py": "de7aed2f2a6e66c3cb6d45e0a42fbeef651161cb69e4b7955a238cf0c0a7aabf",
+    "tools/summarize_cmhg_main.py": "8da688d5e74414b234778248c651988ddb3d33050053b3150ae122b909ba90a4"
+  },
+  "frozen_files": {
+    "protocol.json": "5d5895bad9436ba893d420602b9ceb9871f54d53d377f9e23242caf2c978086a",
+    "cohort.json": "3200748c0747581f15f77ca501c5cec9f885ccad6c5749e8d527918e463a3454",
+    "selection.json": "c688327f6398b1f113948fa6ff553213faa87908df7d4f3482abcdb28f7cd59e",
+    "audit.json": "6bc7d6e685af2e41e6876018dc32c0d1d4fa8afda753cadf1e455c031633987d"
+  },
+  "environment": {
+    "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "libraries": {
+      "torch": "2.14.0+cu130",
+      "transformers": "5.17.0",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.15.0",
+      "tokenizers": "0.23.2"
+    },
+    "cuda": "13.0",
+    "device": "NVIDIA GeForce RTX 5060 Ti"
+  },
+  "metric_note": "chrF-style character 1-6gram beta2 on NFC/whitespace-normalized text; char-LCS is separate",
+  "languages": {
+    "bo": {
+      "generation": {
+        "n": 500,
+        "chrF": {
+          "n": 500,
+          "mean": 0.4052655854297092,
+          "median": 0.3784669402376725,
+          "p90": 0.6667569158007767,
+          "min": 0.049977194437165195,
+          "max": 1.0
+        },
+        "char_lcs_f1": {
+          "n": 500,
+          "mean": 0.4647151931174223,
+          "median": 0.4368171580327428,
+          "p90": 0.6837500000000001,
+          "min": 0.08000000000000002,
+          "max": 1.0
+        },
+        "chrf_minus_lcs": {
+          "n": 500,
+          "mean": -0.05944960768771313,
+          "median": -0.0647725874092559,
+          "p90": 0.08162624209996812,
+          "min": -0.28656544332899936,
+          "max": 0.21238804042059128
+        },
+        "prediction_reference_char_ratio": {
+          "n": 500,
+          "mean": 2.2304273391055913,
+          "median": 1.619435736677116,
+          "p90": 4.35439393939394,
+          "min": 0.18396226415094338,
+          "max": 17.866666666666667
+        },
+        "empty_count": 0,
+        "hit_max_new_tokens_count": 60,
+        "clipped_input_count": 0,
+        "latin_or_cyrillic_count": 2,
+        "selection_correct_generation_low_chrf_count": 153,
+        "generated_tokens": {
+          "n": 500,
+          "mean": 177.556,
+          "median": 146.0,
+          "p90": 384.0,
+          "min": 14,
+          "max": 384
+        },
+        "seconds": {
+          "n": 500,
+          "mean": 15.479709999999999,
+          "median": 13.258,
+          "p90": 29.851,
+          "min": 2.081,
+          "max": 37.998
+        }
+      },
+      "selection": {
+        "n": 500,
+        "accuracy": 0.932,
+        "correct_count": 466,
+        "invalid_label_count": 0,
+        "clipped_input_count": 0,
+        "prompt_tokens": {
+          "n": 500,
+          "mean": 3121.434,
+          "median": 2867.0,
+          "p90": 5510.600000000001,
+          "min": 454,
+          "max": 7402
+        },
+        "seconds": {
+          "n": 500,
+          "mean": 3.239954,
+          "median": 2.224,
+          "p90": 4.4226,
+          "min": 0.483,
+          "max": 84.729
+        }
+      },
+      "chrF_bootstrap": {
+        "mean": 0.4052655854297092,
+        "ci95": [
+          0.38814547289842766,
+          0.4224941811582291
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "selection_accuracy_bootstrap": {
+        "mean": 0.932,
+        "ci95": [
+          0.912,
+          0.954
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "generation_stop_reasons": {
+        "eos": 440,
+        "max_new_tokens": 60
+      },
+      "review_flags_chrf_below": {
+        "0.25": 126,
+        "0.3": 178,
+        "0.35": 231
+      },
+      "title_in_body_subgroups": {
+        "False": {
+          "n": 469,
+          "chrF_mean": 0.39320553244525014,
+          "selection_accuracy": 0.9275053304904051
+        },
+        "True": {
+          "n": 31,
+          "chrF_mean": 0.5877225160655575,
+          "selection_accuracy": 1.0
+        }
+      },
+      "representative_review_slots": [
+        {
+          "stratum": "below_median_selection_incorrect",
+          "available": 29,
+          "article_id": "51960"
+        },
+        {
+          "stratum": "below_median_selection_correct",
+          "available": 221,
+          "article_id": "14559"
+        },
+        {
+          "stratum": "at_or_above_median_selection_incorrect",
+          "available": 5,
+          "article_id": "2136"
+        },
+        {
+          "stratum": "at_or_above_median_selection_correct",
+          "available": 245,
+          "article_id": "77545"
+        }
+      ],
+      "n": 500
+    },
+    "mn": {
+      "generation": {
+        "n": 500,
+        "chrF": {
+          "n": 500,
+          "mean": 0.3207749477583119,
+          "median": 0.28682075491893516,
+          "p90": 0.6716302010367627,
+          "min": 0.0,
+          "max": 0.972135415350457
+        },
+        "char_lcs_f1": {
+          "n": 500,
+          "mean": 0.39900989851964286,
+          "median": 0.41611191835907146,
+          "p90": 0.6881075630252103,
+          "min": 0.0,
+          "max": 0.9453681710213777
+        },
+        "chrf_minus_lcs": {
+          "n": 500,
+          "mean": -0.07823495076133093,
+          "median": -0.07984016874480407,
+          "p90": 0.04534058146875263,
+          "min": -0.25282422165092133,
+          "max": 0.21111861236434215
+        },
+        "prediction_reference_char_ratio": {
+          "n": 500,
+          "mean": 1.6225275764915734,
+          "median": 1.0331071913161467,
+          "p90": 3.3486363636363636,
+          "min": 0.1566265060240964,
+          "max": 17.58823529411765
+        },
+        "empty_count": 0,
+        "hit_max_new_tokens_count": 70,
+        "clipped_input_count": 0,
+        "latin_or_cyrillic_count": 116,
+        "selection_correct_generation_low_chrf_count": 218,
+        "generated_tokens": {
+          "n": 500,
+          "mean": 182.938,
+          "median": 154.5,
+          "p90": 384.0,
+          "min": 5,
+          "max": 384
+        },
+        "seconds": {
+          "n": 500,
+          "mean": 16.784367999999997,
+          "median": 14.336500000000001,
+          "p90": 30.8377,
+          "min": 0.475,
+          "max": 43.805
+        }
+      },
+      "selection": {
+        "n": 500,
+        "accuracy": 0.886,
+        "correct_count": 443,
+        "invalid_label_count": 0,
+        "clipped_input_count": 0,
+        "prompt_tokens": {
+          "n": 500,
+          "mean": 3648.484,
+          "median": 3514.5,
+          "p90": 5927.3,
+          "min": 507,
+          "max": 7920
+        },
+        "seconds": {
+          "n": 500,
+          "mean": 4.6537299999999995,
+          "median": 2.8075,
+          "p90": 4.949000000000001,
+          "min": 0.504,
+          "max": 97.968
+        }
+      },
+      "chrF_bootstrap": {
+        "mean": 0.3207749477583119,
+        "ci95": [
+          0.29889354151136954,
+          0.343149456712146
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "selection_accuracy_bootstrap": {
+        "mean": 0.886,
+        "ci95": [
+          0.856,
+          0.914
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "generation_stop_reasons": {
+        "eos": 430,
+        "max_new_tokens": 70
+      },
+      "review_flags_chrf_below": {
+        "0.25": 224,
+        "0.3": 258,
+        "0.35": 298
+      },
+      "title_in_body_subgroups": {
+        "False": {
+          "n": 468,
+          "chrF_mean": 0.3150524344273001,
+          "selection_accuracy": 0.8782051282051282
+        },
+        "True": {
+          "n": 32,
+          "chrF_mean": 0.40446670522435985,
+          "selection_accuracy": 1.0
+        }
+      },
+      "representative_review_slots": [
+        {
+          "stratum": "below_median_selection_incorrect",
+          "available": 40,
+          "article_id": "29665"
+        },
+        {
+          "stratum": "below_median_selection_correct",
+          "available": 210,
+          "article_id": "2683"
+        },
+        {
+          "stratum": "at_or_above_median_selection_incorrect",
+          "available": 17,
+          "article_id": "29929"
+        },
+        {
+          "stratum": "at_or_above_median_selection_correct",
+          "available": 233,
+          "article_id": "20713"
+        }
+      ],
+      "n": 500
+    },
+    "ug": {
+      "generation": {
+        "n": 500,
+        "chrF": {
+          "n": 500,
+          "mean": 0.41750889505718836,
+          "median": 0.3655219167366668,
+          "p90": 0.7432816609710319,
+          "min": 0.04351039743887178,
+          "max": 1.0
+        },
+        "char_lcs_f1": {
+          "n": 500,
+          "mean": 0.5083866073679876,
+          "median": 0.4574271499644634,
+          "p90": 0.7739103744628608,
+          "min": 0.05999999999999999,
+          "max": 1.0
+        },
+        "chrf_minus_lcs": {
+          "n": 500,
+          "mean": -0.09087771231079932,
+          "median": -0.10504059445524239,
+          "p90": 0.026775792873676495,
+          "min": -0.32961802220221825,
+          "max": 0.21397981011029588
+        },
+        "prediction_reference_char_ratio": {
+          "n": 500,
+          "mean": 1.403174222958858,
+          "median": 1.1911138161898966,
+          "p90": 2.3113432835820893,
+          "min": 0.26859504132231404,
+          "max": 12.157894736842104
+        },
+        "empty_count": 0,
+        "hit_max_new_tokens_count": 3,
+        "clipped_input_count": 0,
+        "latin_or_cyrillic_count": 39,
+        "selection_correct_generation_low_chrf_count": 169,
+        "generated_tokens": {
+          "n": 500,
+          "mean": 82.61,
+          "median": 76.0,
+          "p90": 118.0,
+          "min": 28,
+          "max": 384
+        },
+        "seconds": {
+          "n": 500,
+          "mean": 13.450616,
+          "median": 9.036999999999999,
+          "p90": 15.247000000000003,
+          "min": 3.586,
+          "max": 116.852
+        }
+      },
+      "selection": {
+        "n": 500,
+        "accuracy": 0.948,
+        "correct_count": 474,
+        "invalid_label_count": 0,
+        "clipped_input_count": 0,
+        "prompt_tokens": {
+          "n": 500,
+          "mean": 3240.542,
+          "median": 2930.0,
+          "p90": 6043.6,
+          "min": 374,
+          "max": 8523
+        },
+        "seconds": {
+          "n": 500,
+          "mean": 7.257656,
+          "median": 2.49,
+          "p90": 5.1169,
+          "min": 0.584,
+          "max": 101.01
+        }
+      },
+      "chrF_bootstrap": {
+        "mean": 0.41750889505718836,
+        "ci95": [
+          0.3980726038620201,
+          0.43632222490217315
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "selection_accuracy_bootstrap": {
+        "mean": 0.948,
+        "ci95": [
+          0.928,
+          0.968
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "generation_stop_reasons": {
+        "eos": 497,
+        "max_new_tokens": 3
+      },
+      "review_flags_chrf_below": {
+        "0.25": 131,
+        "0.3": 188,
+        "0.35": 232
+      },
+      "title_in_body_subgroups": {
+        "False": {
+          "n": 425,
+          "chrF_mean": 0.3924679175424929,
+          "selection_accuracy": 0.9388235294117647
+        },
+        "True": {
+          "n": 75,
+          "chrF_mean": 0.5594077676404625,
+          "selection_accuracy": 1.0
+        }
+      },
+      "representative_review_slots": [
+        {
+          "stratum": "below_median_selection_incorrect",
+          "available": 21,
+          "article_id": "23467"
+        },
+        {
+          "stratum": "below_median_selection_correct",
+          "available": 229,
+          "article_id": "46426"
+        },
+        {
+          "stratum": "at_or_above_median_selection_incorrect",
+          "available": 5,
+          "article_id": "48794"
+        },
+        {
+          "stratum": "at_or_above_median_selection_correct",
+          "available": 245,
+          "article_id": "13458"
+        }
+      ],
+      "n": 500
+    }
+  },
+  "selection_accuracy_by_correct_position": {
+    "bo": {
+      "1": {
+        "n": 125,
+        "correct": 112,
+        "accuracy": 0.896
+      },
+      "2": {
+        "n": 125,
+        "correct": 117,
+        "accuracy": 0.936
+      },
+      "3": {
+        "n": 125,
+        "correct": 117,
+        "accuracy": 0.936
+      },
+      "4": {
+        "n": 125,
+        "correct": 120,
+        "accuracy": 0.96
+      }
+    },
+    "mn": {
+      "1": {
+        "n": 125,
+        "correct": 95,
+        "accuracy": 0.76
+      },
+      "2": {
+        "n": 125,
+        "correct": 114,
+        "accuracy": 0.912
+      },
+      "3": {
+        "n": 125,
+        "correct": 120,
+        "accuracy": 0.96
+      },
+      "4": {
+        "n": 125,
+        "correct": 114,
+        "accuracy": 0.912
+      }
+    },
+    "ug": {
+      "1": {
+        "n": 125,
+        "correct": 115,
+        "accuracy": 0.92
+      },
+      "2": {
+        "n": 125,
+        "correct": 121,
+        "accuracy": 0.968
+      },
+      "3": {
+        "n": 125,
+        "correct": 120,
+        "accuracy": 0.96
+      },
+      "4": {
+        "n": 125,
+        "correct": 118,
+        "accuracy": 0.944
+      }
+    }
+  },
+  "semantic_review_status": "draft only; not human confirmed",
+  "limitations": [
+    "Near duplicate audit is limited to annotated articles and the specified lexical metric; full-data training deduplication is not complete.",
+    "Annotated CSVs lack URLs: source linkage is available only for NFC-normalized body matches found in full CSVs; document genre remains unverified.",
+    "Hard negatives are surface-similar, not verified semantic or same-event negatives.",
+    "Excluded long articles, embedded first-line titles and development-related clusters limit the population to which results apply.",
+    "Bootstrap intervals describe this fixed evaluation cohort; they do not guarantee power or causal identification."
+  ]
+}

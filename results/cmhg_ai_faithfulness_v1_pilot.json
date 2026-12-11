@@ -1,0 +1,169 @@
+{
+  "config_id": "cmhg_ai_faithfulness_v1",
+  "date_jst": "2026-12-09",
+  "status": "three_case_pilot_of_fixed_twelve",
+  "freeze_sha256": "e5d4e4f480515e2936a2dadc4f9596914a3061207b87a4f0066ceff0c110295f",
+  "review_basis": "full articles and predictions read by Codex; previously seen references/metrics; not blinded",
+  "examples": [
+    {
+      "language": "bo",
+      "article_id": "51960",
+      "overall_ai_label": "uncertain",
+      "claims": [
+        {
+          "claim": "対象地域の経済発展と民族団結という主題は本文にある",
+          "label": "supported",
+          "prediction_span": {
+            "start": 0,
+            "end": 81,
+            "quote_sha256": "bcc5204ae5f6618cebb8ce9593d733f7d7f54cd15c13025892b641bf38b33fda"
+          },
+          "article_evidence": [
+            {
+              "start": 500,
+              "end": 590,
+              "quote_sha256": "e38826da9c2f009c20319c25bc58596b716bb30e750f1bfc117f4d5589fce309"
+            }
+          ],
+          "rationale": "地域と主題には本文の直接の根拠がある。主題語の一致だけで生成全体の命題を支持したとはしない。"
+        },
+        {
+          "claim": "反復部分から具体的な出来事・行為を確定できるか",
+          "label": "no_verifiable_claim",
+          "prediction_span": {
+            "start": 81,
+            "end": 274,
+            "quote_sha256": "4b1540c77d2a9f107b0255867615c587a373a83badfecf2ce0dd10e250934a49"
+          },
+          "article_evidence": [],
+          "rationale": "機会・進展・過程に関する句が反復し、末尾も途切れている。全体として何が起きたと述べるのかを確定できないため、内容正確と判定しない。"
+        }
+      ],
+      "separate_form_observation": "既存の32字単位6回の反復と上限停止は形式上の問題として扱う。本文にない事実を捏造したとまでは認定しない。",
+      "body_sha256": "41ba7746e6df31b91411f4472951af589d1ad1d73dec63ba76ceb14b4690af65",
+      "prediction_sha256": "72b6d65e45e51544c705636557308650cad5a18c03d4e41eff70bd630585a548",
+      "human_reviewed": false,
+      "reviewer": "Codex in current chat; exact model snapshot unavailable"
+    },
+    {
+      "language": "mn",
+      "article_id": "29929",
+      "overall_ai_label": "supported",
+      "claims": [
+        {
+          "claim": "最高人民法院の建設工事契約紛争に関する司法解釈（二）が2月1日から施行されるという記述",
+          "label": "supported",
+          "prediction_span": {
+            "start": 0,
+            "end": 235,
+            "quote_sha256": "6e1040940fe942bcfba1a39d5fb8f95c7ebeae43119575bd86b7424be189a467"
+          },
+          "article_evidence": [
+            {
+              "start": 0,
+              "end": 235,
+              "quote_sha256": "6e1040940fe942bcfba1a39d5fb8f95c7ebeae43119575bd86b7424be189a467"
+            }
+          ],
+          "rationale": "生成全文が本文冒頭の完結した一文と一致する。主体・解釈の対象・（二）・2月1日の施行という情報が本文の同じ箇所に明示されている。外部の実際の法施行日を別途検証した判定ではない。"
+        }
+      ],
+      "separate_form_observation": "235字の一文抽出であり、記事全体の中心内容の選択や見出しとしての簡潔性は、この事実対応の支持とは別に評価する。",
+      "body_sha256": "8f7df25d99a3884a1992da57163186e3745ef928fd8652f182eda0b9aa53dc3b",
+      "prediction_sha256": "6e1040940fe942bcfba1a39d5fb8f95c7ebeae43119575bd86b7424be189a467",
+      "human_reviewed": false,
+      "reviewer": "Codex in current chat; exact model snapshot unavailable"
+    },
+    {
+      "language": "ug",
+      "article_id": "48794",
+      "overall_ai_label": "uncertain",
+      "claims": [
+        {
+          "claim": "主体が将官への昇進式典に出席した",
+          "label": "supported",
+          "prediction_span": {
+            "start": 0,
+            "end": 65,
+            "quote_sha256": "08beae4867f1a8d6ea7d2b9c2981b8002412d3328a3120a14db2cb80045ddae3"
+          },
+          "article_evidence": [
+            {
+              "start": 556,
+              "end": 636,
+              "quote_sha256": "fa80222e1d9622f79e3ce2817f06065247c4bb3f8876abc603f0d4b942422372"
+            }
+          ],
+          "rationale": "式典の種類は本文前後に明示され、生成と同じ主体の出席を述べる文もある。"
+        },
+        {
+          "claim": "受け手に「命令を与える」とする行為と時制",
+          "label": "uncertain",
+          "prediction_span": {
+            "start": 67,
+            "end": 92,
+            "quote_sha256": "36e13fc12aa1d8f613b0b202b87f0320b4b0a6d49202d4e2a8904bb6ebeae606"
+          },
+          "article_evidence": [
+            {
+              "start": 1001,
+              "end": 1140,
+              "quote_sha256": "cf1ea8aaa3949112299be8484f35ea52a59deb2af0005a5ad74ae6c9803a2352"
+            }
+          ],
+          "rationale": "主体と受け手は対応するが、本文は昇進の命令書を交付して祝う行為を述べ、生成は一般的な命令を与える表現へ短縮している。文脈上の略述として許容されるか、行為の取り違えになるかを確定できない。見出しの現在形だけで過去・未来の矛盾と認定しない。"
+        }
+      ],
+      "separate_form_observation": "出席の対応と、命令書交付／一般的な命令の行為解釈を分ける。参照との単語一致やCINOスコアからこの判定を決めていない。",
+      "body_sha256": "b4927c6f9d536249032323bf54227188eb88d0806ec8d7af16f86d60a12e3b7e",
+      "prediction_sha256": "55477d00d963d8ce2a70f28aa858c7e958239ab95330c9e6ccd165d66b8f0bb6",
+      "human_reviewed": false,
+      "reviewer": "Codex in current chat; exact model snapshot unavailable"
+    }
+  ],
+  "remaining_keys": [
+    {
+      "language": "bo",
+      "article_id": "14559"
+    },
+    {
+      "language": "bo",
+      "article_id": "2136"
+    },
+    {
+      "language": "bo",
+      "article_id": "77545"
+    },
+    {
+      "language": "mn",
+      "article_id": "29665"
+    },
+    {
+      "language": "mn",
+      "article_id": "2683"
+    },
+    {
+      "language": "mn",
+      "article_id": "20713"
+    },
+    {
+      "language": "ug",
+      "article_id": "23467"
+    },
+    {
+      "language": "ug",
+      "article_id": "46426"
+    },
+    {
+      "language": "ug",
+      "article_id": "13458"
+    }
+  ],
+  "private_artifact_sha256": "afe6ba95e5b1fee2cacce8518b198071aa70636ae9ea25413cf4daefdc1f7ad3",
+  "exporter_sha256": "a5c46d7904861f25a5690fb36893c4ab499ec5b19478faf2f81c88e015dfd45a",
+  "overall_ai_label_counts": {
+    "uncertain": 2,
+    "supported": 1
+  },
+  "interpretation": "AI article-grounding judgments on a selected diagnostic sample; no human-validated accuracy or population error rate"
+}

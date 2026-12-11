@@ -1,0 +1,48 @@
+{
+  "config_id": "cmhg_cino_bertscore_v1",
+  "protocol_sha256": "1ee1d096003c6783a82356468687467b4fee114757a44a54c3a43feb8ef67331",
+  "model_file_sha256": {
+    "config.json": "fa197c47ad28f1c7a35ec6950b00908ad27f57743488efe67756b96a04749d19",
+    "pytorch_model.bin": "028717bbb109b3564e3d787d532d839ce1ff300c65117c757e30db03189c8fe9",
+    "README.md": "7b725e1d4c0c5e174394b43c4897469487d1ff4e1451db7c9e730a9dba2fef75",
+    "sentencepiece.bpe.model": "abec8706178924453be115cd2da858ef32de70ba60d0c10300822a732a868cf7",
+    "special_tokens_map.json": "58dc0a3d15e3bad4861bcf2dee770ea327344d185182d4c5d2bf253285e53a83",
+    "tokenizer_config.json": "3e395239b575ce9efda910991bca7ce0e47682f58cc009efd755f16918787927"
+  },
+  "dependencies": {
+    "bert-score": "0.3.13",
+    "sentencepiece": "0.2.1",
+    "protobuf": "7.36.2",
+    "torch": "2.14.0+cu130",
+    "transformers": "5.17.0",
+    "tokenizers": "0.23.2",
+    "numpy": "2.5.3",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "requests": "2.34.2"
+  },
+  "library_core_sha256": {
+    "__init__.py": "4fe8f81df7d93ab5c069d4ed7fb587d46bd36df57e3d290429b49e502e837946",
+    "scorer.py": "80c3682b8e0b426a48a8c74bbab10ae065132272e0fc294e977fc9d51df90abc",
+    "utils.py": "e6126c5697aaa8f075fd30cdf907c38f8892668d20c086d5cd56995216438798"
+  },
+  "main_freeze_sha256": "da9f33dfcca420403a17574f3c448567332bb35d15dcf2653856602ee394476a",
+  "code_sha256": {
+    "tools/run_cmhg_cino_bertscore.py": "f870a993f75a80b6616bd6fdbaae30f4abf6d9ed27c3c8a2601ff1b1e2e6e447",
+    "tools/summarize_cmhg_cino_paired.py": "1fc540b8f8216d120cd50e392a4c2748970b809d0edd2e56c2e58b16913ed588",
+    "tools/cmhg_main_common.py": "f348bfb1ea5a44efa07ea6c3e04b75d07765649ab28ad03c45f1c6924b2a4a5b",
+    "tools/cmhg_qlora_eval.py": "c3598cdff96c5ed873b67b9c9c2af36d1a717e39a2d4b64e1d66aa19de01d6bd",
+    "tools/run_cmhg_main.py": "0236ab9be6a109b88fc88348ed0a28cf0c0d7e1b384a325a9b576fae31a7201d"
+  },
+  "historical_preflight": {
+    "source": {
+      "condition": "historical_direct",
+      "source_sha256": "afe9fc307a3f771d6805f256f0a5cdb1c6315ffcd0ee96bd1bb0d33541349572",
+      "completion_sha256": "8e7553a42a07ab4285c9b53e83c0e5d904f01064711acec2f0887df39d5bcd03",
+      "source_identity": "4cef9cdaf52c5d718cd8408af346c316a84156d190ad3807c57bb6c655566dd2"
+    },
+    "n": 1500,
+    "max_tokens": 252,
+    "truncated": 0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "date_jst": "2026-12-07",
+  "config_id": "cmhg_qlora_eval_v1",
+  "status": "cpu_preparation_passed_generator_not_loaded",
+  "freeze_sha256": "6e876cb78251ff0ce8f55c4d056abce03d5ece11ca315255d7fb656b4094f2fb",
+  "inputs": {
+    "prompts": 3000,
+    "max_prompt_tokens": {
+      "selection": 8523,
+      "generation": 8149
+    },
+    "prompt_manifest_sha256": "ea45785f6ab69ec727ba05d2cb495c070f4cfc113f55607e6787f155e0eab518"
+  },
+  "cpu_tests_passed": 7,
+  "expected_conditions": 2,
+  "expected_predictions_total": 6000,
+  "training_completion_required_for_generation": true,
+  "quality_status": "not evaluated"
+}

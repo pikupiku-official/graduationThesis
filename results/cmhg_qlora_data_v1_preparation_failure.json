@@ -1,0 +1,22 @@
+{
+  "config_id": "cmhg_qlora_data_v1",
+  "date_jst": "2026-12-07",
+  "status": "aborted_before_near_audit_and_split",
+  "reason": "mn token-eligible pool 673 below fixed requirement 800",
+  "observed_token_pool": {
+    "bo": 800,
+    "mn": 673,
+    "ug": "not inspected"
+  },
+  "cmhg_adaptation_executed": false,
+  "frozen_dataset_exported": false,
+  "protocol_sha256": "be2ae70e3d91ab63ce1df871494af6b01877c3bd7a91103746f8f3cd2456cbcd",
+  "code_sha256": {
+    "tools/prepare_cmhg_qlora_data.py": "7ee03032b6fd2ce780e8e8c39a56471fd39a86758dfdd5c1233e77d0a17b42c0",
+    "tools/cmhg_qlora_data.py": "ee2c076e86f02f5954977d08fa1553fa19c93769bd8e2926033b3bbd00ef2635",
+    "tools/test_cmhg_qlora_data.py": "209c360d7614aef7473a72686d03bc4954badfaddc8a4e79ad57ad0349a9413f"
+  },
+  "archived_sources": "outputs/cmhg_qlora_data_v1/",
+  "next_config_id": "cmhg_qlora_data_v2",
+  "next_change": "audit_pool_per_language 800 to 600; seed, desired split counts, shortlist and length rules unchanged"
+}

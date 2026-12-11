@@ -1,0 +1,35 @@
+{
+  "config_id": "cmhg_selection_controls_v1",
+  "run_identity": "08abb28ed7a1afe265c19ce23a239bd06c6787887a73129c9b30918d6de18b8e",
+  "analysis": "without-article displayed response-label frequencies; distinct from accuracy by correct position",
+  "source_prediction_sha256": "a2836598bcddea1595cb1f0354c747dd74026bdb931735879da3e050a5af16cc",
+  "languages": {
+    "bo": {
+      "cells": 2000,
+      "displayed_label_counts": {
+        "1": 260,
+        "3": 1009,
+        "4": 401,
+        "2": 330
+      }
+    },
+    "mn": {
+      "cells": 2000,
+      "displayed_label_counts": {
+        "2": 174,
+        "3": 1257,
+        "4": 521,
+        "1": 48
+      }
+    },
+    "ug": {
+      "cells": 2000,
+      "displayed_label_counts": {
+        "2": 721,
+        "1": 392,
+        "4": 256,
+        "3": 631
+      }
+    }
+  }
+}

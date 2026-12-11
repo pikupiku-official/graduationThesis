@@ -1,0 +1,201 @@
+{
+  "config_id": "cmhg_pivot_gate_v1",
+  "purpose": "development-only translation feasibility; not a quality benchmark",
+  "run_identity": "0f5cd25f9b2456d8166452c41aca39ffcbd4bd3e98babc2231939ae86c097f3b",
+  "semantic_translation_quality": "unconfirmed",
+  "ready_for_main": false,
+  "promotion": "requires inspection; no automatic promotion",
+  "languages": {
+    "bo": {
+      "articles": 10,
+      "translation_chunks": 17,
+      "articles_with_operational_translation_flags": 2,
+      "translation_flag_counts": {
+        "non_eos_chunk_stop": 2
+      },
+      "translation_seconds": 519.475,
+      "mean_source_tokens": 2096,
+      "mean_translated_tokens": 647.9,
+      "articles_with_missing_decimal_number_strings": 2,
+      "downstream": {
+        "direct_explicit_target:selection": {
+          "n": 8,
+          "seconds": 18.095,
+          "eos_count": 8,
+          "invalid_count": 0,
+          "note": "development feasibility only; not final quality evaluation"
+        },
+        "direct_explicit_target:generation": {
+          "n": 8,
+          "seconds": 133.85399999999998,
+          "eos_count": 7,
+          "invalid_count": null,
+          "note": "development feasibility only; not final quality evaluation"
+        },
+        "translated_explicit_target:selection": {
+          "n": 8,
+          "seconds": 5.377,
+          "eos_count": 8,
+          "invalid_count": 0,
+          "note": "development feasibility only; not final quality evaluation"
+        },
+        "translated_explicit_target:generation": {
+          "n": 8,
+          "seconds": 244.769,
+          "eos_count": 0,
+          "invalid_count": null,
+          "note": "development feasibility only; not final quality evaluation"
+        },
+        "direct_prefix_length_control:selection": {
+          "n": 8,
+          "seconds": 5.413,
+          "eos_count": 8,
+          "invalid_count": 0,
+          "note": "development feasibility only; not final quality evaluation"
+        },
+        "direct_prefix_length_control:generation": {
+          "n": 8,
+          "seconds": 91.961,
+          "eos_count": 8,
+          "invalid_count": null,
+          "note": "development feasibility only; not final quality evaluation"
+        }
+      }
+    },
+    "mn": {
+      "articles": 10,
+      "translation_chunks": 20,
+      "articles_with_operational_translation_flags": 6,
+      "translation_flag_counts": {
+        "non_eos_chunk_stop": 5,
+        "no_han_in_chunk": 2
+      },
+      "translation_seconds": 1536.3890000000001,
+      "mean_source_tokens": 2742.2,
+      "mean_translated_tokens": 1977.5,
+      "articles_with_missing_decimal_number_strings": 3,
+      "downstream": {
+        "direct_explicit_target:selection": {
+          "n": 4,
+          "seconds": 9.572,
+          "eos_count": 4,
+          "invalid_count": 0,
+          "note": "development feasibility only; not final quality evaluation"
+        },
+        "direct_explicit_target:generation": {
+          "n": 4,
+          "seconds": 65.444,
+          "eos_count": 3,
+          "invalid_count": null,
+          "note": "development feasibility only; not final quality evaluation"
+        },
+        "translated_explicit_target:selection": {
+          "n": 4,
+          "seconds": 5.439,
+          "eos_count": 4,
+          "invalid_count": 0,
+          "note": "development feasibility only; not final quality evaluation"
+        },
+        "translated_explicit_target:generation": {
+          "n": 4,
+          "seconds": 98.953,
+          "eos_count": 1,
+          "invalid_count": null,
+          "note": "development feasibility only; not final quality evaluation"
+        },
+        "direct_prefix_length_control:selection": {
+          "n": 4,
+          "seconds": 5.459,
+          "eos_count": 4,
+          "invalid_count": 0,
+          "note": "development feasibility only; not final quality evaluation"
+        },
+        "direct_prefix_length_control:generation": {
+          "n": 4,
+          "seconds": 78.53,
+          "eos_count": 2,
+          "invalid_count": null,
+          "note": "development feasibility only; not final quality evaluation"
+        }
+      }
+    },
+    "ug": {
+      "articles": 10,
+      "translation_chunks": 22,
+      "articles_with_operational_translation_flags": 0,
+      "translation_flag_counts": {},
+      "translation_seconds": 495.416,
+      "mean_source_tokens": 3299.3,
+      "mean_translated_tokens": 604.2,
+      "articles_with_missing_decimal_number_strings": 4,
+      "downstream": {
+        "direct_explicit_target:selection": {
+          "n": 10,
+          "seconds": 28.844,
+          "eos_count": 10,
+          "invalid_count": 0,
+          "note": "development feasibility only; not final quality evaluation"
+        },
+        "direct_explicit_target:generation": {
+          "n": 10,
+          "seconds": 107.36,
+          "eos_count": 10,
+          "invalid_count": null,
+          "note": "development feasibility only; not final quality evaluation"
+        },
+        "translated_explicit_target:selection": {
+          "n": 10,
+          "seconds": 7.691,
+          "eos_count": 10,
+          "invalid_count": 0,
+          "note": "development feasibility only; not final quality evaluation"
+        },
+        "translated_explicit_target:generation": {
+          "n": 10,
+          "seconds": 170.126,
+          "eos_count": 6,
+          "invalid_count": null,
+          "note": "development feasibility only; not final quality evaluation"
+        },
+        "direct_prefix_length_control:selection": {
+          "n": 10,
+          "seconds": 7.669,
+          "eos_count": 10,
+          "invalid_count": 0,
+          "note": "development feasibility only; not final quality evaluation"
+        },
+        "direct_prefix_length_control:generation": {
+          "n": 10,
+          "seconds": 75.942,
+          "eos_count": 10,
+          "invalid_count": null,
+          "note": "development feasibility only; not final quality evaluation"
+        }
+      }
+    }
+  },
+  "limitations": [
+    "The same 4-bit model performs translation and downstream inference, so errors are correlated and this is a self-translation pipeline.",
+    "Chinese-script presence and digit overlap do not validate translation correctness.",
+    "Independent chunks lose discourse context; translation can omit, add, shorten or normalize information.",
+    "Explicit target-language generation changes the original main prompt: compare with a matched direct control, not only the earlier baseline.",
+    "The length control changes source coverage and cannot remove all length/content confounding.",
+    "Development-only 10-article results are feasibility diagnostics, not final model-quality estimates."
+  ],
+  "operational_gate_passed": false,
+  "completion": {
+    "config_id": "cmhg_pivot_gate_v1",
+    "run_identity": "0f5cd25f9b2456d8166452c41aca39ffcbd4bd3e98babc2231939ae86c097f3b",
+    "completed_at_utc": "2026-12-02T10:10:32.184311+00:00",
+    "article_count": 30,
+    "events_sha256": "9301847842a45e8b2b9cf52b16d452e660a757db151af09fe5f323752c2903ec",
+    "main_evaluation_status": "not started; gate is development only"
+  },
+  "decision_date": "2026-12-02",
+  "decision": "do not promote this self-translation configuration to main comparison; prioritize article/order controls and drafting",
+  "source_files": {
+    "gate_summary.json": "6c6d546a38cfb3a64874616a664f5c19ec9665a608574b1a3e2d6ffb9dd92873",
+    "events.jsonl": "9301847842a45e8b2b9cf52b16d452e660a757db151af09fe5f323752c2903ec"
+  },
+  "semantic_review_status": "unconfirmed; initial word-level issue recorded separately"
+}

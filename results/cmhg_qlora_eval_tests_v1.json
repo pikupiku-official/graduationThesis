@@ -1,0 +1,12 @@
+{
+  "date_jst": "2026-12-07",
+  "tests_passed": 7,
+  "all_passed": true,
+  "scope": "synthetic CPU integrity/pairing/selection-gate checks; no generator or quality evaluation",
+  "code_sha256": {
+    "tools/cmhg_qlora_eval.py": "070f3783afc78334fe29588fd0065b995b11c3d903f48276e18372e8ace8906d",
+    "tools/run_cmhg_qlora_eval.py": "aa5bb380e75f8bc6d517afbd1ab3476ee057e160e18d830bf0aa6fc4a03d8d37",
+    "tools/summarize_cmhg_qlora_eval.py": "b709719fcf6f6e14636ff46ab01ad014df51a598a57da2abfffcd94f215da9e2",
+    "tools/test_cmhg_qlora_eval.py": "7d375e8f8f698db9b0c949b5668420f25bd3ea81b453d8c35e8608af4ac06cca"
+  }
+}

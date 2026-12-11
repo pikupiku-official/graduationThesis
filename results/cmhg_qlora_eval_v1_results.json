@@ -1,0 +1,352 @@
+{
+  "config_id": "cmhg_qlora_eval_v1",
+  "run_identity": "7c993432da26dbf5cd628aaebb55a61f64f8f5d2847239ccad932b147892dc45",
+  "prediction_sha256": {
+    "before": "f2d8ebe590165cde68343a7f8e7f245df1528aaf1c138c3b6f2007599770f550",
+    "after": "a8c13463fd02eff86f43f125edac88d6a54153486198aa742f068d1eb3286bd6"
+  },
+  "selected_epoch": 1,
+  "selected_commit_sha256": "4427a4fdeb8334f56611d20e59fac7c3ecc894eeecc30f5b809eb7774dc7aa95",
+  "validation": {
+    "0": {
+      "macro_mean_example_nll": 1.2038337672336235,
+      "languages": {
+        "bo": {
+          "n": 30,
+          "mean_example_nll": 1.0111529196302096
+        },
+        "mn": {
+          "n": 30,
+          "mean_example_nll": 1.1107037544250489
+        },
+        "ug": {
+          "n": 30,
+          "mean_example_nll": 1.4896446276456117
+        }
+      }
+    },
+    "1": {
+      "macro_mean_example_nll": 0.7079623085136214,
+      "languages": {
+        "bo": {
+          "n": 30,
+          "mean_example_nll": 0.6403505941232045
+        },
+        "mn": {
+          "n": 30,
+          "mean_example_nll": 0.7397274605929851
+        },
+        "ug": {
+          "n": 30,
+          "mean_example_nll": 0.7438088708246747
+        }
+      }
+    },
+    "2": {
+      "macro_mean_example_nll": 0.716995544007255,
+      "languages": {
+        "bo": {
+          "n": 30,
+          "mean_example_nll": 0.6493202360967795
+        },
+        "mn": {
+          "n": 30,
+          "mean_example_nll": 0.7219722161690394
+        },
+        "ug": {
+          "n": 30,
+          "mean_example_nll": 0.779694179755946
+        }
+      }
+    }
+  },
+  "metric_note": [
+    "mean per-article chrF-style character 1-6gram beta2 with NFC/whitespace normalization including spaces",
+    "strict four-choice accuracy; invalid responses count incorrect"
+  ],
+  "comparison": "after minus before for the same language/article ID; two-sided percentile article bootstrap 95% interval, seed42, 2000 resamples per language; no tuning or significance-driven checkpoint changes",
+  "languages": {
+    "bo": {
+      "mean_article_chrF": {
+        "n": 500,
+        "before": 0.4052655854297092,
+        "after": 0.4195041424731796,
+        "after_minus_before": {
+          "mean": 0.014238557043470372,
+          "ci95": [
+            -0.0035989183235907263,
+            0.03378858624736203
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "char_lcs_f1": {
+        "n": 500,
+        "before": 0.4647151931174223,
+        "after": 0.5226384665823327,
+        "after_minus_before": {
+          "mean": 0.057923273464910455,
+          "ci95": [
+            0.04101705368998357,
+            0.0758690275205948
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "empty_generation_rate": {
+        "n": 500,
+        "before": 0.0,
+        "after": 0.0,
+        "after_minus_before": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "generation_token_limit_rate": {
+        "n": 500,
+        "before": 0.12,
+        "after": 0.024,
+        "after_minus_before": {
+          "mean": -0.096,
+          "ci95": [
+            -0.13,
+            -0.064
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "selection_accuracy": {
+        "n": 500,
+        "before": 0.932,
+        "after": 0.948,
+        "after_minus_before": {
+          "mean": 0.016,
+          "ci95": [
+            0.002,
+            0.032
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "invalid_choice_rate": {
+        "n": 500,
+        "before": 0.0,
+        "after": 0.0,
+        "after_minus_before": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      }
+    },
+    "mn": {
+      "mean_article_chrF": {
+        "n": 500,
+        "before": 0.3207749477583119,
+        "after": 0.4099364611028716,
+        "after_minus_before": {
+          "mean": 0.08916151334455973,
+          "ci95": [
+            0.06084879944048103,
+            0.11868509150390638
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "char_lcs_f1": {
+        "n": 500,
+        "before": 0.39900989851964286,
+        "after": 0.45963436860532003,
+        "after_minus_before": {
+          "mean": 0.06062447008567725,
+          "ci95": [
+            0.0346577389789318,
+            0.08749991742028132
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "empty_generation_rate": {
+        "n": 500,
+        "before": 0.0,
+        "after": 0.0,
+        "after_minus_before": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "generation_token_limit_rate": {
+        "n": 500,
+        "before": 0.14,
+        "after": 0.214,
+        "after_minus_before": {
+          "mean": 0.074,
+          "ci95": [
+            0.032,
+            0.118
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "selection_accuracy": {
+        "n": 500,
+        "before": 0.886,
+        "after": 0.88,
+        "after_minus_before": {
+          "mean": -0.006,
+          "ci95": [
+            -0.038,
+            0.026
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "invalid_choice_rate": {
+        "n": 500,
+        "before": 0.0,
+        "after": 0.066,
+        "after_minus_before": {
+          "mean": 0.066,
+          "ci95": [
+            0.044,
+            0.088
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      }
+    },
+    "ug": {
+      "mean_article_chrF": {
+        "n": 500,
+        "before": 0.41750889505718836,
+        "after": 0.43939531987736946,
+        "after_minus_before": {
+          "mean": 0.021886424820181133,
+          "ci95": [
+            0.0035461346566383004,
+            0.04029901868971273
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "char_lcs_f1": {
+        "n": 500,
+        "before": 0.5083866073679876,
+        "after": 0.5332881349101373,
+        "after_minus_before": {
+          "mean": 0.0249015275421496,
+          "ci95": [
+            0.00860761715907082,
+            0.04068752261700816
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "empty_generation_rate": {
+        "n": 500,
+        "before": 0.0,
+        "after": 0.0,
+        "after_minus_before": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "generation_token_limit_rate": {
+        "n": 500,
+        "before": 0.006,
+        "after": 0.034,
+        "after_minus_before": {
+          "mean": 0.028,
+          "ci95": [
+            0.012,
+            0.046
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "selection_accuracy": {
+        "n": 500,
+        "before": 0.948,
+        "after": 0.958,
+        "after_minus_before": {
+          "mean": 0.01,
+          "ci95": [
+            -0.006,
+            0.026
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "invalid_choice_rate": {
+        "n": 500,
+        "before": 0.0,
+        "after": 0.0,
+        "after_minus_before": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      }
+    }
+  },
+  "semantic_review_status": "not performed; string similarity does not establish content correctness",
+  "limitations": [
+    "one fixed model/adapter/cohort and seed; no training-seed uncertainty",
+    "article bootstrap on this fixed cohort; no causal localization of understanding versus generation",
+    "fresh paired before differs in implementation provenance from historical direct outputs"
+  ]
+}

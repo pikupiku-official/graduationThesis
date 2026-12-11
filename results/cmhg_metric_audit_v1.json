@@ -1,0 +1,116 @@
+{
+  "audit_id": "cmhg_metric_audit_v1",
+  "audit_date_jst": "2026-12-07",
+  "scope": "posthoc rescoring of saved predictions; no inference or semantic evaluation",
+  "run_identity": "4cef9cdaf52c5d718cd8408af346c316a84156d190ad3807c57bb6c655566dd2",
+  "sacrebleu_version": "2.5.1",
+  "python": "3.12.10",
+  "dependencies": {
+    "sacrebleu": "2.5.1",
+    "numpy": "2.5.5",
+    "regex": "2026.12.6",
+    "portalocker": "4.4.2",
+    "tabulate": "0.10.0",
+    "colorama": "0.4.6",
+    "lxml": "6.2.1"
+  },
+  "common_preprocessing": "Unicode NFC, collapse whitespace, strip; case preserved",
+  "common_parameters": {
+    "char_order": 6,
+    "word_order": 0,
+    "beta": 2,
+    "lowercase": false,
+    "eps_smoothing": false
+  },
+  "scale": "all scores divided by 100 for SacreBLEU; range 0..1",
+  "input_sha256": {
+    "outputs/cmhg_main_v1_direct/generation.jsonl": "afe9fc307a3f771d6805f256f0a5cdb1c6315ffcd0ee96bd1bb0d33541349572",
+    "outputs/cmhg_main_v1_direct/selection.jsonl": "2f9980166852fb79e2cd4b24ec7d3b09e71488a829fa32de2aa65d987bc6eed1",
+    "outputs/cmhg_main_v1_direct/generation_metrics.json": "a01fd63f6373d02a9285bc50c9c5309c87dedd1653c176ee09983cc75b8e0844",
+    "outputs/cmhg_main_v1_direct/completion.json": "8e7553a42a07ab4285c9b53e83c0e5d904f01064711acec2f0887df39d5bcd03",
+    "experiments/cmhg_main_v1/protocol.json": "5d5895bad9436ba893d420602b9ceb9871f54d53d377f9e23242caf2c978086a",
+    "experiments/cmhg_main_v1/cohort.json": "3200748c0747581f15f77ca501c5cec9f885ccad6c5749e8d527918e463a3454",
+    "tools/evaluate_cmhg_outputs.py": "de7aed2f2a6e66c3cb6d45e0a42fbeef651161cb69e4b7955a238cf0c0a7aabf",
+    "tools/audit_cmhg_metrics.py": "12cf297545cd0afe46a0c45d65340adf7a622c7e6e6645957a4eef680f338958"
+  },
+  "sacrebleu_source_sha256": "96190e0779f0b923afb2e6f5ecc72df60434a11d37f20123e6f8fed481508575",
+  "fixtures": [
+    {
+      "case": "identical_short",
+      "local": 1.0,
+      "sacrebleu_whitespace_true": 1.0
+    },
+    {
+      "case": "different_short",
+      "local": 0.0,
+      "sacrebleu_whitespace_true": 0.0
+    },
+    {
+      "case": "whitespace",
+      "local": 0.3944174757281553,
+      "sacrebleu_whitespace_true": 0.3944174757281553
+    },
+    {
+      "case": "nfc",
+      "local": 1.0,
+      "sacrebleu_whitespace_true": 1.0
+    },
+    {
+      "case": "collapse_whitespace",
+      "local": 1.0,
+      "sacrebleu_whitespace_true": 1.0
+    },
+    {
+      "case": "one_empty",
+      "local": 0.0,
+      "sacrebleu_whitespace_true": 0.0
+    },
+    {
+      "case": "both_empty",
+      "local": 1.0,
+      "sacrebleu_whitespace_true": 0.0
+    }
+  ],
+  "languages": {
+    "bo": {
+      "n": 500,
+      "empty_prediction": 0,
+      "empty_reference": 0,
+      "local_sentence_mean": 0.4052655854297092,
+      "sacrebleu_whitespace_true_sentence_mean": 0.4052655854297092,
+      "matched_settings_max_abs_difference": 3.3306690738754696e-16,
+      "sacrebleu_default_sentence_mean": 0.40560747638158845,
+      "default_minus_local_mean": 0.00034189095187925345,
+      "sacrebleu_whitespace_true_corpus": 0.4130421647754978,
+      "sacrebleu_default_corpus": 0.4134920852108823
+    },
+    "mn": {
+      "n": 500,
+      "empty_prediction": 0,
+      "empty_reference": 0,
+      "local_sentence_mean": 0.3207749477583119,
+      "sacrebleu_whitespace_true_sentence_mean": 0.3207749477583119,
+      "matched_settings_max_abs_difference": 2.220446049250313e-16,
+      "sacrebleu_default_sentence_mean": 0.29738353559028147,
+      "default_minus_local_mean": -0.023391412168030423,
+      "sacrebleu_whitespace_true_corpus": 0.30501793752263884,
+      "sacrebleu_default_corpus": 0.28103358535656375
+    },
+    "ug": {
+      "n": 500,
+      "empty_prediction": 0,
+      "empty_reference": 0,
+      "local_sentence_mean": 0.4175088950571883,
+      "sacrebleu_whitespace_true_sentence_mean": 0.4175088950571883,
+      "matched_settings_max_abs_difference": 3.3306690738754696e-16,
+      "sacrebleu_default_sentence_mean": 0.4161194714062299,
+      "default_minus_local_mean": -0.001389423650958399,
+      "sacrebleu_whitespace_true_corpus": 0.42204502542455613,
+      "sacrebleu_default_corpus": 0.41911351350838105
+    }
+  },
+  "signatures": {
+    "whitespace_true": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:yes|version:2.5.1",
+    "default": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.5.1"
+  }
+}

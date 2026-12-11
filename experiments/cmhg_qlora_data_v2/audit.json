@@ -1,0 +1,156 @@
+{
+  "config_id": "cmhg_qlora_data_v2",
+  "scope": [
+    "Short complete articles only; not representative of all CMHG training candidates or the main evaluation length distribution.",
+    "Near-duplicate guarantees apply to the declared character-set metric within all protected bodies plus the bounded audit pool, not the graph of all unselected full-data rows or semantic same-event relations.",
+    "Annotated URLs are observable only via full-data exact-body matches; unobserved URLs remain unresolved.",
+    "Raw full-data labels and article-headline correspondence have not been independently validated.",
+    "A 1024-token data cap is not evidence that the 14B model can train at that length; resource and save/reload gates remain required."
+  ],
+  "annotated_rows": 9000,
+  "unique_protected_bodies": 8912,
+  "development_ids_including_options": {
+    "bo": 386,
+    "mn": 380,
+    "ug": 399
+  },
+  "all_development_exposures_covered_by_annotated_protection": true,
+  "source_sha256": {
+    "bo/average_score_4_or_higher.csv": "497dbc1d5492a9dd1f91a27af7372f3857d031f34ec260819b2db6b9d5746795",
+    "bo/average_score_below_4.csv": "087f226f3b8ca966269e606bc628274e56010d6226ce59d006c89e1edd6c8fa6",
+    "bo/bo-all.csv": "41d60cd5a9e7d480bd3f2ded02759b149c5a4478f80cedd48f134ec45c7a0284",
+    "mn/average_score_4_or_higher.csv": "40d8a3e458195a85347cfc1e8764491630c220863510fd324e6a805d0ac8b2a4",
+    "mn/average_score_below_4.csv": "98c36ec49741f13c849c299b842855f777ca3a0d69c534de094b789d515f0ed0",
+    "mn/mn-all.csv": "db11109607b085700143fc8236983c269cb4cc06ce7b2323716ceb01a2c73301",
+    "ug/average_score_4_or_higher.csv": "2dcc8e9495f7f07f475e9f2ea941590973016b7a4c46e3145096062e1b26f93c",
+    "ug/average_score_below_4.csv": "9e0b57367ea41d655319666c653936c2f56158423df50085b63d92047478264a",
+    "ug/ug-3.csv": "1c53272054b3042c9e46c53350c9fea6ffef67f699a5b16046909232bf024467"
+  },
+  "development_source_sha256": {
+    "outputs/cmhg_generation_qwen3_14b_dev100_8192.jsonl": "912d599b3aae073d819d9114d77861db805e5f9617528bc2d69c6c31a71279ef",
+    "outputs/cmhg_generation_qwen3_14b_dev100_8192_max384.jsonl": "df0bbd8e78038bca41fc97cb07f980234b19644bde09e405b1221dcb5df4cd15",
+    "outputs/cmhg_selection_qwen3_14b_dev100_8192.jsonl": "97b89e5cc08e522daa67fe928a9794f212325c4f99bfbd1dd2a15f6d85b9d227",
+    "outputs/cmhg_generation_qwen3_14b_smoke8192.jsonl": "542c83dad1a5a3730d6d3993b1838011b372065505186b4c8aeda990c90ed584",
+    "outputs/cmhg_selection_qwen3_14b_smoke8192.jsonl": "9a5752797629c61a9ac9018c64f929ed9d98850e26f3cb8f9ca2b6c2371ccc7f",
+    "outputs/cmhg_dev20_generate.jsonl": "132f80931a121dfa90c82decfafc6d0367c92f99b78ddb08646697ca4952b23e",
+    "outputs/cmhg_smoke_generate.jsonl": "f0d7d63dba5862e5dc1eca763d241f233d88cbf7f03739daefe79a735a3576ee",
+    "experiments/cmhg_dev_ids.json": "30f490176f26af424db0a7abca54bab1e930ac97d4535d63d9ece710db3b0e17"
+  },
+  "tokenizer_version": "5.17.0",
+  "tokenizer_chat_template_sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8",
+  "eos_token_id": 151645,
+  "candidate_statistics": {
+    "bo": {
+      "full_rows": 98439,
+      "exclude_own_title_in_body": 3944,
+      "exclude_character_bounds": 6047,
+      "exclude_protected_id_body_or_title": 2872,
+      "exclude_eligible_body_duplicate": 13384,
+      "token_inspection": {
+        "shortlist_examined": 4030,
+        "exclude_sequence_limit": 3425,
+        "exclude_target_token_bounds": 5
+      },
+      "audit_pool": 600
+    },
+    "mn": {
+      "full_rows": 51946,
+      "exclude_protected_id_body_or_title": 2641,
+      "exclude_character_bounds": 4542,
+      "exclude_own_title_in_body": 2878,
+      "exclude_eligible_body_duplicate": 6732,
+      "exclude_missing_field_or_url": 1,
+      "token_inspection": {
+        "shortlist_examined": 5314,
+        "exclude_sequence_limit": 4525,
+        "exclude_target_token_bounds": 189
+      },
+      "audit_pool": 600
+    },
+    "ug": {
+      "full_rows": 50600,
+      "exclude_protected_id_body_or_title": 2359,
+      "exclude_character_bounds": 20525,
+      "exclude_own_title_in_body": 3174,
+      "exclude_eligible_body_duplicate": 4458,
+      "exclude_missing_field_or_url": 26,
+      "token_inspection": {
+        "shortlist_examined": 2251,
+        "exclude_sequence_limit": 1650,
+        "exclude_short_article": 1
+      },
+      "audit_pool": 600
+    }
+  },
+  "component_audit": {
+    "near_pairs": 475,
+    "near_protected_candidate_pairs": 116,
+    "exact_link_operations": {
+      "body": 0,
+      "title": 144,
+      "url": 3
+    },
+    "candidate_nodes_rejected_in_protected_components": {
+      "bo": 31,
+      "mn": 1,
+      "ug": 7
+    },
+    "selected_counts": {
+      "bo": 330,
+      "mn": 330,
+      "ug": 330
+    }
+  },
+  "checks": {
+    "selected_protected_component_overlap": 0,
+    "selected_protected_body_title_observed_url_overlap": 0,
+    "selected_component_reuse": 0,
+    "training_validation_component_overlap": 0,
+    "truncated_examples": 0,
+    "prompt_mask_and_target_eos_alignment": "passed"
+  },
+  "token_statistics": {
+    "bo": {
+      "train": {
+        "n": 300,
+        "max_sequence_tokens": 1023,
+        "mean_sequence_tokens": 744.28,
+        "min_sequence_tokens": 271
+      },
+      "validation": {
+        "n": 30,
+        "max_sequence_tokens": 987,
+        "mean_sequence_tokens": 750.5333333333333,
+        "min_sequence_tokens": 430
+      }
+    },
+    "mn": {
+      "train": {
+        "n": 300,
+        "max_sequence_tokens": 1012,
+        "mean_sequence_tokens": 689.69,
+        "min_sequence_tokens": 196
+      },
+      "validation": {
+        "n": 30,
+        "max_sequence_tokens": 1006,
+        "mean_sequence_tokens": 693.6333333333333,
+        "min_sequence_tokens": 194
+      }
+    },
+    "ug": {
+      "train": {
+        "n": 300,
+        "max_sequence_tokens": 1024,
+        "mean_sequence_tokens": 596.4466666666667,
+        "min_sequence_tokens": 209
+      },
+      "validation": {
+        "n": 30,
+        "max_sequence_tokens": 1022,
+        "mean_sequence_tokens": 555.4666666666667,
+        "min_sequence_tokens": 170
+      }
+    }
+  }
+}

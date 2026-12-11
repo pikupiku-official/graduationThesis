@@ -1,0 +1,22 @@
+{
+  "config_id": "cmhg_pivot_gate_v1",
+  "frozen_at_utc": "2026-12-02T09:03:44.960426+00:00",
+  "purpose": "development-only translation feasibility; not a quality benchmark",
+  "files": {
+    "protocol.json": "efbea7edfd51725344c76ec4174a4410165b1e78d2ae2be32330ee12a62548d8",
+    "cohort.json": "fd1042d39a1acebe1e987d2e34693686f5f7d2af27aa38b0b32addde07576f13"
+  },
+  "source_sha256": {
+    "outputs/cmhg_generation_qwen3_14b_dev100_8192_max384.jsonl": "df0bbd8e78038bca41fc97cb07f980234b19644bde09e405b1221dcb5df4cd15",
+    "outputs/cmhg_selection_qwen3_14b_dev100_8192.jsonl": "97b89e5cc08e522daa67fe928a9794f212325c4f99bfbd1dd2a15f6d85b9d227",
+    "data/raw/cmhg/71e854248c3af4f12ad04abfb85848a0d648ae9e/bo/average_score_4_or_higher.csv": "497dbc1d5492a9dd1f91a27af7372f3857d031f34ec260819b2db6b9d5746795",
+    "data/raw/cmhg/71e854248c3af4f12ad04abfb85848a0d648ae9e/mn/average_score_4_or_higher.csv": "40d8a3e458195a85347cfc1e8764491630c220863510fd324e6a805d0ac8b2a4",
+    "data/raw/cmhg/71e854248c3af4f12ad04abfb85848a0d648ae9e/ug/average_score_4_or_higher.csv": "2dcc8e9495f7f07f475e9f2ea941590973016b7a4c46e3145096062e1b26f93c"
+  },
+  "code_sha256": {
+    "tools/prepare_cmhg_pivot_gate.py": "fb7f610fc2aaf834e116453f2be6a407b66066069ca8df7c766ab7dfe94f9ee5",
+    "tools/cmhg_pivot_common.py": "dabd8e1915d0ae6db002f85cbb19a01e51b8c904fed7133a3fc45b53b9e82f77",
+    "tools/cmhg_main_common.py": "f348bfb1ea5a44efa07ea6c3e04b75d07765649ab28ad03c45f1c6924b2a4a5b"
+  },
+  "base_freeze_sha256": "da9f33dfcca420403a17574f3c448567332bb35d15dcf2653856602ee394476a"
+}

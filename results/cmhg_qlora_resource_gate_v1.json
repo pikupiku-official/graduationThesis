@@ -1,0 +1,323 @@
+{
+  "config_id": "cmhg_qlora_resource_gate_v1",
+  "date_jst": "2026-12-07",
+  "scope": "technical resource and checkpoint roundtrip on six training examples; not an adaptation-quality experiment",
+  "status": "declared_six_case_resource_and_fresh_reload_checks_passed",
+  "main_training_run_started": false,
+  "quality_evaluated": false,
+  "settings": {
+    "config_id": "cmhg_qlora_resource_gate_v1",
+    "decision_date_jst": "2026-12-07",
+    "scope": "technical resource and checkpoint roundtrip on six training examples; not an adaptation-quality experiment",
+    "data_config_id": "cmhg_qlora_data_v2",
+    "model_id": "Qwen/Qwen3-14B",
+    "model_revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+    "seed": 42,
+    "example_rule": "per language choose longest sequence and longest target; ties by sequence length then ID; never use validation or main evaluation",
+    "languages": [
+      "bo",
+      "mn",
+      "ug"
+    ],
+    "sequence_limit": 1024,
+    "microbatch_size": 1,
+    "gradient_accumulation": 6,
+    "optimizer_updates": 2,
+    "learning_rate": 0.0001,
+    "optimizer": "torch AdamW",
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "epsilon": 1e-08,
+    "weight_decay": 0.0,
+    "max_grad_norm": 1.0,
+    "lora": {
+      "r": 8,
+      "alpha": 16,
+      "dropout": 0.05,
+      "target_modules": "all-linear",
+      "bias": "none"
+    },
+    "quantization": "NF4",
+    "double_quant": false,
+    "compute_dtype": "bfloat16",
+    "base_preparation": "PEFT prepare_model_for_kbit_training; unquantized parameters promoted to float32; same preparation on reload",
+    "gradient_checkpointing": true,
+    "use_reentrant": false,
+    "attention": "sdpa",
+    "use_cache": false,
+    "loss": "mean cross entropy on supervised target/EOS prediction positions only; each microbatch loss divided by six",
+    "roundtrip": {
+      "fresh_process": true,
+      "adapter_tensor_equality": "exact",
+      "optimizer_state_equality": "exact",
+      "logits_positions": "first eight supervised prediction positions plus final EOS prediction position, unique",
+      "logits_atol": 1e-05,
+      "logits_rtol": 1e-05
+    },
+    "dependencies": {
+      "torch": "2.14.0+cu130",
+      "transformers": "5.17.0",
+      "accelerate": "1.15.0",
+      "bitsandbytes": "0.50.2",
+      "peft": "0.22.0"
+    },
+    "on_failure": "preserve failure and checkpoint; no automatic length reduction or reuse as a main run",
+    "probe_adapter_policy": "technical-only checkpoint under ignored outputs; never initialize the main adaptation run from this checkpoint"
+  },
+  "cases": [
+    {
+      "language": "bo",
+      "id": "10567",
+      "sequence_tokens": 1023,
+      "prompt_tokens": 928,
+      "target_tokens": 94
+    },
+    {
+      "language": "mn",
+      "id": "20487",
+      "sequence_tokens": 1012,
+      "prompt_tokens": 751,
+      "target_tokens": 260
+    },
+    {
+      "language": "ug",
+      "id": "9374",
+      "sequence_tokens": 1024,
+      "prompt_tokens": 993,
+      "target_tokens": 30
+    },
+    {
+      "language": "bo",
+      "id": "12674",
+      "sequence_tokens": 877,
+      "prompt_tokens": 562,
+      "target_tokens": 314
+    },
+    {
+      "language": "mn",
+      "id": "22209",
+      "sequence_tokens": 829,
+      "prompt_tokens": 446,
+      "target_tokens": 382
+    },
+    {
+      "language": "ug",
+      "id": "44350",
+      "sequence_tokens": 348,
+      "prompt_tokens": 194,
+      "target_tokens": 153
+    }
+  ],
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "total_device_bytes": 17102864384,
+  "trainable_parameters": 32112640,
+  "maximum_allocated_bytes": 15945321984,
+  "maximum_reserved_bytes": 17477664768,
+  "allocator_note": "PyTorch accounting, not physical resident VRAM or a guarantee for every training input",
+  "microsteps": [
+    {
+      "update_window": 1,
+      "language": "bo",
+      "id": "10567",
+      "sequence_tokens": 1023,
+      "target_tokens": 94,
+      "seconds": 5.138774799999737,
+      "peak_allocated_bytes": 15558517248,
+      "peak_reserved_bytes": 17093885952
+    },
+    {
+      "update_window": 1,
+      "language": "mn",
+      "id": "20487",
+      "sequence_tokens": 1012,
+      "target_tokens": 260,
+      "seconds": 4.850989299999128,
+      "peak_allocated_bytes": 15672244224,
+      "peak_reserved_bytes": 17093885952
+    },
+    {
+      "update_window": 1,
+      "language": "ug",
+      "id": "9374",
+      "sequence_tokens": 1024,
+      "target_tokens": 30,
+      "seconds": 3.891420599999037,
+      "peak_allocated_bytes": 15688420864,
+      "peak_reserved_bytes": 17093885952
+    },
+    {
+      "update_window": 1,
+      "language": "bo",
+      "id": "12674",
+      "sequence_tokens": 877,
+      "target_tokens": 314,
+      "seconds": 4.361912099999245,
+      "peak_allocated_bytes": 15474740736,
+      "peak_reserved_bytes": 17093885952
+    },
+    {
+      "update_window": 1,
+      "language": "mn",
+      "id": "22209",
+      "sequence_tokens": 829,
+      "target_tokens": 382,
+      "seconds": 3.8882468000010704,
+      "peak_allocated_bytes": 15416909312,
+      "peak_reserved_bytes": 17093885952
+    },
+    {
+      "update_window": 1,
+      "language": "ug",
+      "id": "44350",
+      "sequence_tokens": 348,
+      "target_tokens": 153,
+      "seconds": 1.963372199999867,
+      "peak_allocated_bytes": 14706615296,
+      "peak_reserved_bytes": 17093885952
+    },
+    {
+      "update_window": 2,
+      "language": "bo",
+      "id": "10567",
+      "sequence_tokens": 1023,
+      "target_tokens": 94,
+      "seconds": 3.8898207999991428,
+      "peak_allocated_bytes": 15815418368,
+      "peak_reserved_bytes": 17477664768
+    },
+    {
+      "update_window": 2,
+      "language": "mn",
+      "id": "20487",
+      "sequence_tokens": 1012,
+      "target_tokens": 260,
+      "seconds": 4.839425300000585,
+      "peak_allocated_bytes": 15929145344,
+      "peak_reserved_bytes": 17477664768
+    },
+    {
+      "update_window": 2,
+      "language": "ug",
+      "id": "9374",
+      "sequence_tokens": 1024,
+      "target_tokens": 30,
+      "seconds": 3.889412500000617,
+      "peak_allocated_bytes": 15945321984,
+      "peak_reserved_bytes": 17477664768
+    },
+    {
+      "update_window": 2,
+      "language": "bo",
+      "id": "12674",
+      "sequence_tokens": 877,
+      "target_tokens": 314,
+      "seconds": 4.36292979999962,
+      "peak_allocated_bytes": 15731641856,
+      "peak_reserved_bytes": 17477664768
+    },
+    {
+      "update_window": 2,
+      "language": "mn",
+      "id": "22209",
+      "sequence_tokens": 829,
+      "target_tokens": 382,
+      "seconds": 3.8843230000002222,
+      "peak_allocated_bytes": 15673810432,
+      "peak_reserved_bytes": 17477664768
+    },
+    {
+      "update_window": 2,
+      "language": "ug",
+      "id": "44350",
+      "sequence_tokens": 348,
+      "target_tokens": 153,
+      "seconds": 1.961232999999993,
+      "peak_allocated_bytes": 14963516416,
+      "peak_reserved_bytes": 17477664768
+    }
+  ],
+  "optimizer_updates_verified": 2,
+  "adapter_tensor_equality": "exact",
+  "optimizer_state_equality": "exact",
+  "rng_restored": true,
+  "logits_roundtrip": [
+    {
+      "language": "bo",
+      "id": "10567",
+      "prediction_positions": 9,
+      "vocabulary_size": 151936,
+      "max_absolute_difference": 0.0,
+      "argmax_equal": true
+    },
+    {
+      "language": "mn",
+      "id": "20487",
+      "prediction_positions": 9,
+      "vocabulary_size": 151936,
+      "max_absolute_difference": 0.0,
+      "argmax_equal": true
+    },
+    {
+      "language": "ug",
+      "id": "9374",
+      "prediction_positions": 9,
+      "vocabulary_size": 151936,
+      "max_absolute_difference": 0.0,
+      "argmax_equal": true
+    },
+    {
+      "language": "bo",
+      "id": "12674",
+      "prediction_positions": 9,
+      "vocabulary_size": 151936,
+      "max_absolute_difference": 0.0,
+      "argmax_equal": true
+    },
+    {
+      "language": "mn",
+      "id": "22209",
+      "prediction_positions": 9,
+      "vocabulary_size": 151936,
+      "max_absolute_difference": 0.0,
+      "argmax_equal": true
+    },
+    {
+      "language": "ug",
+      "id": "44350",
+      "prediction_positions": 9,
+      "vocabulary_size": 151936,
+      "max_absolute_difference": 0.0,
+      "argmax_equal": true
+    }
+  ],
+  "checkpoint_files": {
+    "probe_adapter/adapter_config.json": {
+      "sha256": "f60cbbdd3c0ce4f4b7b0e5935618d6d652aa5b8beb94cd61d77d535feff9357b",
+      "bytes": 1282
+    },
+    "probe_adapter/adapter_model.safetensors": {
+      "sha256": "0e4c8d5f6ad5eceafbed2a6abc3a826abd0c62d32d424e9070a6c4b7c2e8073a",
+      "bytes": 128524896
+    },
+    "probe_adapter/README.md": {
+      "sha256": "195c7e3b9a7e725c2cf1c377067146545bed7ac963fc5c5a707d146d9e38ceb4",
+      "bytes": 5182
+    },
+    "optimizer_rng.pt": {
+      "sha256": "a25ada863a58d8651f82e58c9e799ff184ec48996683c4f933067ac02c6952b2",
+      "bytes": 257374981
+    },
+    "roundtrip_logits.safetensors": {
+      "sha256": "62c3606bd2ff925ef0024310784d8fd693017ba1bb0f85ca91ac6d03d71f9d6a",
+      "bytes": 32818680
+    }
+  },
+  "evidence_sha256": {
+    "outputs/cmhg_qlora_resource_gate_v1/probe.json": "867baaddd3fe1ff20b056694f54001961fde41c17597f2088480ce2badfdf044",
+    "outputs/cmhg_qlora_resource_gate_v1/reload.json": "4edb06fb8fbb21b0623da573887cf28756cc85f08430bd3b12bd93fb00d1f9e9",
+    "experiments/cmhg_qlora_resource_gate_v1/freeze.json": "5a2904778c098bd52e649ef4a8ff3a0994e1ddb8c454fa016e56b5575e26fdf5",
+    "tools/export_cmhg_qlora_resource.py": "660bc06036480592409b2a84ca5f2dce5815a81ede824e75dcb2b9c505bc84a6"
+  }
+}

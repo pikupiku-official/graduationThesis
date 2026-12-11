@@ -1,0 +1,133 @@
+{
+  "config_id": "cmhg_main_v1",
+  "recorded_at_utc": "2026-12-01T08:25:28.864179+00:00",
+  "status": "preparation complete; direct experiment running at this snapshot; quality not evaluated",
+  "run_identity": "4cef9cdaf52c5d718cd8408af346c316a84156d190ad3807c57bb6c655566dd2",
+  "code_commit": "cb42cefbaf5c2125f521c9121fe3352b0152c308",
+  "working_tree_dirty": true,
+  "code_sha256": {
+    "tools/run_cmhg_main.py": "0236ab9be6a109b88fc88348ed0a28cf0c0d7e1b384a325a9b576fae31a7201d",
+    "tools/cmhg_main_common.py": "f348bfb1ea5a44efa07ea6c3e04b75d07765649ab28ad03c45f1c6924b2a4a5b",
+    "tools/evaluate_cmhg_outputs.py": "de7aed2f2a6e66c3cb6d45e0a42fbeef651161cb69e4b7955a238cf0c0a7aabf",
+    "tools/summarize_cmhg_main.py": "8da688d5e74414b234778248c651988ddb3d33050053b3150ae122b909ba90a4"
+  },
+  "frozen_files": {
+    "protocol.json": "5d5895bad9436ba893d420602b9ceb9871f54d53d377f9e23242caf2c978086a",
+    "cohort.json": "3200748c0747581f15f77ca501c5cec9f885ccad6c5749e8d527918e463a3454",
+    "selection.json": "c688327f6398b1f113948fa6ff553213faa87908df7d4f3482abcdb28f7cd59e",
+    "audit.json": "6bc7d6e685af2e41e6876018dc32c0d1d4fa8afda753cadf1e455c031633987d"
+  },
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "libraries": {
+    "torch": "2.14.0+cu130",
+    "transformers": "5.17.0",
+    "bitsandbytes": "0.50.2",
+    "accelerate": "1.15.0",
+    "tokenizers": "0.23.2"
+  },
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "preflight": {
+    "selection": {
+      "max_prompt_tokens": 8523,
+      "rows": 1500
+    },
+    "generation": {
+      "max_prompt_tokens": 8149,
+      "rows": 1500
+    }
+  },
+  "integrity_tests": {
+    "command": ".venv/Scripts/python.exe tools/test_cmhg_main.py",
+    "passed": 10
+  },
+  "languages": {
+    "bo": {
+      "annotated_rows": 3000,
+      "development_exposed_ids_including_options": 386,
+      "near_duplicate_pairs": 195,
+      "exclusions_in_filter_order": {
+        "development_or_low_score_component": 423,
+        "score_at_or_below_4": 1
+      },
+      "eligible_before_component_title_dedup": 2477,
+      "selected_count": 500,
+      "dev_id_overlap": 0,
+      "dev_body_overlap": 0,
+      "selected_unique_components": 500,
+      "selected_with_observed_url": 136,
+      "selected_title_substring_in_body": 31,
+      "correct_position_counts": {
+        "4": 125,
+        "2": 125,
+        "1": 125,
+        "3": 125
+      },
+      "training_split_status": "not prepared; full-data near-duplicate audit deferred until QLoRA"
+    },
+    "mn": {
+      "annotated_rows": 3000,
+      "development_exposed_ids_including_options": 380,
+      "near_duplicate_pairs": 81,
+      "exclusions_in_filter_order": {
+        "development_or_low_score_component": 388,
+        "score_at_or_below_4": 17,
+        "duplicate_id": 4,
+        "embedded_first_line_title": 1
+      },
+      "eligible_before_component_title_dedup": 2521,
+      "selected_count": 500,
+      "dev_id_overlap": 0,
+      "dev_body_overlap": 0,
+      "selected_unique_components": 500,
+      "selected_with_observed_url": 177,
+      "selected_title_substring_in_body": 32,
+      "correct_position_counts": {
+        "2": 125,
+        "3": 125,
+        "1": 125,
+        "4": 125
+      },
+      "training_split_status": "not prepared; full-data near-duplicate audit deferred until QLoRA"
+    },
+    "ug": {
+      "annotated_rows": 3000,
+      "development_exposed_ids_including_options": 399,
+      "near_duplicate_pairs": 120,
+      "exclusions_in_filter_order": {
+        "development_or_low_score_component": 415,
+        "body_tokens_over_budget": 173,
+        "score_at_or_below_4": 5
+      },
+      "eligible_before_component_title_dedup": 2356,
+      "selected_count": 500,
+      "dev_id_overlap": 0,
+      "dev_body_overlap": 0,
+      "selected_unique_components": 500,
+      "selected_with_observed_url": 189,
+      "selected_title_substring_in_body": 75,
+      "correct_position_counts": {
+        "2": 125,
+        "1": 125,
+        "4": 125,
+        "3": 125
+      },
+      "training_split_status": "not prepared; full-data near-duplicate audit deferred until QLoRA"
+    }
+  },
+  "progress_snapshot": {
+    "run_identity": "4cef9cdaf52c5d718cd8408af346c316a84156d190ad3807c57bb6c655566dd2",
+    "completed": 9,
+    "expected": 3000,
+    "last_task": "selection",
+    "last_language": "bo",
+    "last_article_id": "17076",
+    "updated_at_utc": "2026-12-01T08:25:07.180546+00:00"
+  },
+  "limitations": [
+    "Near duplicate audit is limited to annotated articles and the specified lexical metric; full-data training deduplication is not complete.",
+    "Annotated CSVs lack URLs: source linkage is available only for NFC-normalized body matches found in full CSVs; document genre remains unverified.",
+    "Hard negatives are surface-similar, not verified semantic or same-event negatives.",
+    "Excluded long articles, embedded first-line titles and development-related clusters limit the population to which results apply.",
+    "Bootstrap intervals describe this fixed evaluation cohort; they do not guarantee power or causal identification."
+  ]
+}

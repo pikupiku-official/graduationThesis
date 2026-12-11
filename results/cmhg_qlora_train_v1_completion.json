@@ -1,0 +1,92 @@
+{
+  "config_id": "cmhg_qlora_train_v1",
+  "status": "training_complete_main_quality_not_evaluated",
+  "completed_at_utc": "2026-12-07T14:56:00.790431+00:00",
+  "completed_at_jst": "2026-12-07T23:56:00.790431+09:00",
+  "run_identity": "9b9892a78aac68ac592b752bf770e9098b209cf6f6d0cbbefe023731fb2e5bc5",
+  "model_id": "Qwen/Qwen3-14B",
+  "model_revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+  "optimizer_updates": 300,
+  "epochs": 2,
+  "microbatches": 1800,
+  "microbatches_by_language": {
+    "bo": 600,
+    "mn": 600,
+    "ug": 600
+  },
+  "train_examples_per_epoch": 900,
+  "validation_examples": 90,
+  "validation": {
+    "0": {
+      "macro_mean_example_nll": 1.2038337672336235,
+      "languages": {
+        "bo": {
+          "n": 30,
+          "mean_example_nll": 1.0111529196302096
+        },
+        "mn": {
+          "n": 30,
+          "mean_example_nll": 1.1107037544250489
+        },
+        "ug": {
+          "n": 30,
+          "mean_example_nll": 1.4896446276456117
+        }
+      }
+    },
+    "1": {
+      "macro_mean_example_nll": 0.7079623085136214,
+      "languages": {
+        "bo": {
+          "n": 30,
+          "mean_example_nll": 0.6403505941232045
+        },
+        "mn": {
+          "n": 30,
+          "mean_example_nll": 0.7397274605929851
+        },
+        "ug": {
+          "n": 30,
+          "mean_example_nll": 0.7438088708246747
+        }
+      }
+    },
+    "2": {
+      "macro_mean_example_nll": 0.716995544007255,
+      "languages": {
+        "bo": {
+          "n": 30,
+          "mean_example_nll": 0.6493202360967795
+        },
+        "mn": {
+          "n": 30,
+          "mean_example_nll": 0.7219722161690394
+        },
+        "ug": {
+          "n": 30,
+          "mean_example_nll": 0.779694179755946
+        }
+      }
+    }
+  },
+  "selected_epoch": 1,
+  "selected_checkpoint": "checkpoints/update_00150",
+  "selected_commit_sha256": "4427a4fdeb8334f56611d20e59fac7c3ecc894eeecc30f5b809eb7774dc7aa95",
+  "training_completion_sha256": "9fbc8a7ac04710d2d06b906063feda79e226e75568e0e0a79bc5b90000aeb873",
+  "implementation_freeze_sha256": "df5ba694e0d726f4008c1456b54c56b3431f6002f8e60b0679597836cd36ac14",
+  "saved_checkpoint_count": 31,
+  "checkpoint_commit_chain_verified": true,
+  "final_and_selected_artifact_hashes_verified": true,
+  "all_1800_microbatches_match_fixed_order": true,
+  "failure_records": 0,
+  "dependencies": {
+    "torch": "2.14.0+cu130",
+    "transformers": "5.17.0",
+    "accelerate": "1.15.0",
+    "bitsandbytes": "0.50.2",
+    "peft": "0.22.0"
+  },
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "main_evaluation_status": "not complete; separate paired evaluation required",
+  "semantic_evaluation_status": "human/expert evaluation outside scope; validation NLL is not semantic quality evidence"
+}

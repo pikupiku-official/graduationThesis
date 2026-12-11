@@ -1,0 +1,8 @@
+{
+  "date_jst": "2026-12-07",
+  "tests_passed": 5,
+  "scope": "CPU stochastic uninterrupted versus resumed training; not a model quality test or cross-hardware determinism guarantee",
+  "tests_sha256": "7f65b9e9ed2d9c9f687fa38c5b1ee2e8063b904fcd52d7b47954acb7748af7e3",
+  "engine_sha256": "57a5d717a56942aeb3e3044e26bb24b95e65e9a1f9a5cb6842eaff39cc5c728d",
+  "exact_cpu_continuation": true
+}

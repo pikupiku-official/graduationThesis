@@ -1,0 +1,53 @@
+{
+  "config_id": "cmhg_qlora_eval_v1",
+  "status": "paired_evaluation_running_before_condition",
+  "recorded_at_utc": "2026-12-07T15:20:37.849180+00:00",
+  "recorded_at_jst": "2026-12-08T00:20:37.849180+09:00",
+  "started_at_utc": "2026-12-07T15:14:17.013827+00:00",
+  "run_identity": "7c993432da26dbf5cd628aaebb55a61f64f8f5d2847239ccad932b147892dc45",
+  "evaluation_freeze_sha256": "6e876cb78251ff0ce8f55c4d056abce03d5ece11ca315255d7fb656b4094f2fb",
+  "pipeline_launcher_sha256": "f1ebef66578cbcf73b269f0b4f530900584c71f86aa8c229c92770b344426165",
+  "pipeline_plan_sha256": "7d5c6c0e447c5b0e699543c940b8c785b0bd555225e74d95dd56023c8ad73c4e",
+  "launcher_cpu_checks": {
+    "sequential_success_order": true,
+    "stop_after_first_nonzero_stage": true
+  },
+  "selected_epoch": 1,
+  "selected_commit_sha256": "4427a4fdeb8334f56611d20e59fac7c3ecc894eeecc30f5b809eb7774dc7aa95",
+  "adapter_route_check": {
+    "status": "selected_adapter_load_and_dtype_checks_passed",
+    "artifact_sha256": "6952f725a1bd9a142dbc26b698a8989491c7d5028693cabf78fe062bb2553052",
+    "scope": "loading only; no forward, generation or model quality evaluation",
+    "base_dtypes_unchanged": true,
+    "adapter_dtype": "torch.float32"
+  },
+  "before_complete_rows_at_snapshot": 14,
+  "before_complete_rows_by_task": {
+    "selection": 7,
+    "generation": 7
+  },
+  "before_verified_source_prefix_bytes": 28382,
+  "before_verified_source_prefix_sha256": "8b4013172063523c48d13d9eec2524d28acdfc7e68de023de9fc048df6e848d5",
+  "before_manifest_sha256": "857b079d12e81b86b5a75b094efd8f4be0301e06f1c125268bd58ed1207f9d34",
+  "before_signature_sha256": "7ed0daa7602b9aaa9aae3049976b8304e66d7945dc104abf68886b34410cf5df",
+  "before_base_signature_matches_adapter_loading_check": true,
+  "all_snapshot_records_match_frozen_inputs": true,
+  "expected_before_rows": 3000,
+  "expected_after_rows": 3000,
+  "expected_total_rows": 6000,
+  "after_started_at_snapshot": false,
+  "environment": {
+    "dependencies": {
+      "torch": "2.14.0+cu130",
+      "transformers": "5.17.0",
+      "accelerate": "1.15.0",
+      "bitsandbytes": "0.50.2",
+      "peft": "0.22.0"
+    },
+    "python": "3.12.10",
+    "cuda": "13.0",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti"
+  },
+  "quality_status": "not evaluated; snapshot validation is integrity-only; wait for complete paired outputs",
+  "semantic_evaluation_status": "human/expert evaluation outside study scope"
+}

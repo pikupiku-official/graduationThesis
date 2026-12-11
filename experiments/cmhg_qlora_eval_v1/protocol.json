@@ -1,0 +1,22 @@
+{
+  "config_id": "cmhg_qlora_eval_v1",
+  "decision_date_jst": "2026-12-07",
+  "scope": "prospective paired generation and selection evaluation; no generator execution during preparation",
+  "cohort_config_id": "cmhg_main_v1",
+  "training_config_id": "cmhg_qlora_train_v1",
+  "conditions": ["before", "after"],
+  "old_direct_outputs": "preserve; acquire a fresh before condition with the identical explicit inference route",
+  "tasks": ["selection", "generation"],
+  "expected_predictions_per_condition": 3000,
+  "base_route": "fresh fixed NF4 base in bfloat16, no training preparation, SDPA, double quantization false, use_cache true",
+  "adapter_route": "after only: validation-selected epoch-1/2 checkpoint, FP32 LoRA parameters, evaluation mode",
+  "generate": {"do_sample": false, "enable_thinking": false, "generation_max_new_tokens": 384, "selection_max_new_tokens": 8},
+  "selection": "training completion required for both conditions; select solely using the fixed validation rule; do not inspect main outputs to select or tune",
+  "primary_metrics": ["mean per-article chrF-style character 1-6gram beta2 with NFC/whitespace normalization including spaces", "strict four-choice accuracy; invalid responses count incorrect"],
+  "secondary_metrics": ["character LCS F1", "empty generation rate", "generation token-limit rate", "invalid choice rate"],
+  "comparison": "after minus before for the same language/article ID; two-sided percentile article bootstrap 95% interval, seed42, 2000 resamples per language; no tuning or significance-driven checkpoint changes",
+  "bootstrap": {"seed": 42, "resamples": 2000},
+  "resume": "append and fsync one complete JSONL record; validate identity, prompt/body/reference/choices and strict parsing; reject duplicates and incomplete trailing lines without deleting them",
+  "on_failure": "preserve outputs; no automatic changes to length, precision, cohort or adapter",
+  "quality_status": "not evaluated"
+}

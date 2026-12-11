@@ -1,0 +1,64 @@
+{
+  "config_id": "cmhg_cino_bertscore_v1",
+  "date_jst": "2026-12-09",
+  "controls_sha256": "3320c1dbb7d793ec6d7b9242f4262fe1d6f69c359f3ffe14f94b0e06fc320b99",
+  "historical_summary_sha256": "e27f5ee93feca457f03f15c4206fee90f69a788a06c51952f5267a75d1926b22",
+  "exporter_sha256": "0dc551e716a7ce3b745caeff16545490a213eb54b20b91d1d9d7e28073020b74",
+  "languages": {
+    "bo": {
+      "identity": {
+        "n": 10,
+        "F1_mean": 0.9999999940395355,
+        "F1_min": 0.9999999403953552,
+        "F1_max": 1.0000001192092896
+      },
+      "wrong_reference": {
+        "n": 10,
+        "F1_mean": 0.9859859943389893,
+        "F1_min": 0.9823012351989746,
+        "F1_max": 0.9885107278823853
+      }
+    },
+    "mn": {
+      "identity": {
+        "n": 10,
+        "F1_mean": 0.9999999880790711,
+        "F1_min": 0.9999998807907104,
+        "F1_max": 1.0
+      },
+      "number_string_changed": {
+        "n": 1,
+        "F1_mean": 0.9997721314430237,
+        "F1_min": 0.9997721314430237,
+        "F1_max": 0.9997721314430237
+      },
+      "wrong_reference": {
+        "n": 10,
+        "F1_mean": 0.9858585834503174,
+        "F1_min": 0.9844607710838318,
+        "F1_max": 0.9876158833503723
+      }
+    },
+    "ug": {
+      "identity": {
+        "n": 10,
+        "F1_mean": 0.9999999880790711,
+        "F1_min": 0.9999998807907104,
+        "F1_max": 1.0000001192092896
+      },
+      "number_string_changed": {
+        "n": 2,
+        "F1_mean": 0.9994248449802399,
+        "F1_min": 0.9993360042572021,
+        "F1_max": 0.9995136857032776
+      },
+      "wrong_reference": {
+        "n": 10,
+        "F1_mean": 0.9390591025352478,
+        "F1_min": 0.9245220422744751,
+        "F1_max": 0.9537624716758728
+      }
+    }
+  },
+  "interpretation": "High off-diagonal reference similarity and weak response to three decimal-string perturbations; descriptive controls, not validated factuality discrimination. No layer/IDF/rescaling changes made after observing these scores."
+}

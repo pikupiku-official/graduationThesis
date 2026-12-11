@@ -1,0 +1,71 @@
+{
+  "config_id": "cmhg_qlora_train_v1",
+  "status": "training_running_at_start_snapshot_not_complete",
+  "recorded_at_utc": "2026-12-07T13:27:22.810830+00:00",
+  "recorded_at_jst": "2026-12-07T22:27:22.810830+09:00",
+  "started_at_utc": "2026-12-07T13:20:26.917063+00:00",
+  "run_identity": "9b9892a78aac68ac592b752bf770e9098b209cf6f6d0cbbefe023731fb2e5bc5",
+  "implementation_freeze_sha256": "df5ba694e0d726f4008c1456b54c56b3431f6002f8e60b0679597836cd36ac14",
+  "cpu_test_evidence_sha256": "9ba819c1adbd1c7281b594c17b1158e1724e5a35bd4d6867560b1ae58c557efd",
+  "cpu_tests_passed": 5,
+  "cpu_exact_stochastic_continuation": true,
+  "train_examples_per_epoch": 900,
+  "validation_examples": 90,
+  "epochs": 2,
+  "maximum_optimizer_updates": 300,
+  "committed_optimizer_updates": 10,
+  "committed_microbatches": 60,
+  "committed_microbatches_by_language": {
+    "bo": 20,
+    "mn": 20,
+    "ug": 20
+  },
+  "committed_checkpoint": "outputs/cmhg_qlora_train_v1/checkpoints/update_00010",
+  "committed_checkpoint_sha256": "1d70fc90112413f5d9dc69e44d8872c70f54b6b406f56bd285f826ed5b06e283",
+  "checkpoint_artifact_hashes_verified": 5,
+  "complete_checkpoint_updates": [
+    0,
+    10
+  ],
+  "committed_training_order_matches_fixed_prefix": true,
+  "committed_update_diagnostics_finite": true,
+  "completed_validation_epochs": [
+    0
+  ],
+  "observed_progress_at_snapshot": {
+    "status": "running",
+    "identity": "9b9892a78aac68ac592b752bf770e9098b209cf6f6d0cbbefe023731fb2e5bc5",
+    "pid": 38896,
+    "observed_optimizer_updates": 12,
+    "committed_optimizer_updates": 10,
+    "maximum_optimizer_updates": 300,
+    "next_epoch": 0,
+    "next_micro_index": 72,
+    "validation_epochs_complete": [
+      0
+    ],
+    "elapsed_attempt_seconds": 402.93968369999857,
+    "updated_at_utc": "2026-12-07T13:27:09.857360+00:00"
+  },
+  "gpu": "NVIDIA GeForce RTX 5060 Ti",
+  "dependencies": {
+    "torch": "2.14.0+cu130",
+    "transformers": "5.17.0",
+    "accelerate": "1.15.0",
+    "bitsandbytes": "0.50.2",
+    "peft": "0.22.0"
+  },
+  "source_model_revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+  "initialization": "original fixed base and fresh seed-42 adapter; no probe adapter",
+  "quality_evaluation": "not executed; initial validation and partial training do not establish quality improvement",
+  "remaining": [
+    "complete training and epoch validation",
+    "verify selected checkpoint",
+    "implement and execute paired generation/selection evaluation"
+  ],
+  "preservation_checks": {
+    "fixed_code_and_artifact_hashes_verified": 32,
+    "existing_direct_and_control_prediction_hashes_verified": 3,
+    "large_outputs_logs_and_isolated_dependencies_gitignored": true
+  }
+}

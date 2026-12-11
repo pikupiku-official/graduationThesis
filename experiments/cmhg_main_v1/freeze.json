@@ -1,0 +1,17 @@
+{
+  "config_id": "cmhg_main_v1",
+  "frozen_at_utc": "2026-12-01T08:19:05.915567+00:00",
+  "status": "fixed before main-model output inspection",
+  "git_commit": "cb42cefbaf5c2125f521c9121fe3352b0152c308",
+  "code_sha256": {
+    "tools/prepare_cmhg_main.py": "08d5c87500e8c258f49f4be368dc456b3e67f02712f28bb54285cd358cd6ce57",
+    "tools/cmhg_main_common.py": "f348bfb1ea5a44efa07ea6c3e04b75d07765649ab28ad03c45f1c6924b2a4a5b",
+    "tools/prepare_selection_candidates.py": "39ba36fc0a2fc8909aa13857b72f1df10dbfdc2ac960e96efb5cc68d24986173"
+  },
+  "files": {
+    "protocol.json": "5d5895bad9436ba893d420602b9ceb9871f54d53d377f9e23242caf2c978086a",
+    "cohort.json": "3200748c0747581f15f77ca501c5cec9f885ccad6c5749e8d527918e463a3454",
+    "selection.json": "c688327f6398b1f113948fa6ff553213faa87908df7d4f3482abcdb28f7cd59e",
+    "audit.json": "6bc7d6e685af2e41e6876018dc32c0d1d4fa8afda753cadf1e455c031633987d"
+  }
+}

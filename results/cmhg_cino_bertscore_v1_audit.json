@@ -1,0 +1,105 @@
+{
+  "config_id": "cmhg_cino_bertscore_v1",
+  "date_jst": "2026-12-09",
+  "scope": "Post-hoc tokenizer coverage, distributions and rank association; not a development-side adoption gate or semantic validation",
+  "source": {
+    "condition": "historical_direct",
+    "source_sha256": "afe9fc307a3f771d6805f256f0a5cdb1c6315ffcd0ee96bd1bb0d33541349572",
+    "completion_sha256": "8e7553a42a07ab4285c9b53e83c0e5d904f01064711acec2f0887df39d5bcd03",
+    "source_identity": "4cef9cdaf52c5d718cd8408af346c316a84156d190ad3807c57bb6c655566dd2"
+  },
+  "summary_sha256": "e27f5ee93feca457f03f15c4206fee90f69a788a06c51952f5267a75d1926b22",
+  "audit_code_sha256": "7037b50304fb7da0177065d60f3550d2ccdc1b3b9e63cb282c3aab77e5351530",
+  "chrf_code_sha256": "de7aed2f2a6e66c3cb6d45e0a42fbeef651161cb69e4b7955a238cf0c0a7aabf",
+  "tokenizer_class": "XLMRobertaTokenizer",
+  "unk_token_id": 3,
+  "languages": {
+    "bo": {
+      "n": 500,
+      "tokenizer": {
+        "prediction": {
+          "n": 500,
+          "non_special_tokens": 12989,
+          "unknown_tokens": 0,
+          "unknown_token_fraction": 0.0,
+          "texts_containing_unknown": 0,
+          "empty_token_sequences": 0
+        },
+        "reference_title": {
+          "n": 500,
+          "non_special_tokens": 7618,
+          "unknown_tokens": 0,
+          "unknown_token_fraction": 0.0,
+          "texts_containing_unknown": 0,
+          "empty_token_sequences": 0
+        }
+      },
+      "F1_distribution": {
+        "min": 0.9691765904426575,
+        "p05": 0.9805702239274978,
+        "median": 0.9885070323944092,
+        "p95": 0.995885145664215,
+        "max": 1.0
+      },
+      "spearman_chrf_cino_F1": 0.8167292797291407
+    },
+    "mn": {
+      "n": 500,
+      "tokenizer": {
+        "prediction": {
+          "n": 500,
+          "non_special_tokens": 20844,
+          "unknown_tokens": 0,
+          "unknown_token_fraction": 0.0,
+          "texts_containing_unknown": 0,
+          "empty_token_sequences": 0
+        },
+        "reference_title": {
+          "n": 500,
+          "non_special_tokens": 12667,
+          "unknown_tokens": 0,
+          "unknown_token_fraction": 0.0,
+          "texts_containing_unknown": 0,
+          "empty_token_sequences": 0
+        }
+      },
+      "F1_distribution": {
+        "min": 0.9126682281494141,
+        "p05": 0.9381215780973434,
+        "median": 0.9879600703716278,
+        "p95": 0.9957722842693328,
+        "max": 0.9991466999053955
+      },
+      "spearman_chrf_cino_F1": 0.9222282795805142
+    },
+    "ug": {
+      "n": 500,
+      "tokenizer": {
+        "prediction": {
+          "n": 500,
+          "non_special_tokens": 15428,
+          "unknown_tokens": 1,
+          "unknown_token_fraction": 6.481721545242416e-05,
+          "texts_containing_unknown": 1,
+          "empty_token_sequences": 0
+        },
+        "reference_title": {
+          "n": 500,
+          "non_special_tokens": 14226,
+          "unknown_tokens": 0,
+          "unknown_token_fraction": 0.0,
+          "texts_containing_unknown": 0,
+          "empty_token_sequences": 0
+        }
+      },
+      "F1_distribution": {
+        "min": 0.9248461127281189,
+        "p05": 0.9397989124059677,
+        "median": 0.9617723226547241,
+        "p95": 0.9903402239084244,
+        "max": 1.0
+      },
+      "spearman_chrf_cino_F1": 0.8459422963744158
+    }
+  }
+}

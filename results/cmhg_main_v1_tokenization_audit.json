@@ -1,0 +1,707 @@
+{
+  "analysis_id": "cmhg_main_v1_tokenization_audit_v1",
+  "purpose": "Post-hoc descriptive audit; not a causal test, new generation, or quality validation",
+  "audit_date_jst": "2026-12-08",
+  "dataset_revision": "71e854248c3af4f12ad04abfb85848a0d648ae9e",
+  "tokenizer_model": "Qwen/Qwen3-14B",
+  "tokenizer_revision": "40c069824f4251a91eefaf281ebe4c544efd3e18",
+  "tokenizer_json_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "tokenizers_version": "0.23.2",
+  "code_sha256": "3f82554247de795d859f24d14629340b585906535c88bee8f23a80c98ef02760",
+  "main_run_identity": "4cef9cdaf52c5d718cd8408af346c316a84156d190ad3807c57bb6c655566dd2",
+  "prediction_sha256": "afe9fc307a3f771d6805f256f0a5cdb1c6315ffcd0ee96bd1bb0d33541349572",
+  "main_summary_sha256": "6b5cf9e164ceffec573a9931ade35cc3595f7f2b03cd2bc0f6ad33d697b588a1",
+  "cohort_sha256": "3200748c0747581f15f77ca501c5cec9f885ccad6c5749e8d527918e463a3454",
+  "generation_budget": 384,
+  "metric_definition": "Tokenize standalone NFC/whitespace-collapsed/stripped text, no special tokens; Unicode codepoints, not grapheme clusters. Article-level ratios summarized by language. Nonspace variant changes only the denominator.",
+  "validation": {
+    "main_freeze_verified": true,
+    "source_csv_hashes_verified": true,
+    "prediction_hash_verified": true,
+    "nfc_source_alignment_verified": true,
+    "all_1500_body_token_counts_match_original_and_cohort": true,
+    "all_stop_counts_match_published_summary": true,
+    "gpu_model_loaded": false,
+    "new_generations": 0
+  },
+  "languages": {
+    "bo": {
+      "n": 500,
+      "raw_body_tokens": {
+        "n": 500,
+        "mean": 2616.06,
+        "median": 2337.0,
+        "p95": 5802.350000000001,
+        "min": 168,
+        "max": 6785
+      },
+      "raw_reference_tokens": {
+        "n": 500,
+        "mean": 101.964,
+        "median": 94.0,
+        "p95": 188.0,
+        "min": 7,
+        "max": 302
+      },
+      "reference_text_over_budget_count": 0,
+      "reference_text_plus_one_eos_over_budget_count": 0,
+      "hit_limit_count": 60,
+      "hit_limit_rate": 0.12,
+      "hit_limit_reference_text_fits_budget_count": 60,
+      "hit_limit_reference_text_plus_eos_fits_budget_count": 60,
+      "body": {
+        "codepoints": {
+          "n": 500,
+          "mean": 1927.898,
+          "median": 1718.5,
+          "p95": 4299.650000000001,
+          "min": 130,
+          "max": 4971
+        },
+        "nonspace_codepoints": {
+          "n": 500,
+          "mean": 1901.244,
+          "median": 1692.5,
+          "p95": 4211.1,
+          "min": 129,
+          "max": 4898
+        },
+        "tokens": {
+          "n": 500,
+          "mean": 2616.206,
+          "median": 2340.5,
+          "p95": 5802.350000000001,
+          "min": 169,
+          "max": 6785
+        },
+        "tokens_per_codepoint": {
+          "n": 500,
+          "mean": 1.353812103726864,
+          "median": 1.3662222477316182,
+          "p95": 1.404439714482284,
+          "min": 0.5741324921135647,
+          "max": 1.4456521739130435
+        },
+        "tokens_per_nonspace_codepoint": {
+          "n": 500,
+          "mean": 1.3728288046938197,
+          "median": 1.3841854756350076,
+          "p95": 1.4237320757610612,
+          "min": 0.6243567753001715,
+          "max": 1.4661417322834647
+        }
+      },
+      "reference": {
+        "codepoints": {
+          "n": 500,
+          "mean": 74.004,
+          "median": 68.5,
+          "p95": 137.05,
+          "min": 6,
+          "max": 222
+        },
+        "nonspace_codepoints": {
+          "n": 500,
+          "mean": 73.922,
+          "median": 68.5,
+          "p95": 137.05,
+          "min": 6,
+          "max": 222
+        },
+        "tokens": {
+          "n": 500,
+          "mean": 101.96,
+          "median": 94.0,
+          "p95": 188.0,
+          "min": 7,
+          "max": 302
+        },
+        "tokens_per_codepoint": {
+          "n": 500,
+          "mean": 1.3773489803932795,
+          "median": 1.375534188034188,
+          "p95": 1.486630247268545,
+          "min": 1.0588235294117647,
+          "max": 1.75
+        },
+        "tokens_per_nonspace_codepoint": {
+          "n": 500,
+          "mean": 1.3793512665319356,
+          "median": 1.3782135794330914,
+          "p95": 1.4909538002980627,
+          "min": 1.0588235294117647,
+          "max": 1.75
+        }
+      },
+      "prediction": {
+        "codepoints": {
+          "n": 500,
+          "mean": 127.948,
+          "median": 106.0,
+          "p95": 273.05,
+          "min": 12,
+          "max": 318
+        },
+        "nonspace_codepoints": {
+          "n": 500,
+          "mean": 127.762,
+          "median": 106.0,
+          "p95": 273.05,
+          "min": 12,
+          "max": 318
+        },
+        "tokens": {
+          "n": 500,
+          "mean": 176.676,
+          "median": 145.0,
+          "p95": 384.0,
+          "min": 13,
+          "max": 384
+        },
+        "tokens_per_codepoint": {
+          "n": 500,
+          "mean": 1.375329473347842,
+          "median": 1.373913043478261,
+          "p95": 1.4694032158317873,
+          "min": 1.0833333333333333,
+          "max": 1.5933609958506223
+        },
+        "tokens_per_nonspace_codepoint": {
+          "n": 500,
+          "mean": 1.3772538947244999,
+          "median": 1.3779442092695104,
+          "p95": 1.471337513061651,
+          "min": 1.0833333333333333,
+          "max": 1.6
+        }
+      },
+      "stopping_subgroups": {
+        "eos": {
+          "n": 440,
+          "raw_reference_tokens": {
+            "n": 440,
+            "mean": 103.6,
+            "median": 95.0,
+            "p95": 188.05,
+            "min": 7,
+            "max": 302
+          },
+          "reference_tokens_per_codepoint": {
+            "n": 440,
+            "mean": 1.3765716439928395,
+            "median": 1.375534188034188,
+            "p95": 1.4842449592449594,
+            "min": 1.0588235294117647,
+            "max": 1.75
+          },
+          "prediction_codepoints": {
+            "n": 440,
+            "mean": 108.26136363636364,
+            "median": 97.0,
+            "p95": 197.0,
+            "min": 12,
+            "max": 279
+          },
+          "prediction_reference_codepoint_ratio": {
+            "n": 440,
+            "mean": 1.8181331902879019,
+            "median": 1.4745202558635395,
+            "p95": 4.130113636363638,
+            "min": 0.18396226415094338,
+            "max": 12.5
+          }
+        },
+        "max_new_tokens": {
+          "n": 60,
+          "raw_reference_tokens": {
+            "n": 60,
+            "mean": 89.96666666666667,
+            "median": 79.5,
+            "p95": 151.1,
+            "min": 23,
+            "max": 209
+          },
+          "reference_tokens_per_codepoint": {
+            "n": 60,
+            "mean": 1.383049447329839,
+            "median": 1.3775,
+            "p95": 1.5180459770114942,
+            "min": 1.2241379310344827,
+            "max": 1.5441176470588236
+          },
+          "prediction_codepoints": {
+            "n": 60,
+            "mean": 272.31666666666666,
+            "median": 269.0,
+            "p95": 298.4,
+            "min": 241,
+            "max": 318
+          },
+          "prediction_reference_codepoint_ratio": {
+            "n": 60,
+            "mean": 5.253917763768648,
+            "median": 4.426150121065375,
+            "p95": 10.970833333333333,
+            "min": 1.75,
+            "max": 17.866666666666667
+          }
+        }
+      }
+    },
+    "mn": {
+      "n": 500,
+      "raw_body_tokens": {
+        "n": 500,
+        "mean": 2808.708,
+        "median": 2705.0,
+        "p95": 5764.3,
+        "min": 3,
+        "max": 6587
+      },
+      "raw_reference_tokens": {
+        "n": 500,
+        "mean": 176.608,
+        "median": 157.0,
+        "p95": 339.1,
+        "min": 8,
+        "max": 597
+      },
+      "reference_text_over_budget_count": 14,
+      "reference_text_plus_one_eos_over_budget_count": 14,
+      "hit_limit_count": 70,
+      "hit_limit_rate": 0.14,
+      "hit_limit_reference_text_fits_budget_count": 67,
+      "hit_limit_reference_text_plus_eos_fits_budget_count": 67,
+      "body": {
+        "codepoints": {
+          "n": 500,
+          "mean": 2148.556,
+          "median": 2072.0,
+          "p95": 4447.1,
+          "min": 5,
+          "max": 4983
+        },
+        "nonspace_codepoints": {
+          "n": 500,
+          "mean": 1812.836,
+          "median": 1742.0,
+          "p95": 3749.3,
+          "min": 3,
+          "max": 4223
+        },
+        "tokens": {
+          "n": 500,
+          "mean": 2741.764,
+          "median": 2634.0,
+          "p95": 5638.2,
+          "min": 3,
+          "max": 6439
+        },
+        "tokens_per_codepoint": {
+          "n": 500,
+          "mean": 1.275981377285526,
+          "median": 1.2758620689655173,
+          "p95": 1.3148274987316084,
+          "min": 0.6,
+          "max": 1.3523131672597866
+        },
+        "tokens_per_nonspace_codepoint": {
+          "n": 500,
+          "mean": 1.5155580164568643,
+          "median": 1.5140001912242766,
+          "p95": 1.576173831126977,
+          "min": 1.0,
+          "max": 1.6554054054054055
+        }
+      },
+      "reference": {
+        "codepoints": {
+          "n": 500,
+          "mean": 133.916,
+          "median": 119.0,
+          "p95": 254.15000000000003,
+          "min": 6,
+          "max": 464
+        },
+        "nonspace_codepoints": {
+          "n": 500,
+          "mean": 113.16,
+          "median": 102.0,
+          "p95": 216.0,
+          "min": 6,
+          "max": 394
+        },
+        "tokens": {
+          "n": 500,
+          "mean": 171.676,
+          "median": 153.5,
+          "p95": 327.15000000000003,
+          "min": 8,
+          "max": 584
+        },
+        "tokens_per_codepoint": {
+          "n": 500,
+          "mean": 1.2806289631055938,
+          "median": 1.2803384310393655,
+          "p95": 1.347859025032938,
+          "min": 1.0,
+          "max": 1.45
+        },
+        "tokens_per_nonspace_codepoint": {
+          "n": 500,
+          "mean": 1.513216169537342,
+          "median": 1.5161290322580645,
+          "p95": 1.607494960601063,
+          "min": 1.0,
+          "max": 1.7058823529411764
+        }
+      },
+      "prediction": {
+        "codepoints": {
+          "n": 500,
+          "mean": 167.02,
+          "median": 122.0,
+          "p95": 510.0,
+          "min": 13,
+          "max": 584
+        },
+        "nonspace_codepoints": {
+          "n": 500,
+          "mean": 142.242,
+          "median": 102.5,
+          "p95": 438.0,
+          "min": 13,
+          "max": 520
+        },
+        "tokens": {
+          "n": 500,
+          "mean": 178.334,
+          "median": 149.5,
+          "p95": 384.0,
+          "min": 4,
+          "max": 384
+        },
+        "tokens_per_codepoint": {
+          "n": 500,
+          "mean": 1.1537929457000133,
+          "median": 1.2592592592592593,
+          "p95": 1.326812656526785,
+          "min": 0.2222222222222222,
+          "max": 1.3958333333333333
+        },
+        "tokens_per_nonspace_codepoint": {
+          "n": 500,
+          "mean": 1.3602473718126171,
+          "median": 1.4806015037593985,
+          "p95": 1.6164675021859516,
+          "min": 0.25,
+          "max": 1.7027027027027026
+        }
+      },
+      "stopping_subgroups": {
+        "eos": {
+          "n": 430,
+          "raw_reference_tokens": {
+            "n": 430,
+            "mean": 172.5093023255814,
+            "median": 155.0,
+            "p95": 331.0,
+            "min": 8,
+            "max": 597
+          },
+          "reference_tokens_per_codepoint": {
+            "n": 430,
+            "mean": 1.2791299426051028,
+            "median": 1.2794574351479722,
+            "p95": 1.3481884057971014,
+            "min": 1.0,
+            "max": 1.45
+          },
+          "prediction_codepoints": {
+            "n": 430,
+            "mean": 118.94651162790697,
+            "median": 106.0,
+            "p95": 228.55,
+            "min": 13,
+            "max": 278
+          },
+          "prediction_reference_codepoint_ratio": {
+            "n": 430,
+            "mean": 1.2551298344164807,
+            "median": 0.9138888888888889,
+            "p95": 2.9812500000000006,
+            "min": 0.1566265060240964,
+            "max": 12.166666666666666
+          }
+        },
+        "max_new_tokens": {
+          "n": 70,
+          "raw_reference_tokens": {
+            "n": 70,
+            "mean": 201.78571428571428,
+            "median": 175.0,
+            "p95": 349.04999999999995,
+            "min": 21,
+            "max": 520
+          },
+          "reference_tokens_per_codepoint": {
+            "n": 70,
+            "mean": 1.289837231894324,
+            "median": 1.2905162738496072,
+            "p95": 1.3430776237222954,
+            "min": 1.1764705882352942,
+            "max": 1.3583333333333334
+          },
+          "prediction_codepoints": {
+            "n": 70,
+            "mean": 462.3285714285714,
+            "median": 481.5,
+            "p95": 569.1,
+            "min": 281,
+            "max": 584
+          },
+          "prediction_reference_codepoint_ratio": {
+            "n": 70,
+            "mean": 3.8793994206671427,
+            "median": 3.2140994598621715,
+            "p95": 8.198333333333332,
+            "min": 1.1089494163424125,
+            "max": 17.58823529411765
+          }
+        }
+      }
+    },
+    "ug": {
+      "n": 500,
+      "raw_body_tokens": {
+        "n": 500,
+        "mean": 2893.216,
+        "median": 2582.5,
+        "p95": 6722.300000000001,
+        "min": 195,
+        "max": 8116
+      },
+      "raw_reference_tokens": {
+        "n": 500,
+        "mean": 67.918,
+        "median": 62.0,
+        "p95": 131.05,
+        "min": 12,
+        "max": 201
+      },
+      "reference_text_over_budget_count": 0,
+      "reference_text_plus_one_eos_over_budget_count": 0,
+      "hit_limit_count": 3,
+      "hit_limit_rate": 0.006,
+      "hit_limit_reference_text_fits_budget_count": 3,
+      "hit_limit_reference_text_plus_eos_fits_budget_count": 3,
+      "body": {
+        "codepoints": {
+          "n": 500,
+          "mean": 3918.638,
+          "median": 3511.0,
+          "p95": 9178.6,
+          "min": 262,
+          "max": 11078
+        },
+        "nonspace_codepoints": {
+          "n": 500,
+          "mean": 3428.182,
+          "median": 3064.0,
+          "p95": 8040.05,
+          "min": 227,
+          "max": 9691
+        },
+        "tokens": {
+          "n": 500,
+          "mean": 2892.264,
+          "median": 2582.5,
+          "p95": 6721.350000000001,
+          "min": 195,
+          "max": 8116
+        },
+        "tokens_per_codepoint": {
+          "n": 500,
+          "mean": 0.7369571904376969,
+          "median": 0.7378411013645033,
+          "p95": 0.7593063947143448,
+          "min": 0.6776007497656982,
+          "max": 0.7781324820430966
+        },
+        "tokens_per_nonspace_codepoint": {
+          "n": 500,
+          "mean": 0.8427808399836548,
+          "median": 0.843283610159869,
+          "p95": 0.8667163120567376,
+          "min": 0.7634635691657867,
+          "max": 0.9230769230769231
+        }
+      },
+      "reference": {
+        "codepoints": {
+          "n": 500,
+          "mean": 91.556,
+          "median": 83.0,
+          "p95": 174.10000000000002,
+          "min": 17,
+          "max": 262
+        },
+        "nonspace_codepoints": {
+          "n": 500,
+          "mean": 82.132,
+          "median": 75.0,
+          "p95": 155.0,
+          "min": 16,
+          "max": 234
+        },
+        "tokens": {
+          "n": 500,
+          "mean": 67.896,
+          "median": 62.0,
+          "p95": 131.0,
+          "min": 12,
+          "max": 201
+        },
+        "tokens_per_codepoint": {
+          "n": 500,
+          "mean": 0.7405798823843711,
+          "median": 0.7407407407407407,
+          "p95": 0.8100172413793104,
+          "min": 0.5964912280701754,
+          "max": 0.9166666666666666
+        },
+        "tokens_per_nonspace_codepoint": {
+          "n": 500,
+          "mean": 0.8240308906426146,
+          "median": 0.82380174291939,
+          "p95": 0.9116113945578231,
+          "min": 0.6521739130434783,
+          "max": 0.98
+        }
+      },
+      "prediction": {
+        "codepoints": {
+          "n": 500,
+          "mean": 108.308,
+          "median": 99.0,
+          "p95": 176.05,
+          "min": 36,
+          "max": 499
+        },
+        "nonspace_codepoints": {
+          "n": 500,
+          "mean": 95.536,
+          "median": 87.5,
+          "p95": 155.05,
+          "min": 32,
+          "max": 431
+        },
+        "tokens": {
+          "n": 500,
+          "mean": 81.606,
+          "median": 75.0,
+          "p95": 135.0,
+          "min": 27,
+          "max": 384
+        },
+        "tokens_per_codepoint": {
+          "n": 500,
+          "mean": 0.7527837384420506,
+          "median": 0.7535239229700219,
+          "p95": 0.8167424242424243,
+          "min": 0.6307692307692307,
+          "max": 0.8863636363636364
+        },
+        "tokens_per_nonspace_codepoint": {
+          "n": 500,
+          "mean": 0.8526978929550506,
+          "median": 0.8514569256756757,
+          "p95": 0.9286340852130326,
+          "min": 0.7192982456140351,
+          "max": 1.0
+        }
+      },
+      "stopping_subgroups": {
+        "eos": {
+          "n": 497,
+          "raw_reference_tokens": {
+            "n": 497,
+            "mean": 68.03420523138833,
+            "median": 62,
+            "p95": 131.2,
+            "min": 12,
+            "max": 201
+          },
+          "reference_tokens_per_codepoint": {
+            "n": 497,
+            "mean": 0.7405396617080026,
+            "median": 0.7407407407407407,
+            "p95": 0.8100689655172414,
+            "min": 0.5964912280701754,
+            "max": 0.9166666666666666
+          },
+          "prediction_codepoints": {
+            "n": 497,
+            "mean": 106.04627766599597,
+            "median": 99,
+            "p95": 173.2,
+            "min": 36,
+            "max": 283
+          },
+          "prediction_reference_codepoint_ratio": {
+            "n": 497,
+            "mean": 1.36168046432306,
+            "median": 1.1875,
+            "p95": 2.7689075630252096,
+            "min": 0.26859504132231404,
+            "max": 7.256410256410256
+          }
+        },
+        "max_new_tokens": {
+          "n": 3,
+          "raw_reference_tokens": {
+            "n": 3,
+            "mean": 48.666666666666664,
+            "median": 51,
+            "p95": 64.5,
+            "min": 29,
+            "max": 66
+          },
+          "reference_tokens_per_codepoint": {
+            "n": 3,
+            "mean": 0.7472431077694236,
+            "median": 0.75,
+            "p95": 0.7618421052631579,
+            "min": 0.7285714285714285,
+            "max": 0.7631578947368421
+          },
+          "prediction_codepoints": {
+            "n": 3,
+            "mean": 483,
+            "median": 488,
+            "p95": 497.9,
+            "min": 462,
+            "max": 499
+          },
+          "prediction_reference_codepoint_ratio": {
+            "n": 3,
+            "mean": 8.277306903622693,
+            "median": 7.128571428571429,
+            "p95": 11.654962406015036,
+            "min": 5.545454545454546,
+            "max": 12.157894736842104
+          }
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Codepoints do not represent equal semantic content across languages, nor equal visual characters.",
+    "Language groups differ in document genre, article/title lengths and content; this is not parallel text.",
+    "The fixed main set excludes bodies over 8192 tokens and is not representative of all CMHG articles.",
+    "Reference text plus one EOS is a standalone budget diagnostic, not a guarantee about the model-generated title or chat-boundary tokenization.",
+    "Output text retokenization excludes EOS and may differ from original generation token counts.",
+    "Associations do not establish tokenization as the cause of stopping or quality differences."
+  ],
+  "numeric_records_sha256": "dcf9a9a5ca42ac26924c7bfb41ec2e522bf1d9f97cc56f0f13f9ea6eadc99015"
+}

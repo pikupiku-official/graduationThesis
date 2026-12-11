@@ -1,0 +1,35 @@
+{
+  "audit_id": "cmhg_manuscript_audit_v1",
+  "date_jst": "2026-12-08",
+  "scope": "CPU consistency and editorial audit; no new model output, semantic judgment or full external literature verification",
+  "manuscript_sha256": "08978651ff798781a8dfdebd652a9010d8ef1c8d8be66771484f4db7f2ddef61",
+  "audit_code_sha256": "a20a2a5d94a69e20e7f7ef1e4ac412162db1a39e5e1c0c204d395b08fe64542c",
+  "source_report_sha256": {
+    "cmhg_main_v1_direct_summary": "6b5cf9e164ceffec573a9931ade35cc3595f7f2b03cd2bc0f6ad33d697b588a1",
+    "cmhg_selection_controls_v1_summary": "b912ab13e591da80844d87fa7414c7d3808589859b64415fec1fcd9e33dad5b7",
+    "cmhg_pivot_gate_v1_summary": "e212ac66b8f30bc526b12a2b9356adeb6c3c411c839ba83fdcb77663c1596983",
+    "cmhg_main_v1_tokenization_audit": "740820c7a1c62b4227107cc9ee42c0de2c64d41a2ab31d9fe8968101a8b995e2",
+    "cmhg_qlora_train_v1_completion": "88b4e21c52feb6af02dbd187771749549f42db366594fffb80f9f5734eaad125"
+  },
+  "bibtex_sha256": "5b66bbba90176f37f861047b00e38952616bdd37f5d5f05f438ab3bb8163a7eb",
+  "numeric_table_values_checked": 105,
+  "unique_bibtex_keys": 15,
+  "reference_dois_matched": 7,
+  "local_link_targets_checked": 34,
+  "status": "declared_consistency_checks_passed",
+  "checks": [
+    "all displayed numeric values in direct, controls, order, tokenization and translation tables match completed source reports",
+    "training validation values and selected epoch match completion evidence; paired quality results remain pending",
+    "source prediction hashes and tokenization provenance verified; medians and counts independently recalculated from 1500 numeric records",
+    "reference-list DOI entries are present in BibTeX and BibTeX keys are unique; internal consistency only",
+    "all local manuscript link targets exist",
+    "manuscript distinguishes reference-field omission from embedded reference text, AI analysis from human review, and completed training from pending paired quality evaluation"
+  ],
+  "remaining": [
+    "formal university format/requirements",
+    "full paired adaptation evaluation",
+    "additional external literature coverage",
+    "final manuscript review after all results"
+  ],
+  "human_or_expert_evaluation": "outside study scope; not replaced by this audit"
+}

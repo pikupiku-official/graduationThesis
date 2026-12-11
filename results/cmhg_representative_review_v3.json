@@ -1,0 +1,851 @@
+{
+  "review_id": "cmhg_representative_review_v3",
+  "date_jst": "2026-12-07",
+  "scope": "posthoc bounded claim-evidence inspection; no independent semantic evaluation",
+  "reviewer": "Codex assistant; exact model identifier unavailable in this session",
+  "human_confirmation": "absent",
+  "sampling": "original twelve examples unchanged",
+  "coordinate_system": "NFC + whitespace collapse + strip; zero-based codepoint offsets, exclusive ends",
+  "sources_sha256": {
+    "results/cmhg_representative_review_v2.json": "053ea20bcc30cf05ea0ccca01e047cc70babaf411f136b10de25efd796765bc2",
+    "outputs/cmhg_representative_review_v2/review_details.json": "f5d1b077c06e955f928462836b5c63d8b42d6349a0b34320b19b5afe0c38e6fe",
+    "outputs/cmhg_main_v1_direct/review_draft.json": "e99dd120dcc8162a023a4ca337bdd7e9c197936e7c0ec151244ec87f617652aa",
+    "experiments/cmhg_main_v1/protocol.json": "5d5895bad9436ba893d420602b9ceb9871f54d53d377f9e23242caf2c978086a",
+    "tools/inspect_cmhg_claim_evidence.py": "0d590b166903d60c1592799f7329415605846ef93155257c5749f1a132bb5bec"
+  },
+  "examples": [
+    {
+      "language": "bo",
+      "article_id": "51960",
+      "stratum": "below_median_selection_incorrect",
+      "full_semantic_correctness": "unconfirmed",
+      "human_reviewed": false,
+      "axes_ai_draft": {
+        "central_content": "undetermined",
+        "entities_numbers": "undetermined",
+        "language_script": "undetermined",
+        "headline_form": "problem: adjacent repetition"
+      },
+      "normalized_sha256": {
+        "body": "41ba7746e6df31b91411f4472951af589d1ad1d73dec63ba76ceb14b4690af65",
+        "reference": "dabe57a33a741405db4648ad4f3ab66d8e807fc4931b3804538c750dd5e6f793",
+        "prediction": "72b6d65e45e51544c705636557308650cad5a18c03d4e41eff70bd630585a548"
+      },
+      "body_characters": 1974,
+      "reference_characters": 29,
+      "prediction_characters": 274,
+      "full_prediction_in_body_offsets": [],
+      "reference_in_body_offsets": [],
+      "body_starts_with_reference": false,
+      "title_substring_flag_in_original_run": false,
+      "longest_source_match": {
+        "prediction_start": 0,
+        "body_start": 512,
+        "characters": 58
+      },
+      "anchors": []
+    },
+    {
+      "language": "bo",
+      "article_id": "14559",
+      "stratum": "below_median_selection_correct",
+      "full_semantic_correctness": "unconfirmed",
+      "human_reviewed": false,
+      "axes_ai_draft": {
+        "central_content": "undetermined",
+        "entities_numbers": "undetermined",
+        "language_script": "undetermined",
+        "headline_form": "undetermined"
+      },
+      "normalized_sha256": {
+        "body": "1e4850b6001ba03f0c76469a5f5a62957c41938bd6f3d93ad289849c0e19fca6",
+        "reference": "8c3aa4ce45194254bd0e847e1f116a168075faaf1cc388d02d6004e6c313fedf",
+        "prediction": "1219dd2ef9136e580d96d818d39a1ab485ae84c9309df56ca3b1c54f12d2ea59"
+      },
+      "body_characters": 3318,
+      "reference_characters": 59,
+      "prediction_characters": 117,
+      "full_prediction_in_body_offsets": [],
+      "reference_in_body_offsets": [],
+      "body_starts_with_reference": false,
+      "title_substring_flag_in_original_run": false,
+      "longest_source_match": {
+        "prediction_start": 0,
+        "body_start": 1392,
+        "characters": 40
+      },
+      "anchors": [
+        {
+          "term": "བཀྲ་ཚེ",
+          "matching_rule": "literal substring; not a word or semantic equivalence test",
+          "offsets": {
+            "body": [
+              [
+                1215,
+                1221
+              ],
+              [
+                1422,
+                1428
+              ],
+              [
+                1911,
+                1917
+              ]
+            ],
+            "reference": [],
+            "prediction": [
+              [
+                30,
+                36
+              ]
+            ]
+          }
+        },
+        {
+          "term": "འགོས",
+          "matching_rule": "literal substring; not a word or semantic equivalence test",
+          "offsets": {
+            "body": [
+              [
+                902,
+                906
+              ],
+              [
+                1603,
+                1607
+              ],
+              [
+                1994,
+                1998
+              ]
+            ],
+            "reference": [],
+            "prediction": [
+              [
+                76,
+                80
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "language": "bo",
+      "article_id": "2136",
+      "stratum": "at_or_above_median_selection_incorrect",
+      "full_semantic_correctness": "unconfirmed",
+      "human_reviewed": false,
+      "axes_ai_draft": {
+        "central_content": "undetermined",
+        "entities_numbers": "undetermined",
+        "language_script": "undetermined",
+        "headline_form": "undetermined"
+      },
+      "normalized_sha256": {
+        "body": "061a7c999607a9bebc14b43be24ff4346dac727faa56e842cbc7f6d366bf50aa",
+        "reference": "99d728dc608e8a9600efb00cf4a7f586dc939f1a7fffeaccab246a6c86e8296a",
+        "prediction": "b43307f2395110c5dca7e3ec55bb4565dde803beac2d3b9d8db1e783f93bc325"
+      },
+      "body_characters": 683,
+      "reference_characters": 84,
+      "prediction_characters": 68,
+      "full_prediction_in_body_offsets": [],
+      "reference_in_body_offsets": [],
+      "body_starts_with_reference": false,
+      "title_substring_flag_in_original_run": false,
+      "longest_source_match": {
+        "prediction_start": 0,
+        "body_start": 194,
+        "characters": 44
+      },
+      "anchors": [
+        {
+          "term": "མཇུག་སྒྲིལ",
+          "matching_rule": "literal substring; not a word or semantic equivalence test",
+          "offsets": {
+            "body": [],
+            "reference": [
+              [
+                71,
+                81
+              ]
+            ],
+            "prediction": []
+          }
+        },
+        {
+          "term": "ལྷ་སར་ཚོགས་པ་རེད།",
+          "matching_rule": "literal substring; not a word or semantic equivalence test",
+          "offsets": {
+            "body": [
+              [
+                250,
+                267
+              ]
+            ],
+            "reference": [],
+            "prediction": [
+              [
+                51,
+                68
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "language": "bo",
+      "article_id": "77545",
+      "stratum": "at_or_above_median_selection_correct",
+      "full_semantic_correctness": "unconfirmed",
+      "human_reviewed": false,
+      "axes_ai_draft": {
+        "central_content": "undetermined",
+        "entities_numbers": "undetermined",
+        "language_script": "undetermined",
+        "headline_form": "undetermined"
+      },
+      "normalized_sha256": {
+        "body": "b3f85c00a7a5318c6b138271052d948df5157def2d020452b0af945ba9271384",
+        "reference": "806766db9637a49c2481b531fe89850ea9e24a184302d054eb5f15703c3dbba5",
+        "prediction": "7e7f8e22652a448ba45c6455e7a5dfd7055ac566d07ca93fc3e95ceb01100217"
+      },
+      "body_characters": 1827,
+      "reference_characters": 135,
+      "prediction_characters": 121,
+      "full_prediction_in_body_offsets": [],
+      "reference_in_body_offsets": [],
+      "body_starts_with_reference": false,
+      "title_substring_flag_in_original_run": false,
+      "longest_source_match": {
+        "prediction_start": 0,
+        "body_start": 894,
+        "characters": 32
+      },
+      "anchors": [
+        {
+          "term": "དཔལ་འབྱོར་ཁེ་ཕན",
+          "matching_rule": "literal substring; not a word or semantic equivalence test",
+          "offsets": {
+            "body": [
+              [
+                135,
+                150
+              ],
+              [
+                390,
+                405
+              ]
+            ],
+            "reference": [
+              [
+                83,
+                98
+              ]
+            ],
+            "prediction": []
+          }
+        },
+        {
+          "term": "གནོད་པར་མི་རུང་བའི་རྩ་དོན",
+          "matching_rule": "literal substring; not a word or semantic equivalence test",
+          "offsets": {
+            "body": [
+              [
+                829,
+                854
+              ]
+            ],
+            "reference": [],
+            "prediction": [
+              [
+                67,
+                92
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "language": "mn",
+      "article_id": "29665",
+      "stratum": "below_median_selection_incorrect",
+      "full_semantic_correctness": "unconfirmed",
+      "human_reviewed": false,
+      "axes_ai_draft": {
+        "central_content": "undetermined",
+        "entities_numbers": "undetermined",
+        "language_script": "undetermined",
+        "headline_form": "undetermined"
+      },
+      "normalized_sha256": {
+        "body": "410858aca3b9549f74a45bdc982aaff21fe1b939cc327c57e2e58bc55b9a33c3",
+        "reference": "f4e3b40803c6067bb5c372a31792e0fa0f988cec84f2bcd1c540b629f8f15128",
+        "prediction": "4232aaacf16d938997365127227da4613961575271b9825ae66a37d0a4310fc5"
+      },
+      "body_characters": 715,
+      "reference_characters": 161,
+      "prediction_characters": 32,
+      "full_prediction_in_body_offsets": [],
+      "reference_in_body_offsets": [],
+      "body_starts_with_reference": false,
+      "title_substring_flag_in_original_run": false,
+      "longest_source_match": {
+        "prediction_start": 4,
+        "body_start": 6,
+        "characters": 28
+      },
+      "anchors": []
+    },
+    {
+      "language": "mn",
+      "article_id": "2683",
+      "stratum": "below_median_selection_correct",
+      "full_semantic_correctness": "unconfirmed",
+      "human_reviewed": false,
+      "axes_ai_draft": {
+        "central_content": "undetermined",
+        "entities_numbers": "undetermined",
+        "language_script": "undetermined",
+        "headline_form": "undetermined"
+      },
+      "normalized_sha256": {
+        "body": "a68f40ffb6a7fcef23ae7338e74a214a2fab44acfb0fc15957bb8ff84f97df70",
+        "reference": "34cf1a5fb9f73e749cc06b60c01f64ba42b9c316d48a079ec95278825bd4e413",
+        "prediction": "ad58deab8c3eaeff8259dbf0d05ecff096d645d930f2a5b25a13153bcf0439c0"
+      },
+      "body_characters": 326,
+      "reference_characters": 214,
+      "prediction_characters": 54,
+      "full_prediction_in_body_offsets": [],
+      "reference_in_body_offsets": [
+        [
+          0,
+          214
+        ]
+      ],
+      "body_starts_with_reference": true,
+      "title_substring_flag_in_original_run": true,
+      "longest_source_match": {
+        "prediction_start": 33,
+        "body_start": 98,
+        "characters": 21
+      },
+      "anchors": [],
+      "after_reference_characters": 112
+    },
+    {
+      "language": "mn",
+      "article_id": "29929",
+      "stratum": "at_or_above_median_selection_incorrect",
+      "full_semantic_correctness": "unconfirmed",
+      "human_reviewed": false,
+      "axes_ai_draft": {
+        "central_content": "undetermined",
+        "entities_numbers": "undetermined",
+        "language_script": "undetermined",
+        "headline_form": "undetermined"
+      },
+      "normalized_sha256": {
+        "body": "8f7df25d99a3884a1992da57163186e3745ef928fd8652f182eda0b9aa53dc3b",
+        "reference": "7d6cd43323a681e6aecb82ab1371d30e7dc399e7b41ac354e35ef070fa6242bc",
+        "prediction": "6e1040940fe942bcfba1a39d5fb8f95c7ebeae43119575bd86b7424be189a467"
+      },
+      "body_characters": 1910,
+      "reference_characters": 131,
+      "prediction_characters": 235,
+      "full_prediction_in_body_offsets": [
+        [
+          0,
+          235
+        ]
+      ],
+      "reference_in_body_offsets": [],
+      "body_starts_with_reference": false,
+      "title_substring_flag_in_original_run": false,
+      "longest_source_match": {
+        "prediction_start": 0,
+        "body_start": 0,
+        "characters": 235
+      },
+      "anchors": []
+    },
+    {
+      "language": "mn",
+      "article_id": "20713",
+      "stratum": "at_or_above_median_selection_correct",
+      "full_semantic_correctness": "unconfirmed",
+      "human_reviewed": false,
+      "axes_ai_draft": {
+        "central_content": "undetermined",
+        "entities_numbers": "undetermined",
+        "language_script": "undetermined",
+        "headline_form": "undetermined"
+      },
+      "normalized_sha256": {
+        "body": "e14b50817b98d1655bcb3602f7888bef3a0d45baf5b88ac7c9acb60dea4b823c",
+        "reference": "e318a7e8856c130b4757285ad1004a84c2ff4ce968b419fa69ef4b39a262ba4d",
+        "prediction": "354ccdad045eb1d60428d02c5afd581cd1c192a3ad5446412367881a3e9ae345"
+      },
+      "body_characters": 2577,
+      "reference_characters": 197,
+      "prediction_characters": 78,
+      "full_prediction_in_body_offsets": [],
+      "reference_in_body_offsets": [],
+      "body_starts_with_reference": false,
+      "title_substring_flag_in_original_run": false,
+      "longest_source_match": {
+        "prediction_start": 0,
+        "body_start": 106,
+        "characters": 40
+      },
+      "anchors": [],
+      "numeric_predicate_suffix": {
+        "prediction_start": 47,
+        "characters": 31,
+        "body_offsets": [
+          [
+            564,
+            595
+          ]
+        ],
+        "sha256": "751861565da7d52d5b565487a78abfac5e70359581cf74c0de230457cc07219f"
+      }
+    },
+    {
+      "language": "ug",
+      "article_id": "23467",
+      "stratum": "below_median_selection_incorrect",
+      "full_semantic_correctness": "unconfirmed",
+      "human_reviewed": false,
+      "axes_ai_draft": {
+        "central_content": "undetermined",
+        "entities_numbers": "undetermined",
+        "language_script": "undetermined",
+        "headline_form": "undetermined"
+      },
+      "normalized_sha256": {
+        "body": "60a254afc8e76577f7edcca890fa1bcf84b2479e793c383b054fa1f53b633243",
+        "reference": "161f1e32006cffe392826c1faacee96cadebe5b1a937401d4635649fdab7e688",
+        "prediction": "6e3c7c6bf631e1e63e898d34496fb1b98d3c709db737a76754c680f9eff585b2"
+      },
+      "body_characters": 10505,
+      "reference_characters": 139,
+      "prediction_characters": 136,
+      "full_prediction_in_body_offsets": [],
+      "reference_in_body_offsets": [],
+      "body_starts_with_reference": false,
+      "title_substring_flag_in_original_run": false,
+      "longest_source_match": {
+        "prediction_start": 22,
+        "body_start": 366,
+        "characters": 58
+      },
+      "anchors": [
+        {
+          "term": "باش تېما",
+          "matching_rule": "literal substring; not a word or semantic equivalence test",
+          "offsets": {
+            "body": [
+              [
+                293,
+                301
+              ],
+              [
+                858,
+                866
+              ],
+              [
+                1296,
+                1304
+              ],
+              [
+                2963,
+                2971
+              ],
+              [
+                3021,
+                3029
+              ],
+              [
+                9003,
+                9011
+              ],
+              [
+                9202,
+                9210
+              ],
+              [
+                10097,
+                10105
+              ]
+            ],
+            "reference": [],
+            "prediction": [
+              [
+                109,
+                117
+              ]
+            ]
+          }
+        },
+        {
+          "term": "يۇقىرى سۈپەتلىك تەرەققىيات",
+          "matching_rule": "literal substring; not a word or semantic equivalence test",
+          "offsets": {
+            "body": [
+              [
+                487,
+                513
+              ],
+              [
+                830,
+                856
+              ],
+              [
+                1434,
+                1460
+              ],
+              [
+                1776,
+                1802
+              ],
+              [
+                1874,
+                1900
+              ],
+              [
+                1918,
+                1944
+              ],
+              [
+                2348,
+                2374
+              ],
+              [
+                2443,
+                2469
+              ],
+              [
+                2706,
+                2732
+              ],
+              [
+                2798,
+                2824
+              ],
+              [
+                2933,
+                2959
+              ],
+              [
+                3094,
+                3120
+              ],
+              [
+                3288,
+                3314
+              ],
+              [
+                3378,
+                3404
+              ],
+              [
+                4331,
+                4357
+              ],
+              [
+                4432,
+                4458
+              ],
+              [
+                5267,
+                5293
+              ],
+              [
+                6159,
+                6185
+              ],
+              [
+                6535,
+                6561
+              ],
+              [
+                6830,
+                6856
+              ],
+              [
+                7385,
+                7411
+              ],
+              [
+                7921,
+                7947
+              ],
+              [
+                8860,
+                8886
+              ],
+              [
+                10034,
+                10060
+              ],
+              [
+                10156,
+                10182
+              ],
+              [
+                10333,
+                10359
+              ]
+            ],
+            "reference": [
+              [
+                91,
+                117
+              ]
+            ],
+            "prediction": [
+              [
+                82,
+                108
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "language": "ug",
+      "article_id": "46426",
+      "stratum": "below_median_selection_correct",
+      "full_semantic_correctness": "unconfirmed",
+      "human_reviewed": false,
+      "axes_ai_draft": {
+        "central_content": "undetermined",
+        "entities_numbers": "undetermined",
+        "language_script": "undetermined",
+        "headline_form": "undetermined"
+      },
+      "normalized_sha256": {
+        "body": "2f699fe07689ce1222db9487ad6271370efde71ca6909a8a605eacbdd8ba9a64",
+        "reference": "a3a018b592607eb27d6c78d6e340de7d535f5704b07642a895fa1b06d64f5043",
+        "prediction": "cd4fcf649597746d3f0be0a21260cf2c0f542daec7297c71971122365d393597"
+      },
+      "body_characters": 6129,
+      "reference_characters": 92,
+      "prediction_characters": 77,
+      "full_prediction_in_body_offsets": [],
+      "reference_in_body_offsets": [],
+      "body_starts_with_reference": false,
+      "title_substring_flag_in_original_run": false,
+      "longest_source_match": {
+        "prediction_start": 0,
+        "body_start": 22,
+        "characters": 32
+      },
+      "anchors": [
+        {
+          "term": "ئەھمەتلىك",
+          "matching_rule": "literal substring; not a word or semantic equivalence test",
+          "offsets": {
+            "body": [],
+            "reference": [],
+            "prediction": [
+              [
+                54,
+                63
+              ]
+            ]
+          }
+        },
+        {
+          "term": "پارتىيەنىڭ رەھبەرلىكى",
+          "matching_rule": "literal substring; not a word or semantic equivalence test",
+          "offsets": {
+            "body": [
+              [
+                72,
+                93
+              ],
+              [
+                667,
+                688
+              ],
+              [
+                867,
+                888
+              ],
+              [
+                2248,
+                2269
+              ],
+              [
+                2662,
+                2683
+              ]
+            ],
+            "reference": [],
+            "prediction": [
+              [
+                32,
+                53
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "language": "ug",
+      "article_id": "48794",
+      "stratum": "at_or_above_median_selection_incorrect",
+      "full_semantic_correctness": "unconfirmed",
+      "human_reviewed": false,
+      "axes_ai_draft": {
+        "central_content": "undetermined",
+        "entities_numbers": "undetermined",
+        "language_script": "undetermined",
+        "headline_form": "undetermined"
+      },
+      "normalized_sha256": {
+        "body": "b4927c6f9d536249032323bf54227188eb88d0806ec8d7af16f86d60a12e3b7e",
+        "reference": "5f90545b1f27b2744695e121b04252b8d8be90c8114c886f44b6b7c9042aeb5c",
+        "prediction": "55477d00d963d8ce2a70f28aa858c7e958239ab95330c9e6ccd165d66b8f0bb6"
+      },
+      "body_characters": 1654,
+      "reference_characters": 69,
+      "prediction_characters": 92,
+      "full_prediction_in_body_offsets": [],
+      "reference_in_body_offsets": [],
+      "body_starts_with_reference": false,
+      "title_substring_flag_in_original_run": false,
+      "longest_source_match": {
+        "prediction_start": 7,
+        "body_start": 45,
+        "characters": 47
+      },
+      "anchors": [
+        {
+          "term": "ۋاڭ چياڭغا",
+          "matching_rule": "literal substring; not a word or semantic equivalence test",
+          "offsets": {
+            "body": [
+              [
+                261,
+                271
+              ],
+              [
+                1091,
+                1101
+              ]
+            ],
+            "reference": [],
+            "prediction": [
+              [
+                67,
+                77
+              ]
+            ]
+          }
+        },
+        {
+          "term": "بۇيرۇقنامە",
+          "matching_rule": "literal substring; not a word or semantic equivalence test",
+          "offsets": {
+            "body": [
+              [
+                272,
+                282
+              ],
+              [
+                1102,
+                1112
+              ]
+            ],
+            "reference": [],
+            "prediction": []
+          }
+        },
+        {
+          "term": "بۇيرۇق بېرىدۇ",
+          "matching_rule": "literal substring; not a word or semantic equivalence test",
+          "offsets": {
+            "body": [],
+            "reference": [],
+            "prediction": [
+              [
+                78,
+                91
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "language": "ug",
+      "article_id": "13458",
+      "stratum": "at_or_above_median_selection_correct",
+      "full_semantic_correctness": "unconfirmed",
+      "human_reviewed": false,
+      "axes_ai_draft": {
+        "central_content": "undetermined",
+        "entities_numbers": "undetermined",
+        "language_script": "undetermined",
+        "headline_form": "undetermined"
+      },
+      "normalized_sha256": {
+        "body": "517d9b6f6bcb323e893bf5764d6b729bf49543d37df8b21cda145980b72cd5a2",
+        "reference": "68b2251a1bb786ed85d355f2293250bd8dd2886bddc269e8c97b9fc802ea7805",
+        "prediction": "546e3e7968cbb8e0170ec29237e0a9e71f0a4685ce6ee3bffbf5dd623192c36d"
+      },
+      "body_characters": 1706,
+      "reference_characters": 99,
+      "prediction_characters": 81,
+      "full_prediction_in_body_offsets": [],
+      "reference_in_body_offsets": [],
+      "body_starts_with_reference": false,
+      "title_substring_flag_in_original_run": false,
+      "longest_source_match": {
+        "prediction_start": 46,
+        "body_start": 276,
+        "characters": 16
+      },
+      "anchors": [
+        {
+          "term": "تەكلىپ تەكشۈرۈش ئەھۋالى",
+          "matching_rule": "literal substring; not a word or semantic equivalence test",
+          "offsets": {
+            "body": [
+              [
+                277,
+                300
+              ]
+            ],
+            "reference": [],
+            "prediction": []
+          }
+        },
+        {
+          "term": "تەكلىپ تەكشۈرۈشىنى ئۆتكۈزۈپ بولدى",
+          "matching_rule": "literal substring; not a word or semantic equivalence test",
+          "offsets": {
+            "body": [],
+            "reference": [],
+            "prediction": [
+              [
+                47,
+                80
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

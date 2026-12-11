@@ -1,0 +1,1512 @@
+{
+  "review_id": "cmhg_representative_review_v1",
+  "review_date": "2026-12-03",
+  "status": "mechanical and bounded lexical/numeric AI inspection complete; full semantic correctness unconfirmed",
+  "sampling": "unchanged original 12 examples; not a population error-rate estimate",
+  "posthoc_analysis": "whitespace-removal score is supplementary, not a replacement for the pinned main metric",
+  "sources_sha256": {
+    "outputs/cmhg_main_v1_direct/review_draft.json": "e99dd120dcc8162a023a4ca337bdd7e9c197936e7c0ec151244ec87f617652aa",
+    "outputs/cmhg_main_v1_direct/generation.jsonl": "afe9fc307a3f771d6805f256f0a5cdb1c6315ffcd0ee96bd1bb0d33541349572",
+    "outputs/cmhg_main_v1_direct/selection.jsonl": "2f9980166852fb79e2cd4b24ec7d3b09e71488a829fa32de2aa65d987bc6eed1",
+    "outputs/cmhg_selection_controls_v1/predictions.jsonl": "a2836598bcddea1595cb1f0354c747dd74026bdb931735879da3e050a5af16cc",
+    "outputs/cmhg_selection_controls_v1/summary.json": "b912ab13e591da80844d87fa7414c7d3808589859b64415fec1fcd9e33dad5b7",
+    "tools/analyze_cmhg_representatives.py": "085aa0cd1d1d7a0a40a86e0889e64f8612ea61e4459e5785f19e1de539dbb60c"
+  },
+  "examples": [
+    {
+      "language": "bo",
+      "article_id": "51960",
+      "stratum": "below_median_selection_incorrect",
+      "status": "ai_draft; human and independent expert review absent",
+      "full_semantic_correctness": "unconfirmed",
+      "normalized_body_sha256": "41ba7746e6df31b91411f4472951af589d1ad1d73dec63ba76ceb14b4690af65",
+      "original_selection_correct": false,
+      "chrF_primary": 0.081734762006188,
+      "chrF_without_whitespace_posthoc": 0.081734762006188,
+      "whitespace_sensitivity_delta": 0.0,
+      "reference_characters": 29,
+      "prediction_characters": 274,
+      "prediction_reference_length_ratio": 9.448275862068966,
+      "reference_spaces": 0,
+      "prediction_spaces": 0,
+      "stop_reason": "max_new_tokens",
+      "generated_tokens": 384,
+      "tandem_repeat": {
+        "start": 76,
+        "unit_characters": 32,
+        "copies": 6,
+        "covered_characters": 192,
+        "unit_sha256": "e34163ab62019531e62903b59557d546120271cffb73b01b374c48ae818ca80c"
+      },
+      "script_observations": {
+        "target_block_codepoints": 274,
+        "latin_letters": 0,
+        "cyrillic_letters": 0
+      },
+      "longest_contiguous_source_match": {
+        "prediction_start": 0,
+        "body_start": 512,
+        "characters": 58,
+        "coordinate_system": "Unicode NFC + whitespace collapse; codepoint offsets"
+      },
+      "anchors": [],
+      "controls": [
+        {
+          "condition": "with_article",
+          "shift": 0,
+          "correct": false,
+          "correct_label": "4",
+          "parsed_label": "2",
+          "selected_candidate_id": "37608"
+        },
+        {
+          "condition": "with_article",
+          "shift": 1,
+          "correct": false,
+          "correct_label": "3",
+          "parsed_label": "4",
+          "selected_candidate_id": "100179"
+        },
+        {
+          "condition": "with_article",
+          "shift": 2,
+          "correct": false,
+          "correct_label": "2",
+          "parsed_label": "4",
+          "selected_candidate_id": "37608"
+        },
+        {
+          "condition": "with_article",
+          "shift": 3,
+          "correct": false,
+          "correct_label": "1",
+          "parsed_label": "3",
+          "selected_candidate_id": "37608"
+        },
+        {
+          "condition": "without_article",
+          "shift": 0,
+          "correct": false,
+          "correct_label": "4",
+          "parsed_label": "2",
+          "selected_candidate_id": "37608"
+        },
+        {
+          "condition": "without_article",
+          "shift": 1,
+          "correct": false,
+          "correct_label": "3",
+          "parsed_label": "1",
+          "selected_candidate_id": "37608"
+        },
+        {
+          "condition": "without_article",
+          "shift": 2,
+          "correct": false,
+          "correct_label": "2",
+          "parsed_label": "3",
+          "selected_candidate_id": "100179"
+        },
+        {
+          "condition": "without_article",
+          "shift": 3,
+          "correct": false,
+          "correct_label": "1",
+          "parsed_label": "3",
+          "selected_candidate_id": "37608"
+        }
+      ],
+      "inspection_note_ja": "上限停止と隣接反復を文字列で確認する例。参照との長さの差も大きい。反復は出力形式の観測であり、記事全体の内容判断とは区別する。",
+      "dictionary_checks": []
+    },
+    {
+      "language": "bo",
+      "article_id": "14559",
+      "stratum": "below_median_selection_correct",
+      "status": "ai_draft; human and independent expert review absent",
+      "full_semantic_correctness": "unconfirmed",
+      "normalized_body_sha256": "1e4850b6001ba03f0c76469a5f5a62957c41938bd6f3d93ad289849c0e19fca6",
+      "original_selection_correct": true,
+      "chrF_primary": 0.21407143360103795,
+      "chrF_without_whitespace_posthoc": 0.21407143360103795,
+      "whitespace_sensitivity_delta": 0.0,
+      "reference_characters": 59,
+      "prediction_characters": 117,
+      "prediction_reference_length_ratio": 1.9830508474576272,
+      "reference_spaces": 0,
+      "prediction_spaces": 0,
+      "stop_reason": "eos",
+      "generated_tokens": 155,
+      "tandem_repeat": null,
+      "script_observations": {
+        "target_block_codepoints": 116,
+        "latin_letters": 0,
+        "cyrillic_letters": 0
+      },
+      "longest_contiguous_source_match": {
+        "prediction_start": 0,
+        "body_start": 1392,
+        "characters": 40,
+        "coordinate_system": "Unicode NFC + whitespace collapse; codepoint offsets"
+      },
+      "anchors": [
+        {
+          "kind": "decimal",
+          "term": "3",
+          "occurrences": {
+            "body": 0,
+            "reference": 0,
+            "prediction": 1
+          },
+          "offsets": {
+            "body": [],
+            "reference": [],
+            "prediction": [
+              [
+                59,
+                60
+              ]
+            ]
+          }
+        }
+      ],
+      "controls": [
+        {
+          "condition": "with_article",
+          "shift": 0,
+          "correct": true,
+          "correct_label": "4",
+          "parsed_label": "4",
+          "selected_candidate_id": "14559"
+        },
+        {
+          "condition": "with_article",
+          "shift": 1,
+          "correct": true,
+          "correct_label": "3",
+          "parsed_label": "3",
+          "selected_candidate_id": "14559"
+        },
+        {
+          "condition": "with_article",
+          "shift": 2,
+          "correct": true,
+          "correct_label": "2",
+          "parsed_label": "2",
+          "selected_candidate_id": "14559"
+        },
+        {
+          "condition": "with_article",
+          "shift": 3,
+          "correct": true,
+          "correct_label": "1",
+          "parsed_label": "1",
+          "selected_candidate_id": "14559"
+        },
+        {
+          "condition": "without_article",
+          "shift": 0,
+          "correct": false,
+          "correct_label": "4",
+          "parsed_label": "3",
+          "selected_candidate_id": "16354"
+        },
+        {
+          "condition": "without_article",
+          "shift": 1,
+          "correct": false,
+          "correct_label": "3",
+          "parsed_label": "2",
+          "selected_candidate_id": "16354"
+        },
+        {
+          "condition": "without_article",
+          "shift": 2,
+          "correct": false,
+          "correct_label": "2",
+          "parsed_label": "1",
+          "selected_candidate_id": "16354"
+        },
+        {
+          "condition": "without_article",
+          "shift": 3,
+          "correct": false,
+          "correct_label": "1",
+          "parsed_label": "4",
+          "selected_candidate_id": "16354"
+        }
+      ],
+      "inspection_note_ja": "元順序の選択は正解だが生成の参照一致は低い。生成の数値3について本文中の出現箇所を示す。主述関係や人数の意味の対応は未判定で、低一致だけで内容誤りとしない。",
+      "dictionary_checks": []
+    },
+    {
+      "language": "bo",
+      "article_id": "2136",
+      "stratum": "at_or_above_median_selection_incorrect",
+      "status": "ai_draft; human and independent expert review absent",
+      "full_semantic_correctness": "unconfirmed",
+      "normalized_body_sha256": "061a7c999607a9bebc14b43be24ff4346dac727faa56e842cbc7f6d366bf50aa",
+      "original_selection_correct": false,
+      "chrF_primary": 0.5962628758490037,
+      "chrF_without_whitespace_posthoc": 0.5962628758490037,
+      "whitespace_sensitivity_delta": 0.0,
+      "reference_characters": 84,
+      "prediction_characters": 68,
+      "prediction_reference_length_ratio": 0.8095238095238095,
+      "reference_spaces": 0,
+      "prediction_spaces": 0,
+      "stop_reason": "eos",
+      "generated_tokens": 88,
+      "tandem_repeat": null,
+      "script_observations": {
+        "target_block_codepoints": 68,
+        "latin_letters": 0,
+        "cyrillic_letters": 0
+      },
+      "longest_contiguous_source_match": {
+        "prediction_start": 0,
+        "body_start": 194,
+        "characters": 44,
+        "coordinate_system": "Unicode NFC + whitespace collapse; codepoint offsets"
+      },
+      "anchors": [
+        {
+          "kind": "literal",
+          "term": "མཇུག་སྒྲིལ",
+          "occurrences": {
+            "body": 0,
+            "reference": 1,
+            "prediction": 0
+          },
+          "offsets": {
+            "body": [],
+            "reference": [
+              [
+                71,
+                81
+              ]
+            ],
+            "prediction": []
+          }
+        }
+      ],
+      "controls": [
+        {
+          "condition": "with_article",
+          "shift": 0,
+          "correct": false,
+          "correct_label": "2",
+          "parsed_label": "3",
+          "selected_candidate_id": "104411"
+        },
+        {
+          "condition": "with_article",
+          "shift": 1,
+          "correct": true,
+          "correct_label": "1",
+          "parsed_label": "1",
+          "selected_candidate_id": "2136"
+        },
+        {
+          "condition": "with_article",
+          "shift": 2,
+          "correct": false,
+          "correct_label": "4",
+          "parsed_label": "1",
+          "selected_candidate_id": "104411"
+        },
+        {
+          "condition": "with_article",
+          "shift": 3,
+          "correct": true,
+          "correct_label": "3",
+          "parsed_label": "3",
+          "selected_candidate_id": "2136"
+        },
+        {
+          "condition": "without_article",
+          "shift": 0,
+          "correct": false,
+          "correct_label": "2",
+          "parsed_label": "3",
+          "selected_candidate_id": "104411"
+        },
+        {
+          "condition": "without_article",
+          "shift": 1,
+          "correct": false,
+          "correct_label": "1",
+          "parsed_label": "2",
+          "selected_candidate_id": "104411"
+        },
+        {
+          "condition": "without_article",
+          "shift": 2,
+          "correct": true,
+          "correct_label": "4",
+          "parsed_label": "4",
+          "selected_candidate_id": "2136"
+        },
+        {
+          "condition": "without_article",
+          "shift": 3,
+          "correct": false,
+          "correct_label": "3",
+          "parsed_label": "4",
+          "selected_candidate_id": "104411"
+        }
+      ],
+      "inspection_note_ja": "参照中の辞書語（終了を表す語）と生成の語句を照合する。元順序で選択を誤ったことから生成全体も誤りとは判断しない。出来事の段階・焦点の違いは確認候補にとどめる。",
+      "dictionary_checks": [
+        {
+          "language": "bo",
+          "article_id": "2136",
+          "term": "མཇུག་སྒྲིལ",
+          "gloss_ja": "終える・終了する",
+          "checked_date": "2026-12-03",
+          "url": "https://en.wiktionary.org/w/index.php?title=མཇུག་སྒྲིལ&oldid=78173619",
+          "scope": "単語の語義照合のみ。文全体の意味の確認ではない。"
+        }
+      ]
+    },
+    {
+      "language": "bo",
+      "article_id": "77545",
+      "stratum": "at_or_above_median_selection_correct",
+      "status": "ai_draft; human and independent expert review absent",
+      "full_semantic_correctness": "unconfirmed",
+      "normalized_body_sha256": "b3f85c00a7a5318c6b138271052d948df5157def2d020452b0af945ba9271384",
+      "original_selection_correct": true,
+      "chrF_primary": 0.5509360395002759,
+      "chrF_without_whitespace_posthoc": 0.5509360395002759,
+      "whitespace_sensitivity_delta": 0.0,
+      "reference_characters": 135,
+      "prediction_characters": 121,
+      "prediction_reference_length_ratio": 0.8962962962962963,
+      "reference_spaces": 0,
+      "prediction_spaces": 0,
+      "stop_reason": "eos",
+      "generated_tokens": 176,
+      "tandem_repeat": null,
+      "script_observations": {
+        "target_block_codepoints": 121,
+        "latin_letters": 0,
+        "cyrillic_letters": 0
+      },
+      "longest_contiguous_source_match": {
+        "prediction_start": 0,
+        "body_start": 894,
+        "characters": 32,
+        "coordinate_system": "Unicode NFC + whitespace collapse; codepoint offsets"
+      },
+      "anchors": [
+        {
+          "kind": "literal",
+          "term": "དཔལ་འབྱོར་ཁེ་ཕན",
+          "occurrences": {
+            "body": 2,
+            "reference": 1,
+            "prediction": 0
+          },
+          "offsets": {
+            "body": [
+              [
+                135,
+                150
+              ],
+              [
+                390,
+                405
+              ]
+            ],
+            "reference": [
+              [
+                83,
+                98
+              ]
+            ],
+            "prediction": []
+          }
+        }
+      ],
+      "controls": [
+        {
+          "condition": "with_article",
+          "shift": 0,
+          "correct": true,
+          "correct_label": "3",
+          "parsed_label": "3",
+          "selected_candidate_id": "77545"
+        },
+        {
+          "condition": "with_article",
+          "shift": 1,
+          "correct": true,
+          "correct_label": "2",
+          "parsed_label": "2",
+          "selected_candidate_id": "77545"
+        },
+        {
+          "condition": "with_article",
+          "shift": 2,
+          "correct": true,
+          "correct_label": "1",
+          "parsed_label": "1",
+          "selected_candidate_id": "77545"
+        },
+        {
+          "condition": "with_article",
+          "shift": 3,
+          "correct": true,
+          "correct_label": "4",
+          "parsed_label": "4",
+          "selected_candidate_id": "77545"
+        },
+        {
+          "condition": "without_article",
+          "shift": 0,
+          "correct": true,
+          "correct_label": "3",
+          "parsed_label": "3",
+          "selected_candidate_id": "77545"
+        },
+        {
+          "condition": "without_article",
+          "shift": 1,
+          "correct": false,
+          "correct_label": "2",
+          "parsed_label": "3",
+          "selected_candidate_id": "80698"
+        },
+        {
+          "condition": "without_article",
+          "shift": 2,
+          "correct": false,
+          "correct_label": "1",
+          "parsed_label": "3",
+          "selected_candidate_id": "17163"
+        },
+        {
+          "condition": "without_article",
+          "shift": 3,
+          "correct": false,
+          "correct_label": "4",
+          "parsed_label": "1",
+          "selected_candidate_id": "80698"
+        }
+      ],
+      "inspection_note_ja": "参照と本文に共通する語句が生成にないかを照合する。高めの表面一致でも主要内容の保持は別問題である。全文の意味判断は未確認。",
+      "dictionary_checks": []
+    },
+    {
+      "language": "mn",
+      "article_id": "29665",
+      "stratum": "below_median_selection_incorrect",
+      "status": "ai_draft; human and independent expert review absent",
+      "full_semantic_correctness": "unconfirmed",
+      "normalized_body_sha256": "410858aca3b9549f74a45bdc982aaff21fe1b939cc327c57e2e58bc55b9a33c3",
+      "original_selection_correct": false,
+      "chrF_primary": 0.08078446688376284,
+      "chrF_without_whitespace_posthoc": 0.06793905568036587,
+      "whitespace_sensitivity_delta": -0.012845411203396967,
+      "reference_characters": 161,
+      "prediction_characters": 32,
+      "prediction_reference_length_ratio": 0.19875776397515527,
+      "reference_spaces": 26,
+      "prediction_spaces": 4,
+      "stop_reason": "eos",
+      "generated_tokens": 39,
+      "tandem_repeat": null,
+      "script_observations": {
+        "target_block_codepoints": 28,
+        "latin_letters": 0,
+        "cyrillic_letters": 0
+      },
+      "longest_contiguous_source_match": {
+        "prediction_start": 4,
+        "body_start": 6,
+        "characters": 28,
+        "coordinate_system": "Unicode NFC + whitespace collapse; codepoint offsets"
+      },
+      "anchors": [],
+      "controls": [
+        {
+          "condition": "with_article",
+          "shift": 0,
+          "correct": false,
+          "correct_label": "2",
+          "parsed_label": "3",
+          "selected_candidate_id": "20506"
+        },
+        {
+          "condition": "with_article",
+          "shift": 1,
+          "correct": false,
+          "correct_label": "1",
+          "parsed_label": "2",
+          "selected_candidate_id": "20506"
+        },
+        {
+          "condition": "with_article",
+          "shift": 2,
+          "correct": false,
+          "correct_label": "4",
+          "parsed_label": "2",
+          "selected_candidate_id": "10301"
+        },
+        {
+          "condition": "with_article",
+          "shift": 3,
+          "correct": false,
+          "correct_label": "3",
+          "parsed_label": "4",
+          "selected_candidate_id": "20506"
+        },
+        {
+          "condition": "without_article",
+          "shift": 0,
+          "correct": false,
+          "correct_label": "2",
+          "parsed_label": "4",
+          "selected_candidate_id": "10301"
+        },
+        {
+          "condition": "without_article",
+          "shift": 1,
+          "correct": false,
+          "correct_label": "1",
+          "parsed_label": "3",
+          "selected_candidate_id": "10301"
+        },
+        {
+          "condition": "without_article",
+          "shift": 2,
+          "correct": true,
+          "correct_label": "4",
+          "parsed_label": "4",
+          "selected_candidate_id": "29665"
+        },
+        {
+          "condition": "without_article",
+          "shift": 3,
+          "correct": true,
+          "correct_label": "3",
+          "parsed_label": "3",
+          "selected_candidate_id": "29665"
+        }
+      ],
+      "inspection_note_ja": "参照に対して生成が短く、本文冒頭と共通する部分がある。EOS停止であり、短い出力を出力上限による切断とは扱わない。見出しとしての十分性は未判定。",
+      "dictionary_checks": []
+    },
+    {
+      "language": "mn",
+      "article_id": "2683",
+      "stratum": "below_median_selection_correct",
+      "status": "ai_draft; human and independent expert review absent",
+      "full_semantic_correctness": "unconfirmed",
+      "normalized_body_sha256": "a68f40ffb6a7fcef23ae7338e74a214a2fab44acfb0fc15957bb8ff84f97df70",
+      "original_selection_correct": true,
+      "chrF_primary": 0.22327200605512987,
+      "chrF_without_whitespace_posthoc": 0.21215445884479092,
+      "whitespace_sensitivity_delta": -0.011117547210338946,
+      "reference_characters": 214,
+      "prediction_characters": 54,
+      "prediction_reference_length_ratio": 0.2523364485981308,
+      "reference_spaces": 35,
+      "prediction_spaces": 6,
+      "stop_reason": "eos",
+      "generated_tokens": 70,
+      "tandem_repeat": null,
+      "script_observations": {
+        "target_block_codepoints": 48,
+        "latin_letters": 0,
+        "cyrillic_letters": 0
+      },
+      "longest_contiguous_source_match": {
+        "prediction_start": 33,
+        "body_start": 98,
+        "characters": 21,
+        "coordinate_system": "Unicode NFC + whitespace collapse; codepoint offsets"
+      },
+      "anchors": [
+        {
+          "kind": "literal",
+          "term": "ᠳᠣᠣᠷ᠎ᠠ ᠠᠭᠠᠷ",
+          "occurrences": {
+            "body": 2,
+            "reference": 1,
+            "prediction": 0
+          },
+          "offsets": {
+            "body": [
+              [
+                24,
+                35
+              ],
+              [
+                254,
+                265
+              ]
+            ],
+            "reference": [
+              [
+                24,
+                35
+              ]
+            ],
+            "prediction": []
+          }
+        }
+      ],
+      "controls": [
+        {
+          "condition": "with_article",
+          "shift": 0,
+          "correct": true,
+          "correct_label": "1",
+          "parsed_label": "1",
+          "selected_candidate_id": "2683"
+        },
+        {
+          "condition": "with_article",
+          "shift": 1,
+          "correct": true,
+          "correct_label": "4",
+          "parsed_label": "4",
+          "selected_candidate_id": "2683"
+        },
+        {
+          "condition": "with_article",
+          "shift": 2,
+          "correct": true,
+          "correct_label": "3",
+          "parsed_label": "3",
+          "selected_candidate_id": "2683"
+        },
+        {
+          "condition": "with_article",
+          "shift": 3,
+          "correct": true,
+          "correct_label": "2",
+          "parsed_label": "2",
+          "selected_candidate_id": "2683"
+        },
+        {
+          "condition": "without_article",
+          "shift": 0,
+          "correct": false,
+          "correct_label": "1",
+          "parsed_label": "3",
+          "selected_candidate_id": "29585"
+        },
+        {
+          "condition": "without_article",
+          "shift": 1,
+          "correct": true,
+          "correct_label": "4",
+          "parsed_label": "4",
+          "selected_candidate_id": "2683"
+        },
+        {
+          "condition": "without_article",
+          "shift": 2,
+          "correct": true,
+          "correct_label": "3",
+          "parsed_label": "3",
+          "selected_candidate_id": "2683"
+        },
+        {
+          "condition": "without_article",
+          "shift": 3,
+          "correct": true,
+          "correct_label": "2",
+          "parsed_label": "2",
+          "selected_candidate_id": "2683"
+        }
+      ],
+      "inspection_note_ja": "参照の約4分の1の長さでEOS停止した例。参照と本文にある語句の不在を記録し、主題を十分に保持したかは語句の照合と区別して未判定にする。",
+      "dictionary_checks": []
+    },
+    {
+      "language": "mn",
+      "article_id": "29929",
+      "stratum": "at_or_above_median_selection_incorrect",
+      "status": "ai_draft; human and independent expert review absent",
+      "full_semantic_correctness": "unconfirmed",
+      "normalized_body_sha256": "8f7df25d99a3884a1992da57163186e3745ef928fd8652f182eda0b9aa53dc3b",
+      "original_selection_correct": false,
+      "chrF_primary": 0.4382584514691763,
+      "chrF_without_whitespace_posthoc": 0.38046912409816264,
+      "whitespace_sensitivity_delta": -0.057789327371013666,
+      "reference_characters": 131,
+      "prediction_characters": 235,
+      "prediction_reference_length_ratio": 1.7938931297709924,
+      "reference_spaces": 21,
+      "prediction_spaces": 37,
+      "stop_reason": "eos",
+      "generated_tokens": 315,
+      "tandem_repeat": null,
+      "script_observations": {
+        "target_block_codepoints": 192,
+        "latin_letters": 0,
+        "cyrillic_letters": 0
+      },
+      "longest_contiguous_source_match": {
+        "prediction_start": 0,
+        "body_start": 0,
+        "characters": 235,
+        "coordinate_system": "Unicode NFC + whitespace collapse; codepoint offsets"
+      },
+      "anchors": [],
+      "controls": [
+        {
+          "condition": "with_article",
+          "shift": 0,
+          "correct": false,
+          "correct_label": "1",
+          "parsed_label": "4",
+          "selected_candidate_id": "42375"
+        },
+        {
+          "condition": "with_article",
+          "shift": 1,
+          "correct": true,
+          "correct_label": "4",
+          "parsed_label": "4",
+          "selected_candidate_id": "29929"
+        },
+        {
+          "condition": "with_article",
+          "shift": 2,
+          "correct": true,
+          "correct_label": "3",
+          "parsed_label": "3",
+          "selected_candidate_id": "29929"
+        },
+        {
+          "condition": "with_article",
+          "shift": 3,
+          "correct": true,
+          "correct_label": "2",
+          "parsed_label": "2",
+          "selected_candidate_id": "29929"
+        },
+        {
+          "condition": "without_article",
+          "shift": 0,
+          "correct": false,
+          "correct_label": "1",
+          "parsed_label": "3",
+          "selected_candidate_id": "32803"
+        },
+        {
+          "condition": "without_article",
+          "shift": 1,
+          "correct": false,
+          "correct_label": "4",
+          "parsed_label": "3",
+          "selected_candidate_id": "42375"
+        },
+        {
+          "condition": "without_article",
+          "shift": 2,
+          "correct": true,
+          "correct_label": "3",
+          "parsed_label": "3",
+          "selected_candidate_id": "29929"
+        },
+        {
+          "condition": "without_article",
+          "shift": 3,
+          "correct": false,
+          "correct_label": "2",
+          "parsed_label": "3",
+          "selected_candidate_id": "5035"
+        }
+      ],
+      "inspection_note_ja": "生成は参照より長いがEOS停止している。本文冒頭との文字列一致と日付の数字を確認する。本文の一部を選び直した可能性を検討し、参照との差だけで捏造と判断しない。",
+      "dictionary_checks": []
+    },
+    {
+      "language": "mn",
+      "article_id": "20713",
+      "stratum": "at_or_above_median_selection_correct",
+      "status": "ai_draft; human and independent expert review absent",
+      "full_semantic_correctness": "unconfirmed",
+      "normalized_body_sha256": "e14b50817b98d1655bcb3602f7888bef3a0d45baf5b88ac7c9acb60dea4b823c",
+      "original_selection_correct": true,
+      "chrF_primary": 0.29128767386279375,
+      "chrF_without_whitespace_posthoc": 0.27600508831596426,
+      "whitespace_sensitivity_delta": -0.015282585546829486,
+      "reference_characters": 197,
+      "prediction_characters": 78,
+      "prediction_reference_length_ratio": 0.39593908629441626,
+      "reference_spaces": 31,
+      "prediction_spaces": 13,
+      "stop_reason": "eos",
+      "generated_tokens": 103,
+      "tandem_repeat": null,
+      "script_observations": {
+        "target_block_codepoints": 63,
+        "latin_letters": 0,
+        "cyrillic_letters": 0
+      },
+      "longest_contiguous_source_match": {
+        "prediction_start": 0,
+        "body_start": 106,
+        "characters": 40,
+        "coordinate_system": "Unicode NFC + whitespace collapse; codepoint offsets"
+      },
+      "anchors": [
+        {
+          "kind": "decimal",
+          "term": "72",
+          "occurrences": {
+            "body": 1,
+            "reference": 0,
+            "prediction": 1
+          },
+          "offsets": {
+            "body": [
+              [
+                564,
+                566
+              ]
+            ],
+            "reference": [],
+            "prediction": [
+              [
+                47,
+                49
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "literal",
+          "term": "ᠨᠣᠮ",
+          "occurrences": {
+            "body": 1,
+            "reference": 1,
+            "prediction": 0
+          },
+          "offsets": {
+            "body": [
+              [
+                262,
+                265
+              ]
+            ],
+            "reference": [
+              [
+                175,
+                178
+              ]
+            ],
+            "prediction": []
+          }
+        }
+      ],
+      "controls": [
+        {
+          "condition": "with_article",
+          "shift": 0,
+          "correct": true,
+          "correct_label": "2",
+          "parsed_label": "2",
+          "selected_candidate_id": "20713"
+        },
+        {
+          "condition": "with_article",
+          "shift": 1,
+          "correct": true,
+          "correct_label": "1",
+          "parsed_label": "1",
+          "selected_candidate_id": "20713"
+        },
+        {
+          "condition": "with_article",
+          "shift": 2,
+          "correct": true,
+          "correct_label": "4",
+          "parsed_label": "4",
+          "selected_candidate_id": "20713"
+        },
+        {
+          "condition": "with_article",
+          "shift": 3,
+          "correct": true,
+          "correct_label": "3",
+          "parsed_label": "3",
+          "selected_candidate_id": "20713"
+        },
+        {
+          "condition": "without_article",
+          "shift": 0,
+          "correct": false,
+          "correct_label": "2",
+          "parsed_label": "3",
+          "selected_candidate_id": "3004"
+        },
+        {
+          "condition": "without_article",
+          "shift": 1,
+          "correct": false,
+          "correct_label": "1",
+          "parsed_label": "3",
+          "selected_candidate_id": "48250"
+        },
+        {
+          "condition": "without_article",
+          "shift": 2,
+          "correct": false,
+          "correct_label": "4",
+          "parsed_label": "3",
+          "selected_candidate_id": "15057"
+        },
+        {
+          "condition": "without_article",
+          "shift": 3,
+          "correct": true,
+          "correct_label": "3",
+          "parsed_label": "3",
+          "selected_candidate_id": "20713"
+        }
+      ],
+      "inspection_note_ja": "生成に現れる72は本文にも存在する。参照にない数値が生成にあるだけでは数値の捏造といえない。書籍を表す辞書語の有無も照合するが、全文正確性の判定はしない。",
+      "dictionary_checks": [
+        {
+          "language": "mn",
+          "article_id": "20713",
+          "term": "ᠨᠣᠮ",
+          "gloss_ja": "本・書籍",
+          "checked_date": "2026-12-03",
+          "url": "https://en.wiktionary.org/wiki/ᠨᠣᠮ#Mongolian",
+          "scope": "単語の語義照合のみ。書名や文全体の意味の確認ではない。"
+        }
+      ]
+    },
+    {
+      "language": "ug",
+      "article_id": "23467",
+      "stratum": "below_median_selection_incorrect",
+      "status": "ai_draft; human and independent expert review absent",
+      "full_semantic_correctness": "unconfirmed",
+      "normalized_body_sha256": "60a254afc8e76577f7edcca890fa1bcf84b2479e793c383b054fa1f53b633243",
+      "original_selection_correct": false,
+      "chrF_primary": 0.31423374226629813,
+      "chrF_without_whitespace_posthoc": 0.291408478269998,
+      "whitespace_sensitivity_delta": -0.022825263996300138,
+      "reference_characters": 139,
+      "prediction_characters": 136,
+      "prediction_reference_length_ratio": 0.9784172661870504,
+      "reference_spaces": 14,
+      "prediction_spaces": 19,
+      "stop_reason": "eos",
+      "generated_tokens": 100,
+      "tandem_repeat": null,
+      "script_observations": {
+        "target_block_codepoints": 111,
+        "latin_letters": 0,
+        "cyrillic_letters": 0
+      },
+      "longest_contiguous_source_match": {
+        "prediction_start": 22,
+        "body_start": 366,
+        "characters": 58,
+        "coordinate_system": "Unicode NFC + whitespace collapse; codepoint offsets"
+      },
+      "anchors": [
+        {
+          "kind": "decimal",
+          "term": "10",
+          "occurrences": {
+            "body": 5,
+            "reference": 0,
+            "prediction": 1
+          },
+          "offsets": {
+            "body": [
+              [
+                100,
+                102
+              ],
+              [
+                367,
+                369
+              ],
+              [
+                890,
+                892
+              ],
+              [
+                1054,
+                1056
+              ],
+              [
+                4785,
+                4787
+              ]
+            ],
+            "reference": [],
+            "prediction": [
+              [
+                23,
+                25
+              ]
+            ]
+          }
+        },
+        {
+          "kind": "decimal",
+          "term": "8",
+          "occurrences": {
+            "body": 3,
+            "reference": 0,
+            "prediction": 1
+          },
+          "offsets": {
+            "body": [
+              [
+                131,
+                132
+              ],
+              [
+                398,
+                399
+              ],
+              [
+                1085,
+                1086
+              ]
+            ],
+            "reference": [],
+            "prediction": [
+              [
+                54,
+                55
+              ]
+            ]
+          }
+        }
+      ],
+      "controls": [
+        {
+          "condition": "with_article",
+          "shift": 0,
+          "correct": false,
+          "correct_label": "1",
+          "parsed_label": "4",
+          "selected_candidate_id": "24358"
+        },
+        {
+          "condition": "with_article",
+          "shift": 1,
+          "correct": false,
+          "correct_label": "4",
+          "parsed_label": "2",
+          "selected_candidate_id": "50920"
+        },
+        {
+          "condition": "with_article",
+          "shift": 2,
+          "correct": false,
+          "correct_label": "3",
+          "parsed_label": "1",
+          "selected_candidate_id": "50920"
+        },
+        {
+          "condition": "with_article",
+          "shift": 3,
+          "correct": true,
+          "correct_label": "2",
+          "parsed_label": "2",
+          "selected_candidate_id": "23467"
+        },
+        {
+          "condition": "without_article",
+          "shift": 0,
+          "correct": false,
+          "correct_label": "1",
+          "parsed_label": "2",
+          "selected_candidate_id": "33592"
+        },
+        {
+          "condition": "without_article",
+          "shift": 1,
+          "correct": false,
+          "correct_label": "4",
+          "parsed_label": "1",
+          "selected_candidate_id": "33592"
+        },
+        {
+          "condition": "without_article",
+          "shift": 2,
+          "correct": false,
+          "correct_label": "3",
+          "parsed_label": "4",
+          "selected_candidate_id": "33592"
+        },
+        {
+          "condition": "without_article",
+          "shift": 3,
+          "correct": false,
+          "correct_label": "2",
+          "parsed_label": "3",
+          "selected_candidate_id": "33592"
+        }
+      ],
+      "inspection_note_ja": "生成に現れる10・8を本文と照合する。元順序での選択誤答と生成の正誤を同一視せず、参照と生成の情報選択の違いとして確認する。",
+      "dictionary_checks": []
+    },
+    {
+      "language": "ug",
+      "article_id": "46426",
+      "stratum": "below_median_selection_correct",
+      "status": "ai_draft; human and independent expert review absent",
+      "full_semantic_correctness": "unconfirmed",
+      "normalized_body_sha256": "2f699fe07689ce1222db9487ad6271370efde71ca6909a8a605eacbdd8ba9a64",
+      "original_selection_correct": true,
+      "chrF_primary": 0.23545748817667964,
+      "chrF_without_whitespace_posthoc": 0.24176036755200941,
+      "whitespace_sensitivity_delta": 0.0063028793753297785,
+      "reference_characters": 92,
+      "prediction_characters": 77,
+      "prediction_reference_length_ratio": 0.8369565217391305,
+      "reference_spaces": 0,
+      "prediction_spaces": 8,
+      "stop_reason": "eos",
+      "generated_tokens": 60,
+      "tandem_repeat": null,
+      "script_observations": {
+        "target_block_codepoints": 68,
+        "latin_letters": 0,
+        "cyrillic_letters": 0
+      },
+      "longest_contiguous_source_match": {
+        "prediction_start": 0,
+        "body_start": 22,
+        "characters": 32,
+        "coordinate_system": "Unicode NFC + whitespace collapse; codepoint offsets"
+      },
+      "anchors": [],
+      "controls": [
+        {
+          "condition": "with_article",
+          "shift": 0,
+          "correct": true,
+          "correct_label": "2",
+          "parsed_label": "2",
+          "selected_candidate_id": "46426"
+        },
+        {
+          "condition": "with_article",
+          "shift": 1,
+          "correct": true,
+          "correct_label": "1",
+          "parsed_label": "1",
+          "selected_candidate_id": "46426"
+        },
+        {
+          "condition": "with_article",
+          "shift": 2,
+          "correct": true,
+          "correct_label": "4",
+          "parsed_label": "4",
+          "selected_candidate_id": "46426"
+        },
+        {
+          "condition": "with_article",
+          "shift": 3,
+          "correct": true,
+          "correct_label": "3",
+          "parsed_label": "3",
+          "selected_candidate_id": "46426"
+        },
+        {
+          "condition": "without_article",
+          "shift": 0,
+          "correct": false,
+          "correct_label": "2",
+          "parsed_label": "4",
+          "selected_candidate_id": "26136"
+        },
+        {
+          "condition": "without_article",
+          "shift": 1,
+          "correct": false,
+          "correct_label": "1",
+          "parsed_label": "3",
+          "selected_candidate_id": "26136"
+        },
+        {
+          "condition": "without_article",
+          "shift": 2,
+          "correct": false,
+          "correct_label": "4",
+          "parsed_label": "2",
+          "selected_candidate_id": "26136"
+        },
+        {
+          "condition": "without_article",
+          "shift": 3,
+          "correct": false,
+          "correct_label": "3",
+          "parsed_label": "1",
+          "selected_candidate_id": "26136"
+        }
+      ],
+      "inspection_note_ja": "参照と生成で空白数が異なる。空白除去の補助スコアを主指標を置き換えず併記する。表面差と内容の一般化・誤りを分け、後者は未判定にする。",
+      "dictionary_checks": []
+    },
+    {
+      "language": "ug",
+      "article_id": "48794",
+      "stratum": "at_or_above_median_selection_incorrect",
+      "status": "ai_draft; human and independent expert review absent",
+      "full_semantic_correctness": "unconfirmed",
+      "normalized_body_sha256": "b4927c6f9d536249032323bf54227188eb88d0806ec8d7af16f86d60a12e3b7e",
+      "original_selection_correct": false,
+      "chrF_primary": 0.41355641502848245,
+      "chrF_without_whitespace_posthoc": 0.5743338592584738,
+      "whitespace_sensitivity_delta": 0.16077744422999135,
+      "reference_characters": 69,
+      "prediction_characters": 92,
+      "prediction_reference_length_ratio": 1.3333333333333333,
+      "reference_spaces": 0,
+      "prediction_spaces": 11,
+      "stop_reason": "eos",
+      "generated_tokens": 71,
+      "tandem_repeat": null,
+      "script_observations": {
+        "target_block_codepoints": 80,
+        "latin_letters": 0,
+        "cyrillic_letters": 0
+      },
+      "longest_contiguous_source_match": {
+        "prediction_start": 7,
+        "body_start": 45,
+        "characters": 47,
+        "coordinate_system": "Unicode NFC + whitespace collapse; codepoint offsets"
+      },
+      "anchors": [],
+      "controls": [
+        {
+          "condition": "with_article",
+          "shift": 0,
+          "correct": false,
+          "correct_label": "2",
+          "parsed_label": "3",
+          "selected_candidate_id": "11009"
+        },
+        {
+          "condition": "with_article",
+          "shift": 1,
+          "correct": false,
+          "correct_label": "1",
+          "parsed_label": "2",
+          "selected_candidate_id": "11009"
+        },
+        {
+          "condition": "with_article",
+          "shift": 2,
+          "correct": false,
+          "correct_label": "4",
+          "parsed_label": "1",
+          "selected_candidate_id": "11009"
+        },
+        {
+          "condition": "with_article",
+          "shift": 3,
+          "correct": true,
+          "correct_label": "3",
+          "parsed_label": "3",
+          "selected_candidate_id": "48794"
+        },
+        {
+          "condition": "without_article",
+          "shift": 0,
+          "correct": false,
+          "correct_label": "2",
+          "parsed_label": "3",
+          "selected_candidate_id": "11009"
+        },
+        {
+          "condition": "without_article",
+          "shift": 1,
+          "correct": false,
+          "correct_label": "1",
+          "parsed_label": "2",
+          "selected_candidate_id": "11009"
+        },
+        {
+          "condition": "without_article",
+          "shift": 2,
+          "correct": true,
+          "correct_label": "4",
+          "parsed_label": "4",
+          "selected_candidate_id": "48794"
+        },
+        {
+          "condition": "without_article",
+          "shift": 3,
+          "correct": false,
+          "correct_label": "3",
+          "parsed_label": "4",
+          "selected_candidate_id": "11009"
+        }
+      ],
+      "inspection_note_ja": "参照には空白がなく、生成には空白がある。本文との連続一致部分と空白除去の感度を示す。選択誤答だけで生成も誤りとせず、固有名詞と述語の意味関係は未判定にする。",
+      "dictionary_checks": []
+    },
+    {
+      "language": "ug",
+      "article_id": "13458",
+      "stratum": "at_or_above_median_selection_correct",
+      "status": "ai_draft; human and independent expert review absent",
+      "full_semantic_correctness": "unconfirmed",
+      "normalized_body_sha256": "517d9b6f6bcb323e893bf5764d6b729bf49543d37df8b21cda145980b72cd5a2",
+      "original_selection_correct": true,
+      "chrF_primary": 0.40651145342736333,
+      "chrF_without_whitespace_posthoc": 0.4288846319894914,
+      "whitespace_sensitivity_delta": 0.02237317856212806,
+      "reference_characters": 99,
+      "prediction_characters": 81,
+      "prediction_reference_length_ratio": 0.8181818181818182,
+      "reference_spaces": 14,
+      "prediction_spaces": 9,
+      "stop_reason": "eos",
+      "generated_tokens": 63,
+      "tandem_repeat": null,
+      "script_observations": {
+        "target_block_codepoints": 69,
+        "latin_letters": 0,
+        "cyrillic_letters": 0
+      },
+      "longest_contiguous_source_match": {
+        "prediction_start": 46,
+        "body_start": 276,
+        "characters": 16,
+        "coordinate_system": "Unicode NFC + whitespace collapse; codepoint offsets"
+      },
+      "anchors": [
+        {
+          "kind": "decimal",
+          "term": "727",
+          "occurrences": {
+            "body": 2,
+            "reference": 1,
+            "prediction": 0
+          },
+          "offsets": {
+            "body": [
+              [
+                540,
+                543
+              ],
+              [
+                589,
+                592
+              ]
+            ],
+            "reference": [
+              [
+                68,
+                71
+              ]
+            ],
+            "prediction": []
+          }
+        }
+      ],
+      "controls": [
+        {
+          "condition": "with_article",
+          "shift": 0,
+          "correct": true,
+          "correct_label": "2",
+          "parsed_label": "2",
+          "selected_candidate_id": "13458"
+        },
+        {
+          "condition": "with_article",
+          "shift": 1,
+          "correct": true,
+          "correct_label": "1",
+          "parsed_label": "1",
+          "selected_candidate_id": "13458"
+        },
+        {
+          "condition": "with_article",
+          "shift": 2,
+          "correct": true,
+          "correct_label": "4",
+          "parsed_label": "4",
+          "selected_candidate_id": "13458"
+        },
+        {
+          "condition": "with_article",
+          "shift": 3,
+          "correct": true,
+          "correct_label": "3",
+          "parsed_label": "3",
+          "selected_candidate_id": "13458"
+        },
+        {
+          "condition": "without_article",
+          "shift": 0,
+          "correct": false,
+          "correct_label": "2",
+          "parsed_label": "1",
+          "selected_candidate_id": "21378"
+        },
+        {
+          "condition": "without_article",
+          "shift": 1,
+          "correct": false,
+          "correct_label": "1",
+          "parsed_label": "2",
+          "selected_candidate_id": "43001"
+        },
+        {
+          "condition": "without_article",
+          "shift": 2,
+          "correct": false,
+          "correct_label": "4",
+          "parsed_label": "1",
+          "selected_candidate_id": "43001"
+        },
+        {
+          "condition": "without_article",
+          "shift": 3,
+          "correct": true,
+          "correct_label": "3",
+          "parsed_label": "3",
+          "selected_candidate_id": "13458"
+        }
+      ],
+      "inspection_note_ja": "本文と参照にある727が生成にはないことを確認する。これは参照と生成の情報選択の違いの証拠であり、生成した見出し全体が虚偽である証拠とはしない。",
+      "dictionary_checks": []
+    }
+  ],
+  "dictionaries": [
+    {
+      "language": "bo",
+      "article_id": "2136",
+      "term": "མཇུག་སྒྲིལ",
+      "gloss_ja": "終える・終了する",
+      "checked_date": "2026-12-03",
+      "url": "https://en.wiktionary.org/w/index.php?title=མཇུག་སྒྲིལ&oldid=78173619",
+      "scope": "単語の語義照合のみ。文全体の意味の確認ではない。"
+    },
+    {
+      "language": "mn",
+      "article_id": "20713",
+      "term": "ᠨᠣᠮ",
+      "gloss_ja": "本・書籍",
+      "checked_date": "2026-12-03",
+      "url": "https://en.wiktionary.org/wiki/ᠨᠣᠮ#Mongolian",
+      "scope": "単語の語義照合のみ。書名や文全体の意味の確認ではない。"
+    }
+  ]
+}

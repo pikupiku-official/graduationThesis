@@ -1,0 +1,9 @@
+{
+  "config_id": "cmhg_qlora_train_v1",
+  "scope": "training design fixed; main-run implementation and execution pending",
+  "protocol_sha256": "44fff62ed8b25cd8ab17cf6ff5f345346fe65faf6ab506c09cfac2de15b5f71a",
+  "data_freeze_sha256": "86768d0e6fc63dc8b5288a73a63531cd5f97a3d0cf2dedb19eba5294bad19dbe",
+  "resource_report_sha256": "f47d2e204115ae0d18d809f4ed7b6c152ad90168db1005dcfb84a608a338091a",
+  "implementation_requirement": "record actual training/resume/evaluation source hashes before a main run; never use the probe adapter as initialization",
+  "frozen_at_utc": "2026-12-07T12:57:11.671236+00:00"
+}

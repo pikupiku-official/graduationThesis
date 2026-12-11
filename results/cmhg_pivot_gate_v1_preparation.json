@@ -1,0 +1,87 @@
+{
+  "config_id": "cmhg_pivot_gate_v1",
+  "recorded_at_utc": "2026-12-02T09:11:12.368157+00:00",
+  "status": "development feasibility running at this snapshot; not main evaluation",
+  "run_identity": "0f5cd25f9b2456d8166452c41aca39ffcbd4bd3e98babc2231939ae86c097f3b",
+  "code_sha256": {
+    "tools/run_cmhg_pivot_gate.py": "66e7c60bec82c2c6b494c8a869d6e85c5408622faf8d77b3b15a64018723d76e",
+    "tools/cmhg_pivot_common.py": "dabd8e1915d0ae6db002f85cbb19a01e51b8c904fed7133a3fc45b53b9e82f77",
+    "tools/cmhg_main_common.py": "f348bfb1ea5a44efa07ea6c3e04b75d07765649ab28ad03c45f1c6924b2a4a5b",
+    "tools/run_cmhg_main.py": "0236ab9be6a109b88fc88348ed0a28cf0c0d7e1b384a325a9b576fae31a7201d"
+  },
+  "fixed_files": {
+    "protocol.json": "efbea7edfd51725344c76ec4174a4410165b1e78d2ae2be32330ee12a62548d8",
+    "cohort.json": "fd1042d39a1acebe1e987d2e34693686f5f7d2af27aa38b0b32addde07576f13"
+  },
+  "libraries": {
+    "torch": "2.14.0+cu130",
+    "transformers": "5.17.0",
+    "bitsandbytes": "0.50.2",
+    "accelerate": "1.15.0",
+    "tokenizers": "0.23.2"
+  },
+  "device": "NVIDIA GeForce RTX 5060 Ti",
+  "integrity_tests_passed": 12,
+  "preflight": {
+    "articles": 30,
+    "translation_chunks": 59,
+    "max_translation_prompt_tokens": 2136,
+    "max_source_downstream_prompt_tokens": 7789,
+    "max_downstream_predictions": 180
+  },
+  "languages": {
+    "bo": {
+      "selected_count": 10,
+      "translation_chunks": 17,
+      "main_id_overlap": 0,
+      "main_body_overlap": 0,
+      "eligible_count": 99,
+      "development_pool_exclusions": {
+        "malformed_or_ambiguous_development_choices": 1
+      }
+    },
+    "mn": {
+      "selected_count": 10,
+      "translation_chunks": 20,
+      "main_id_overlap": 0,
+      "main_body_overlap": 0,
+      "eligible_count": 99,
+      "development_pool_exclusions": {
+        "malformed_or_ambiguous_development_choices": 1
+      }
+    },
+    "ug": {
+      "selected_count": 10,
+      "translation_chunks": 22,
+      "main_id_overlap": 0,
+      "main_body_overlap": 0,
+      "eligible_count": 96,
+      "development_pool_exclusions": {
+        "malformed_or_ambiguous_development_choices": 4
+      }
+    }
+  },
+  "progress_snapshot": {
+    "run_identity": "0f5cd25f9b2456d8166452c41aca39ffcbd4bd3e98babc2231939ae86c097f3b",
+    "purpose": "development-only translation feasibility; not a quality benchmark",
+    "completed_articles": 3,
+    "expected_articles": 30,
+    "translation_chunks": 4,
+    "expected_translation_chunks": 59,
+    "downstream_predictions": 18,
+    "max_downstream_predictions": 180,
+    "last_stage": "translation_chunk",
+    "last_language": "bo",
+    "last_article_id": "17670",
+    "updated_at_utc": "2026-12-02T09:11:07.559309+00:00"
+  },
+  "semantic_translation_quality": "unconfirmed",
+  "limitations": [
+    "The same 4-bit model performs translation and downstream inference, so errors are correlated and this is a self-translation pipeline.",
+    "Chinese-script presence and digit overlap do not validate translation correctness.",
+    "Independent chunks lose discourse context; translation can omit, add, shorten or normalize information.",
+    "Explicit target-language generation changes the original main prompt: compare with a matched direct control, not only the earlier baseline.",
+    "The length control changes source coverage and cannot remove all length/content confounding.",
+    "Development-only 10-article results are feasibility diagnostics, not final model-quality estimates."
+  ]
+}

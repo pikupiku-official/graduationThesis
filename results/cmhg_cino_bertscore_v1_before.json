@@ -1,0 +1,67 @@
+{
+  "config_id": "cmhg_cino_bertscore_v1",
+  "condition": "before",
+  "identity": "70690b17e920468cec93fcf72df67a3e532ed8f312d586a4e840529815c185f0",
+  "source": {
+    "condition": "before",
+    "source_sha256": "f2d8ebe590165cde68343a7f8e7f245df1528aaf1c138c3b6f2007599770f550",
+    "completion_sha256": "57b8c6242cb72e66588d7342c712e60e8e333ebeb8c5e5bcd3b18f7aa85d8072",
+    "source_identity": "7c993432da26dbf5cd628aaebb55a61f64f8f5d2847239ccad932b147892dc45"
+  },
+  "metric_freeze_sha256": "b8bb46564ecf3b0d7c1e11105f907297ea8b07646dadc03b05666f28a227cd16",
+  "score_file_sha256": "f35d1b84a54c40b70100a910a20b1c391b163096efd097e9b0ceb30200ed8921",
+  "interpretation": "post-hoc supplementary analysis; model similarity does not establish article faithfulness; use separately recorded Codex claim-level article-grounding judgments",
+  "languages": {
+    "bo": {
+      "n": 500,
+      "P_mean": 0.9872756688594818,
+      "R_mean": 0.9895370774269104,
+      "F1": {
+        "mean": 0.9883980422019959,
+        "ci95": [
+          0.9879839210510254,
+          0.9888153414726257
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "empty_predictions": 0,
+      "truncated": 0
+    },
+    "mn": {
+      "n": 500,
+      "P_mean": 0.975858696937561,
+      "R_mean": 0.9815274591445923,
+      "F1": {
+        "mean": 0.9786585290431976,
+        "ci95": [
+          0.9768349659442902,
+          0.980385619521141
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "empty_predictions": 0,
+      "truncated": 0
+    },
+    "ug": {
+      "n": 500,
+      "P_mean": 0.9625290116071701,
+      "R_mean": 0.9641400129795075,
+      "F1": {
+        "mean": 0.9632960859537124,
+        "ci95": [
+          0.9619598574638367,
+          0.9645894954204559
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "empty_predictions": 0,
+      "truncated": 0
+    }
+  }
+}

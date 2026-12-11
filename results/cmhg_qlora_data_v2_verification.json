@@ -1,0 +1,20 @@
+{
+  "config_id": "cmhg_qlora_data_v2",
+  "date_jst": "2026-12-07",
+  "scope": "data integrity only; no training or quality evaluation",
+  "records_verified": 990,
+  "train": 900,
+  "validation": 90,
+  "protected_unique_bodies_checked": 8912,
+  "independent_size_filtered_jaccard_comparisons": 719935,
+  "checks": {
+    "frozen_files_and_source_hashes": "passed",
+    "raw_csv_and_url_alias_roundtrip": "passed",
+    "independent_rendered_prompt_target_eos_and_mask_roundtrip": "passed",
+    "selected_vs_protected_near_pairs": 0,
+    "selected_vs_selected_near_pairs": 0,
+    "exact_body_title_url_component_reuse": 0
+  },
+  "verifier_sha256": "328f1ca947af97600463655dc573c601fbefd017c3b69b44554d911dd04d1f72",
+  "freeze_sha256": "86768d0e6fc63dc8b5288a73a63531cd5f97a3d0cf2dedb19eba5294bad19dbe"
+}

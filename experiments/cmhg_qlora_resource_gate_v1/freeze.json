@@ -1,0 +1,56 @@
+{
+  "config_id": "cmhg_qlora_resource_gate_v1",
+  "code_sha256": {
+    "tools/probe_cmhg_qlora_resource.py": "4f4d5bf366a217b8b6511b713a2e7286fdd270556863b7db8a40d14a8df28bba",
+    "tools/cmhg_qlora_runtime.py": "126de73cb9cdd594d6a79475c421abd51874a58936a479b47259ad449ad5674d",
+    "tools/test_cmhg_qlora_runtime.py": "2cee70cead546c620ada2f3adb09979bcd58e408624d0d8784661e3f79fb8b42",
+    "tools/cmhg_main_common.py": "f348bfb1ea5a44efa07ea6c3e04b75d07765649ab28ad03c45f1c6924b2a4a5b"
+  },
+  "protocol_sha256": "f817855affa25a6f4bb668bbbde92c97012f7532520a6c163a3510fb4cf4a2b0",
+  "data_freeze_sha256": "86768d0e6fc63dc8b5288a73a63531cd5f97a3d0cf2dedb19eba5294bad19dbe",
+  "verification_sha256": "b194bfc337c380a03dd61c4aad3fc10bd1146cdee071940ceb01da349e30c7fd",
+  "cases": [
+    {
+      "language": "bo",
+      "id": "10567",
+      "sequence_tokens": 1023,
+      "prompt_tokens": 928,
+      "target_tokens": 94
+    },
+    {
+      "language": "mn",
+      "id": "20487",
+      "sequence_tokens": 1012,
+      "prompt_tokens": 751,
+      "target_tokens": 260
+    },
+    {
+      "language": "ug",
+      "id": "9374",
+      "sequence_tokens": 1024,
+      "prompt_tokens": 993,
+      "target_tokens": 30
+    },
+    {
+      "language": "bo",
+      "id": "12674",
+      "sequence_tokens": 877,
+      "prompt_tokens": 562,
+      "target_tokens": 314
+    },
+    {
+      "language": "mn",
+      "id": "22209",
+      "sequence_tokens": 829,
+      "prompt_tokens": 446,
+      "target_tokens": 382
+    },
+    {
+      "language": "ug",
+      "id": "44350",
+      "sequence_tokens": 348,
+      "prompt_tokens": 194,
+      "target_tokens": 153
+    }
+  ]
+}

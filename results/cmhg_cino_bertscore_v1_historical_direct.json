@@ -1,0 +1,67 @@
+{
+  "config_id": "cmhg_cino_bertscore_v1",
+  "condition": "historical_direct",
+  "identity": "9b97af1ab26e2919433567b6198da526655c9382f82226eff93db2716e88a367",
+  "source": {
+    "condition": "historical_direct",
+    "source_sha256": "afe9fc307a3f771d6805f256f0a5cdb1c6315ffcd0ee96bd1bb0d33541349572",
+    "completion_sha256": "8e7553a42a07ab4285c9b53e83c0e5d904f01064711acec2f0887df39d5bcd03",
+    "source_identity": "4cef9cdaf52c5d718cd8408af346c316a84156d190ad3807c57bb6c655566dd2"
+  },
+  "metric_freeze_sha256": "b8bb46564ecf3b0d7c1e11105f907297ea8b07646dadc03b05666f28a227cd16",
+  "score_file_sha256": "6a2026144d4e5399afaf3eca8974dcefcf0314baa4875d1c722c5bba9cc26533",
+  "interpretation": "post-hoc supplementary analysis; model similarity does not establish article faithfulness; use separately recorded Codex claim-level article-grounding judgments",
+  "languages": {
+    "bo": {
+      "n": 500,
+      "P_mean": 0.9872756690979004,
+      "R_mean": 0.9895370770692825,
+      "F1": {
+        "mean": 0.9883980420827866,
+        "ci95": [
+          0.9879839196205139,
+          0.9888153406381607
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "empty_predictions": 0,
+      "truncated": 0
+    },
+    "mn": {
+      "n": 500,
+      "P_mean": 0.975858696937561,
+      "R_mean": 0.9815274593830109,
+      "F1": {
+        "mean": 0.9786585295200347,
+        "ci95": [
+          0.9768349665403366,
+          0.9803856196403503
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "empty_predictions": 0,
+      "truncated": 0
+    },
+    "ug": {
+      "n": 500,
+      "P_mean": 0.9625290114879608,
+      "R_mean": 0.9641400134563446,
+      "F1": {
+        "mean": 0.9632960858345032,
+        "ci95": [
+          0.9619598569869995,
+          0.9645894951820374
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "empty_predictions": 0,
+      "truncated": 0
+    }
+  }
+}

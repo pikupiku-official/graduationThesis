@@ -1,0 +1,29 @@
+{
+  "config_id": "cmhg_qlora_data_v2",
+  "frozen_at_utc": "2026-12-07T12:15:53.870967+00:00",
+  "status": "data fixed before CMHG adaptation; no quality result",
+  "code_sha256": {
+    "tools/prepare_cmhg_qlora_data.py": "d784c10f63df52654012932988b2872582072ffe8ccef0ce028425fc5184d55c",
+    "tools/cmhg_qlora_data.py": "ee2c076e86f02f5954977d08fa1553fa19c93769bd8e2926033b3bbd00ef2635",
+    "tools/test_cmhg_qlora_data.py": "209c360d7614aef7473a72686d03bc4954badfaddc8a4e79ad57ad0349a9413f",
+    "tools/cmhg_main_common.py": "f348bfb1ea5a44efa07ea6c3e04b75d07765649ab28ad03c45f1c6924b2a4a5b",
+    "tools/prepare_cmhg_main.py": "08d5c87500e8c258f49f4be368dc456b3e67f02712f28bb54285cd358cd6ce57",
+    "tools/run_cmhg_main.py": "0236ab9be6a109b88fc88348ed0a28cf0c0d7e1b384a325a9b576fae31a7201d"
+  },
+  "files": {
+    "protocol.json": "255cb561c5543adcc7805137fcd107f69eceb79d0b70d50f19ce75615f76244e",
+    "cohort.json": "401402bf8f92785f0d244aa72f0bfca1c07f18c342b74b62236f4ee6aea960a3",
+    "audit.json": "b28c2310d7be1a72ca1890a3447245eaea6ba35dd541e8cf44f1233e4dfecf7f"
+  },
+  "processed_files": {
+    "data/processed/cmhg_qlora_data_v2/train.jsonl": {
+      "sha256": "69eaba0ee7dffae7c4fd2314f0794ba7c2a0fd12d76041416cad64d22009725c",
+      "bytes": 7380191
+    },
+    "data/processed/cmhg_qlora_data_v2/validation.jsonl": {
+      "sha256": "feccc52c070f88f48d243d736a5902d0d3dec9cb36e34114f3b750a35410d078",
+      "bytes": 728475
+    }
+  },
+  "elapsed_seconds": 206.66248779999842
+}

@@ -1,0 +1,139 @@
+{
+  "audit_id": "cmhg_qlora_readiness_v1",
+  "date_jst": "2026-12-07",
+  "dataset_revision": "71e854248c3af4f12ad04abfb85848a0d648ae9e",
+  "python": "3.12.10",
+  "scope": "exact-match feasibility inventory only; no training dataset exported or approved",
+  "normalization": "NFC + collapse whitespace + strip; separate ID/body/title/observed-URL checks",
+  "environment": {
+    "torch": "2.14.0+cu130",
+    "transformers": "5.17.0",
+    "accelerate": "1.15.0",
+    "bitsandbytes": "0.50.2",
+    "peft": null,
+    "trl": null,
+    "datasets": null
+  },
+  "disk_free_bytes_snapshot": 371870478336,
+  "input_sha256": {
+    "experiments/cmhg_main_v1/protocol.json": "5d5895bad9436ba893d420602b9ceb9871f54d53d377f9e23242caf2c978086a",
+    "experiments/cmhg_main_v1/cohort.json": "3200748c0747581f15f77ca501c5cec9f885ccad6c5749e8d527918e463a3454",
+    "data/manifest.csv": "8eb0b45a24bc38fd018d919ea792c8167426ca75368bf3356c951b3d8e7f009d",
+    "tools/audit_cmhg_qlora_readiness.py": "bbfd4d2f7d75f5c74bc0e3aefd7f0d459a74b24637880380233adaeabdf63228"
+  },
+  "source_sha256": {
+    "bo/average_score_4_or_higher.csv": "497dbc1d5492a9dd1f91a27af7372f3857d031f34ec260819b2db6b9d5746795",
+    "bo/average_score_below_4.csv": "087f226f3b8ca966269e606bc628274e56010d6226ce59d006c89e1edd6c8fa6",
+    "bo/bo-all.csv": "41d60cd5a9e7d480bd3f2ded02759b149c5a4478f80cedd48f134ec45c7a0284",
+    "mn/average_score_4_or_higher.csv": "40d8a3e458195a85347cfc1e8764491630c220863510fd324e6a805d0ac8b2a4",
+    "mn/average_score_below_4.csv": "98c36ec49741f13c849c299b842855f777ca3a0d69c534de094b789d515f0ed0",
+    "mn/mn-all.csv": "db11109607b085700143fc8236983c269cb4cc06ce7b2323716ceb01a2c73301",
+    "ug/average_score_4_or_higher.csv": "2dcc8e9495f7f07f475e9f2ea941590973016b7a4c46e3145096062e1b26f93c",
+    "ug/average_score_below_4.csv": "9e0b57367ea41d655319666c653936c2f56158423df50085b63d92047478264a",
+    "ug/ug-3.csv": "1c53272054b3042c9e46c53350c9fea6ffef67f699a5b16046909232bf024467"
+  },
+  "languages": {
+    "bo": {
+      "annotated_rows_protected": 3000,
+      "annotated_unique_body_hashes": 2979,
+      "observed_protected_url_keys": 1333,
+      "counts": {
+        "full_rows": 98439,
+        "independent_missing_required_field": 0,
+        "independent_annotated_id": 0,
+        "independent_annotated_body": 1468,
+        "independent_annotated_title": 2562,
+        "independent_observed_annotated_url": 1523,
+        "main_body_overlap_rows": 206,
+        "duplicate_normalized_body_rows_within_full": 16010,
+        "retained_unique_bodies_after_exact_filters_only": 80458,
+        "retained_without_observable_url": 0
+      },
+      "sequential_exclusion_order": [
+        "missing_required_field",
+        "annotated_id",
+        "annotated_body",
+        "annotated_title",
+        "observed_annotated_url",
+        "duplicate_body_after_filters"
+      ],
+      "sequential_exclusions": {
+        "annotated_title": 1404,
+        "annotated_body": 1468,
+        "duplicate_body_after_filters": 15109
+      }
+    },
+    "mn": {
+      "annotated_rows_protected": 3000,
+      "annotated_unique_body_hashes": 2974,
+      "observed_protected_url_keys": 1182,
+      "counts": {
+        "full_rows": 51946,
+        "independent_missing_required_field": 0,
+        "independent_annotated_id": 0,
+        "independent_annotated_body": 1202,
+        "independent_annotated_title": 2539,
+        "independent_observed_annotated_url": 1202,
+        "main_body_overlap_rows": 225,
+        "duplicate_normalized_body_rows_within_full": 8328,
+        "retained_unique_bodies_after_exact_filters_only": 41545,
+        "retained_without_observable_url": 1
+      },
+      "sequential_exclusion_order": [
+        "missing_required_field",
+        "annotated_id",
+        "annotated_body",
+        "annotated_title",
+        "observed_annotated_url",
+        "duplicate_body_after_filters"
+      ],
+      "sequential_exclusions": {
+        "annotated_title": 1439,
+        "annotated_body": 1202,
+        "duplicate_body_after_filters": 7760
+      }
+    },
+    "ug": {
+      "annotated_rows_protected": 3000,
+      "annotated_unique_body_hashes": 2959,
+      "observed_protected_url_keys": 1239,
+      "counts": {
+        "full_rows": 50600,
+        "independent_missing_required_field": 26,
+        "independent_annotated_id": 1,
+        "independent_annotated_body": 1247,
+        "independent_annotated_title": 2297,
+        "independent_observed_annotated_url": 1318,
+        "main_body_overlap_rows": 233,
+        "duplicate_normalized_body_rows_within_full": 9421,
+        "retained_unique_bodies_after_exact_filters_only": 39320,
+        "retained_without_observable_url": 0
+      },
+      "sequential_exclusion_order": [
+        "missing_required_field",
+        "annotated_id",
+        "annotated_body",
+        "annotated_title",
+        "observed_annotated_url",
+        "duplicate_body_after_filters"
+      ],
+      "sequential_exclusions": {
+        "annotated_title": 1112,
+        "annotated_body": 1246,
+        "duplicate_body_after_filters": 8894,
+        "missing_required_field": 26,
+        "observed_annotated_url": 1,
+        "annotated_id": 1
+      }
+    }
+  },
+  "pending_gates": [
+    "near-duplicate exclusion against ALL annotated rows and development exposures",
+    "internal training/validation near-duplicate and URL component separation",
+    "fixed training/validation IDs, hyperparameters and checkpoint-selection rule",
+    "tokenize full training prompts/targets with fixed tokenizer and account for truncation",
+    "representative full-length model backward, peak memory and throughput",
+    "adapter save/reload equivalence and matched before/after generation/selection evaluation"
+  ],
+  "training_quality_evaluated": false
+}
