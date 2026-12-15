@@ -1,0 +1,183 @@
+{
+  "audit_id": "cmhg_thesis_audit_v1",
+  "scope": "stage_A_input_provenance",
+  "status": "stage_A_passed",
+  "manuscript_audit_status": "pending_stage_E",
+  "provenance": {
+    "started_jst": "2026-12-11T22:39:04+09:00",
+    "completed_jst": "2026-12-11T22:39:35+09:00",
+    "git_head": "7226ca3e0d4df6e698cc2102d0e399e191e77e8e",
+    "python": "3.12.10",
+    "environment": {
+      "HF_HUB_OFFLINE": "1",
+      "CUDA_VISIBLE_DEVICES": "-1",
+      "PYTHONIOENCODING": "utf-8"
+    },
+    "specification": "docs/研究実行仕様書.md",
+    "checks": [
+      {
+        "command": "Get-FileHash -Algorithm SHA256",
+        "status": "five_specification_hashes_matched"
+      },
+      {
+        "command": ".venv/Scripts/python.exe -B tools/summarize_cmhg_qlora_eval.py",
+        "exit_code": 0,
+        "seconds": 30.55,
+        "status": "complete_paired_results_exported"
+      },
+      {
+        "command": ".venv/Scripts/python.exe -B - < stage A split-check block from specification",
+        "exit_code": 0,
+        "seconds": 1.13,
+        "status": "frozen_files_sources_and_split_match"
+      }
+    ],
+    "sha256": {
+      "docs/研究実行仕様書.md": "27fe5dea06f18a3a3c2f256cb059ac20f92f8ccf7350f6a22711edb5425ab6e8",
+      "results/cmhg_qlora_eval_v1_results.json": "f803ee2ff0ff5a9bb05c78a39676df8bcf9a54be200940de0c3cee8f5f8d5679",
+      "results/cmhg_qlora_data_v2_verification.json": "b194bfc337c380a03dd61c4aad3fc10bd1146cdee071940ceb01da349e30c7fd",
+      "tools/summarize_cmhg_qlora_eval.py": "b709719fcf6f6e14636ff46ab01ad014df51a598a57da2abfffcd94f215da9e2",
+      "experiments/cmhg_main_v1/protocol.json": "5d5895bad9436ba893d420602b9ceb9871f54d53d377f9e23242caf2c978086a",
+      "experiments/cmhg_main_v1/cohort.json": "3200748c0747581f15f77ca501c5cec9f885ccad6c5749e8d527918e463a3454",
+      "experiments/cmhg_main_v1/selection.json": "c688327f6398b1f113948fa6ff553213faa87908df7d4f3482abcdb28f7cd59e",
+      "experiments/cmhg_main_v1/audit.json": "6bc7d6e685af2e41e6876018dc32c0d1d4fa8afda753cadf1e455c031633987d",
+      "experiments/cmhg_main_v1/freeze.json": "da9f33dfcca420403a17574f3c448567332bb35d15dcf2653856602ee394476a",
+      "experiments/cmhg_qlora_data_v2/protocol.json": "255cb561c5543adcc7805137fcd107f69eceb79d0b70d50f19ce75615f76244e",
+      "experiments/cmhg_qlora_data_v2/cohort.json": "401402bf8f92785f0d244aa72f0bfca1c07f18c342b74b62236f4ee6aea960a3",
+      "experiments/cmhg_qlora_data_v2/audit.json": "b28c2310d7be1a72ca1890a3447245eaea6ba35dd541e8cf44f1233e4dfecf7f",
+      "experiments/cmhg_qlora_data_v2/freeze.json": "86768d0e6fc63dc8b5288a73a63531cd5f97a3d0cf2dedb19eba5294bad19dbe",
+      "experiments/cmhg_qlora_train_v1/protocol.json": "44fff62ed8b25cd8ab17cf6ff5f345346fe65faf6ab506c09cfac2de15b5f71a",
+      "experiments/cmhg_qlora_train_v1/freeze.json": "c2f1ac1a112e8141f2b8780c0f0620c038ffb124674b18e661705cf1dd68a18c",
+      "experiments/cmhg_qlora_train_v1/implementation_freeze.json": "df5ba694e0d726f4008c1456b54c56b3431f6002f8e60b0679597836cd36ac14",
+      "experiments/cmhg_qlora_eval_v1/protocol.json": "45b5545518c5bdc0a4839ee8537a4727c19507d99fba0b9f66ff308dfb5b5918",
+      "experiments/cmhg_qlora_eval_v1/freeze.json": "6e876cb78251ff0ce8f55c4d056abce03d5ece11ca315255d7fb656b4094f2fb",
+      "outputs/cmhg_qlora_train_v1/completion.json": "9fbc8a7ac04710d2d06b906063feda79e226e75568e0e0a79bc5b90000aeb873",
+      "outputs/cmhg_qlora_train_v1/checkpoints/update_00150/commit.json": "4427a4fdeb8334f56611d20e59fac7c3ecc894eeecc30f5b809eb7774dc7aa95",
+      "data/raw/cmhg/71e854248c3af4f12ad04abfb85848a0d648ae9e/bo/average_score_4_or_higher.csv": "497dbc1d5492a9dd1f91a27af7372f3857d031f34ec260819b2db6b9d5746795",
+      "data/raw/cmhg/71e854248c3af4f12ad04abfb85848a0d648ae9e/bo/average_score_below_4.csv": "087f226f3b8ca966269e606bc628274e56010d6226ce59d006c89e1edd6c8fa6",
+      "data/raw/cmhg/71e854248c3af4f12ad04abfb85848a0d648ae9e/bo/bo-all.csv": "41d60cd5a9e7d480bd3f2ded02759b149c5a4478f80cedd48f134ec45c7a0284",
+      "data/raw/cmhg/71e854248c3af4f12ad04abfb85848a0d648ae9e/mn/average_score_4_or_higher.csv": "40d8a3e458195a85347cfc1e8764491630c220863510fd324e6a805d0ac8b2a4",
+      "data/raw/cmhg/71e854248c3af4f12ad04abfb85848a0d648ae9e/mn/average_score_below_4.csv": "98c36ec49741f13c849c299b842855f777ca3a0d69c534de094b789d515f0ed0",
+      "data/raw/cmhg/71e854248c3af4f12ad04abfb85848a0d648ae9e/mn/mn-all.csv": "db11109607b085700143fc8236983c269cb4cc06ce7b2323716ceb01a2c73301",
+      "data/raw/cmhg/71e854248c3af4f12ad04abfb85848a0d648ae9e/ug/average_score_4_or_higher.csv": "2dcc8e9495f7f07f475e9f2ea941590973016b7a4c46e3145096062e1b26f93c",
+      "data/raw/cmhg/71e854248c3af4f12ad04abfb85848a0d648ae9e/ug/average_score_below_4.csv": "9e0b57367ea41d655319666c653936c2f56158423df50085b63d92047478264a",
+      "data/raw/cmhg/71e854248c3af4f12ad04abfb85848a0d648ae9e/ug/ug-3.csv": "1c53272054b3042c9e46c53350c9fea6ffef67f699a5b16046909232bf024467",
+      "data/processed/cmhg_qlora_data_v2/train.jsonl": "69eaba0ee7dffae7c4fd2314f0794ba7c2a0fd12d76041416cad64d22009725c",
+      "data/processed/cmhg_qlora_data_v2/validation.jsonl": "feccc52c070f88f48d243d736a5902d0d3dec9cb36e34114f3b750a35410d078",
+      "outputs/cmhg_qlora_eval_v1/before/predictions.jsonl": "f2d8ebe590165cde68343a7f8e7f245df1528aaf1c138c3b6f2007599770f550",
+      "outputs/cmhg_qlora_eval_v1/before/run_manifest.json": "857b079d12e81b86b5a75b094efd8f4be0301e06f1c125268bd58ed1207f9d34",
+      "outputs/cmhg_qlora_eval_v1/before/completion.json": "57b8c6242cb72e66588d7342c712e60e8e333ebeb8c5e5bcd3b18f7aa85d8072",
+      "outputs/cmhg_qlora_eval_v1/before/inference_signature.json": "7ed0daa7602b9aaa9aae3049976b8304e66d7945dc104abf68886b34410cf5df",
+      "outputs/cmhg_qlora_eval_v1/after/predictions.jsonl": "a8c13463fd02eff86f43f125edac88d6a54153486198aa742f068d1eb3286bd6",
+      "outputs/cmhg_qlora_eval_v1/after/run_manifest.json": "460f2579e935eb26866fbec5a744a4976ca3575a7ab70e4bf9630d6a45977ba4",
+      "outputs/cmhg_qlora_eval_v1/after/completion.json": "b37c3ef9dbdb3babf3fd8861c20f905dbbf5b6be2319f80d1c25de3a332107bb",
+      "outputs/cmhg_qlora_eval_v1/after/inference_signature.json": "7ed0daa7602b9aaa9aae3049976b8304e66d7945dc104abf68886b34410cf5df"
+    }
+  },
+  "article_pairing": {
+    "run_identity": "7c993432da26dbf5cd628aaebb55a61f64f8f5d2847239ccad932b147892dc45",
+    "conditions": {
+      "before": {
+        "rows": 3000,
+        "unique_keys": 3000,
+        "duplicate_keys": 0,
+        "missing_keys_against_reconstructed_prompts": 0,
+        "clipped_inputs": 0,
+        "counts": {
+          "generation": {
+            "bo": 500,
+            "mn": 500,
+            "ug": 500
+          },
+          "selection": {
+            "bo": 500,
+            "mn": 500,
+            "ug": 500
+          }
+        }
+      },
+      "after": {
+        "rows": 3000,
+        "unique_keys": 3000,
+        "duplicate_keys": 0,
+        "missing_keys_against_reconstructed_prompts": 0,
+        "clipped_inputs": 0,
+        "counts": {
+          "generation": {
+            "bo": 500,
+            "mn": 500,
+            "ug": 500
+          },
+          "selection": {
+            "bo": 500,
+            "mn": 500,
+            "ug": 500
+          }
+        }
+      }
+    },
+    "reconstructed_prompt_manifest": {
+      "prompts": 3000,
+      "max_prompt_tokens": {
+        "selection": 8523,
+        "generation": 8149
+      },
+      "prompt_manifest_sha256": "ea45785f6ab69ec727ba05d2cb495c070f4cfc113f55607e6787f155e0eab518"
+    },
+    "matched": [
+      "task_language_article_id",
+      "NFC_and_whitespace_normalized_body_from_source_CSV",
+      "reference",
+      "ordered_choices",
+      "prompt_tokens",
+      "output_budget",
+      "inference_signature"
+    ]
+  },
+  "training": {
+    "completed_updates": 300,
+    "selected_epoch": 1,
+    "selected_checkpoint": "checkpoints/update_00150",
+    "selected_commit_sha256": "4427a4fdeb8334f56611d20e59fac7c3ecc894eeecc30f5b809eb7774dc7aa95"
+  },
+  "split_verification": {
+    "sizes": {
+      "train": 900,
+      "validation": 90,
+      "main": 1500
+    },
+    "overlaps": [
+      {
+        "splits": [
+          "train",
+          "validation"
+        ],
+        "shared_language_article_ids": 0,
+        "shared_nfc_normalized_bodies": 0
+      },
+      {
+        "splits": [
+          "train",
+          "main"
+        ],
+        "shared_language_article_ids": 0,
+        "shared_nfc_normalized_bodies": 0
+      },
+      {
+        "splits": [
+          "validation",
+          "main"
+        ],
+        "shared_language_article_ids": 0,
+        "shared_nfc_normalized_bodies": 0
+      }
+    ],
+    "prior_independent_verification": "results/cmhg_qlora_data_v2_verification.json"
+  },
+  "recomputed_saved_summary": {
+    "matched": true,
+    "languages": 3,
+    "metrics_per_language": 6,
+    "pairs_per_cell": 500
+  }
+}

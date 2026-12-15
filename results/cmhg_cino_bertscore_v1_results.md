@@ -1,5 +1,7 @@
 # CINO-BERTScoreの実行結果と対照
 
+## 2026年12月9日　旧直接生成と適応前の採点
+
 2026年12月9日。これは既存直接生成に追加した事後的な補助指標であり、chrFを置き換えない。各言語500件、計1500件を全件採点した。設定と再実行方法は[実験記録](../experiments/cmhg_cino_bertscore_v1/README.md)、正確な値・95% bootstrap区間・元出力SHAは[集計JSON](cmhg_cino_bertscore_v1_historical_direct.json)。
 
 | 言語 | 生成対参照 F1平均（n=500） | 別記事の参照同士 F1平均（n=10） | 自己一致（n=10） |
@@ -23,3 +25,54 @@
 同じ500記事でchrFとCINO-F1のSpearman順位相関を計算すると、bo 0.816729、mn 0.922228、ug 0.845942だった。同順位は平均順位とした。両指標が似た順位を付ける傾向は確認できるが、chrFにない事実正確性の識別を追加できたという根拠にはならない。分布の最小・5%点・中央値・95%点・最大も同JSONへ保存した。これは得点を得た後の診断で、開発集合での事前採用ゲートとは区別する。
 
 適応前の生成1500件の[同設定による採点](cmhg_cino_bertscore_v1_before.json)も完了した。適応後の生成は継続中であり、適応前後差はまだ算出していない。
+
+## 2026年12月12日　適応前後の補助比較
+
+12月11日の再設計で必須工程から外れた適応後の採点を、本人の指摘を受けて探索的な補助比較として実施した。12月9日に固定したCINO-base-v2最終層、CPU float32、IDFなし、ベースライン再尺度化なしを使用した。各条件の生成1,500件について予測と参照のSHAを照合し、言語別500記事対でF1の差（後−前）を求めた。両条件で予測・参照の切り詰めは0件。特殊トークン込みの生成入力の最大長は適応前252、適応後210で、参照入力は両条件で最大106トークンだった。
+
+| 言語 | 記事対 | 適応前F1 | 適応後F1 | 対応差［95%区間］ |
+| --- | ---: | ---: | ---: | --- |
+| bo | 500 | 0.988398 | 0.989832 | +0.001433［+0.001030, +0.001848］ |
+| mn | 500 | 0.978659 | 0.983801 | +0.005142［+0.002690, +0.007679］ |
+| ug | 500 | 0.963296 | 0.965690 | +0.002394［+0.001076, +0.003664］ |
+
+95%区間は記事単位の対応差に対するpercentile bootstrap（2,000回、seed 42）。今回の設定では3言語でF1差の区間が正の範囲にあった。chrFも3言語で差の点推定が正だった。boでは主集計のchrF差の区間が0を含み、CINOの補助比較では正の範囲にあった。CINOのF1は参照との埋め込み上の類似度であり、生成の事実正確性を判定するには本文に対する独立の評価が必要である。
+
+- 適応後採点は2026年12月12日00:45 JSTに開始し、固定済みの採点コードをCPUで実行して205.31秒で終了した。初回は通常環境から隔離依存を読み込めず、同じコードと設定を承認された実行環境で再試行した。ログは `.qa/cmhg_cino_after_20261212T0045129612.stdout.log` と同名の `.stderr.log` に保存した。
+- 前後の全3,000スコア行の言語・記事ID、参照・生成のハッシュを照合し、対応差のP・R・F1と区間を再計算した。集計コードの再実行でも既存JSONと一致した。ペア集計のSHA-256は `d10800ceeb8a93e46562bcb60cc34f98911323a067ad16c8842c299cf88bbf03`。[適応前の得点](cmhg_cino_bertscore_v1_before.json)・[適応後の得点](cmhg_cino_bertscore_v1_after.json)・[対応差の集計](cmhg_cino_bertscore_v1_paired.json)
+
+## 2026年12月15日　同じ対照をchrFでも採点
+
+保存済みの対照63組について、同じ候補・参照で両指標の得点を照合した。Python 3.12.10のCPU上で、本評価と同じ既存のchrF実装（NFC、連続空白を統一、空白込み、文字1〜6-gram、β=2）を使用した。CINO-F1は保存値である。旧直接条件の対照ファイルのSHA-256が既存集計と一致すること、適応前後の対照も同じ候補・参照で、CINO-F1の差が10⁻⁶以内であることを確認した。[chrF実装](../tools/evaluate_cmhg_outputs.py)・[保存済み対照の集計](cmhg_cino_bertscore_v1_diagnostics.json)
+
+| 対照 | 言語 | 組数 | 平均chrF | 平均CINO-F1 |
+| --- | --- | ---: | ---: | ---: |
+| 自己一致 | 各言語 | 各10 | 1.000000 | 1.000000 |
+| 別記事の参照同士 | bo | 10 | 0.166281 | 0.985986 |
+| 別記事の参照同士 | mn | 10 | 0.194795 | 0.985859 |
+| 別記事の参照同士 | ug | 10 | 0.160891 | 0.939059 |
+| 数字列の変更 | mn | 1 | 0.985753 | 0.999772 |
+| 数字列の変更 | ug | 2 | 0.949686 | 0.999425 |
+
+数字列の変更は、該当する参照見出しの最初のASCII数字列を1増やした対照である。この3組では、両指標の平均が自己一致の値に近かった。別記事の組は記事IDに基づく診断用の組で、専門読者が意味の関係を判定したラベルはない。尺度が異なるため、得点の大小で指標の優劣は決められない。今回の対照から分かるのは、両指標がこの変更に示した反応である。
+
+再計算には、ワークスペースのルートで既存の仮想環境を使用する。
+
+```powershell
+@'
+import json
+from collections import defaultdict
+from pathlib import Path
+from statistics import mean
+from tools.evaluate_cmhg_outputs import chrf_score
+
+path = Path('outputs/cmhg_cino_bertscore_v1/historical_direct/controls.json')
+groups = defaultdict(list)
+for row in json.loads(path.read_bytes())['records']:
+    score = chrf_score(row['candidate'], row['reference'])
+    groups[row['language'], row['control']].append((score, row['F1']))
+for (language, control), pairs in sorted(groups.items()):
+    chrf, cino = zip(*pairs)
+    print(language, control, len(pairs), f'{mean(chrf):.6f}', f'{mean(cino):.6f}')
+'@ | .\.venv\Scripts\python.exe -B -
+```

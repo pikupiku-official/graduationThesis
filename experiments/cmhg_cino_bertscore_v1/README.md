@@ -1,5 +1,9 @@
 # CINO埋め込みによるBERTScore補助評価
 
+2026年12月12日、固定設定で適応後の生成1,500件を採点した。適応前の1,500件と同じ記事・参照で対応づけ、P・R・F1の差を集計した。前後とも切り詰めは0件だった。[対応比較の結果](../../results/cmhg_cino_bertscore_v1_results.md)・[集計JSON](../../results/cmhg_cino_bertscore_v1_paired.json)
+
+## 固定条件と実行手順
+
 2026年12月9日。生成モデルは変更せず、既存のchrFに追加する事後的な評価実験。CINOは生成器ではなく文脈埋め込みの取得に使う。設定は[protocol.json](protocol.json)、重み・依存・コードの固定は[freeze.json](freeze.json)。
 
 [CINO公式](https://github.com/iflytek/cino)の `hfl/cino-base-v2` をrevision `4e4eb5114da7a9eef6e3bcdeb997c20090afb4e8` に固定した。[BERTScore公式](https://github.com/Tiiiger/bert_score)の実装を、独自のencoderと明示した層数で利用する。配布版bert-scoreは0.3.13だが、同配布物の内部version文字列は0.3.12であるため、配布版と主要ソースのSHAを併記して固定した。

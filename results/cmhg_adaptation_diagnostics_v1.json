@@ -1,0 +1,331 @@
+{
+  "analysis_id": "cmhg_adaptation_diagnostics_v1",
+  "hashes": {
+    "source": "d326950e08bd61e6ac4e74c2c54edeaa791cc8e453e8034086e38baf63519e0d",
+    "cohort": "3200748c0747581f15f77ca501c5cec9f885ccad6c5749e8d527918e463a3454",
+    "summary": "f803ee2ff0ff5a9bb05c78a39676df8bcf9a54be200940de0c3cee8f5f8d5679",
+    "before": "f2d8ebe590165cde68343a7f8e7f245df1528aaf1c138c3b6f2007599770f550",
+    "after": "a8c13463fd02eff86f43f125edac88d6a54153486198aa742f068d1eb3286bd6"
+  },
+  "run_identity": "7c993432da26dbf5cd628aaebb55a61f64f8f5d2847239ccad932b147892dc45",
+  "languages": {
+    "bo": {
+      "all": {
+        "n": 500,
+        "before": 0.4052655854297092,
+        "after": 0.4195041424731796,
+        "after_minus_before": {
+          "mean": 0.014238557043470372,
+          "ci95": [
+            -0.0035989183235907263,
+            0.03378858624736203
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "cap_transitions": {
+        "00": {
+          "n": 429,
+          "up": 200,
+          "tie": 28,
+          "down": 201,
+          "mean_delta": -0.0031030649796624033,
+          "contribution": -0.002662429752550342
+        },
+        "01": {
+          "n": 11,
+          "up": 3,
+          "tie": 0,
+          "down": 8,
+          "mean_delta": -0.06386616854744359,
+          "contribution": -0.0014050557080437591
+        },
+        "10": {
+          "n": 59,
+          "up": 52,
+          "tie": 0,
+          "down": 7,
+          "mean_delta": 0.15600773993781478,
+          "contribution": 0.01840891331266214
+        },
+        "11": {
+          "n": 1,
+          "up": 0,
+          "tie": 0,
+          "down": 1,
+          "mean_delta": -0.051435404298835086,
+          "contribution": -0.00010287080859767017
+        }
+      },
+      "eos_at_limit": {
+        "before": 0,
+        "after": 0
+      },
+      "choice_transitions": {
+        "CC": 462,
+        "CW": 4,
+        "CI": 0,
+        "WC": 12,
+        "WW": 22,
+        "WI": 0,
+        "IC": 0,
+        "IW": 0,
+        "II": 0
+      },
+      "invalid_stops": {
+        "before": {
+          "eos": 0,
+          "max_new_tokens": 0
+        },
+        "after": {
+          "eos": 0,
+          "max_new_tokens": 0
+        }
+      },
+      "reference_absent": {
+        "n": 469,
+        "before": 0.3932055324452501,
+        "after": 0.41815831184482094,
+        "after_minus_before": {
+          "mean": 0.02495277939957079,
+          "ci95": [
+            0.006679408685873533,
+            0.04414564091144161
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "whitespace_removed": {
+        "n": 500,
+        "before": 0.4056074763815884,
+        "after": 0.4198345833450898,
+        "after_minus_before": {
+          "mean": 0.014227106963501324,
+          "ci95": [
+            -0.0036654175148877663,
+            0.033796720361810986
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      }
+    },
+    "mn": {
+      "all": {
+        "n": 500,
+        "before": 0.3207749477583119,
+        "after": 0.4099364611028716,
+        "after_minus_before": {
+          "mean": 0.08916151334455973,
+          "ci95": [
+            0.06084879944048103,
+            0.11868509150390638
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "cap_transitions": {
+        "00": {
+          "n": 348,
+          "up": 204,
+          "tie": 12,
+          "down": 132,
+          "mean_delta": 0.06572727957231242,
+          "contribution": 0.04574618658232944
+        },
+        "01": {
+          "n": 82,
+          "up": 32,
+          "tie": 0,
+          "down": 50,
+          "mean_delta": -0.03855290267268668,
+          "contribution": -0.006322676038320615
+        },
+        "10": {
+          "n": 45,
+          "up": 39,
+          "tie": 0,
+          "down": 6,
+          "mean_delta": 0.36204730982279076,
+          "contribution": 0.03258425788405117
+        },
+        "11": {
+          "n": 25,
+          "up": 21,
+          "tie": 1,
+          "down": 3,
+          "mean_delta": 0.3430748983299945,
+          "contribution": 0.017153744916499725
+        }
+      },
+      "eos_at_limit": {
+        "before": 0,
+        "after": 0
+      },
+      "choice_transitions": {
+        "CC": 407,
+        "CW": 5,
+        "CI": 31,
+        "WC": 33,
+        "WW": 22,
+        "WI": 2,
+        "IC": 0,
+        "IW": 0,
+        "II": 0
+      },
+      "invalid_stops": {
+        "before": {
+          "eos": 0,
+          "max_new_tokens": 0
+        },
+        "after": {
+          "eos": 33,
+          "max_new_tokens": 0
+        }
+      },
+      "reference_absent": {
+        "n": 468,
+        "before": 0.3150524344273001,
+        "after": 0.4010961376124373,
+        "after_minus_before": {
+          "mean": 0.08604370318513722,
+          "ci95": [
+            0.05715063350262164,
+            0.11498223132010807
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "whitespace_removed": {
+        "n": 500,
+        "before": 0.29738353559028147,
+        "after": 0.38850712817708905,
+        "after_minus_before": {
+          "mean": 0.09112359258680759,
+          "ci95": [
+            0.06261068029974001,
+            0.1206956575117691
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      }
+    },
+    "ug": {
+      "all": {
+        "n": 500,
+        "before": 0.41750889505718836,
+        "after": 0.43939531987736946,
+        "after_minus_before": {
+          "mean": 0.021886424820181133,
+          "ci95": [
+            0.0035461346566383004,
+            0.04029901868971273
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "cap_transitions": {
+        "00": {
+          "n": 480,
+          "up": 266,
+          "tie": 9,
+          "down": 205,
+          "mean_delta": 0.029353546656873453,
+          "contribution": 0.028179404790598515
+        },
+        "01": {
+          "n": 17,
+          "up": 2,
+          "tie": 0,
+          "down": 15,
+          "mean_delta": -0.20830266963252725,
+          "contribution": -0.007082290767505927
+        },
+        "10": {
+          "n": 3,
+          "up": 3,
+          "tie": 0,
+          "down": 0,
+          "mean_delta": 0.13155179951475765,
+          "contribution": 0.0007893107970885459
+        },
+        "11": {
+          "n": 0,
+          "up": 0,
+          "tie": 0,
+          "down": 0,
+          "mean_delta": null,
+          "contribution": 0.0
+        }
+      },
+      "eos_at_limit": {
+        "before": 0,
+        "after": 0
+      },
+      "choice_transitions": {
+        "CC": 469,
+        "CW": 5,
+        "CI": 0,
+        "WC": 10,
+        "WW": 16,
+        "WI": 0,
+        "IC": 0,
+        "IW": 0,
+        "II": 0
+      },
+      "invalid_stops": {
+        "before": {
+          "eos": 0,
+          "max_new_tokens": 0
+        },
+        "after": {
+          "eos": 0,
+          "max_new_tokens": 0
+        }
+      },
+      "reference_absent": {
+        "n": 425,
+        "before": 0.3924679175424929,
+        "after": 0.4206532017922376,
+        "after_minus_before": {
+          "mean": 0.028185284249744723,
+          "ci95": [
+            0.010906930578883716,
+            0.04592718668242449
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      },
+      "whitespace_removed": {
+        "n": 500,
+        "before": 0.4161194714062299,
+        "after": 0.44288929056575577,
+        "after_minus_before": {
+          "mean": 0.026769819159525837,
+          "ci95": [
+            0.008268557551007165,
+            0.04540632133734984
+          ],
+          "method": "article bootstrap percentile",
+          "resamples": 2000,
+          "seed": 42
+        }
+      }
+    }
+  }
+}

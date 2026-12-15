@@ -1,0 +1,110 @@
+{
+  "config_id": "cmhg_cino_bertscore_v1",
+  "metric_freeze_sha256": "b8bb46564ecf3b0d7c1e11105f907297ea8b07646dadc03b05666f28a227cd16",
+  "source_reports_sha256": {
+    "before": "dfeab4e71e32785413370b3fb82e7a3e19772637b133845af90edd228c55cea0",
+    "after": "fd1dbb62a8ffd6f2a4f1b75546c9e119bf91f59d1b48d5713ae2693226dc2dcc"
+  },
+  "comparison": "after minus before on the same article; contextual reference similarity, not factual accuracy",
+  "languages": {
+    "bo": {
+      "n": 500,
+      "P": {
+        "mean": 0.0026442393064498903,
+        "ci95": [
+          0.0020914359092712403,
+          0.0032193924188613893
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "R": {
+        "mean": 0.0002116018533706665,
+        "ci95": [
+          -0.00014569318294525147,
+          0.0005750259160995484
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "F1": {
+        "mean": 0.0014334673881530762,
+        "ci95": [
+          0.0010297303199768067,
+          0.0018484042882919312
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      }
+    },
+    "mn": {
+      "n": 500,
+      "P": {
+        "mean": 0.0075243498086929326,
+        "ci95": [
+          0.004718095541000366,
+          0.010356720805168152
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "R": {
+        "mean": 0.002708583116531372,
+        "ci95": [
+          0.0004808621406555176,
+          0.004896869540214539
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "F1": {
+        "mean": 0.005142313003540039,
+        "ci95": [
+          0.0026898952722549437,
+          0.007679336786270142
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      }
+    },
+    "ug": {
+      "n": 500,
+      "P": {
+        "mean": 0.0031364985704421997,
+        "ci95": [
+          0.0016414968967437744,
+          0.004582235097885132
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "R": {
+        "mean": 0.0016542775630950927,
+        "ci95": [
+          0.00028865349292755125,
+          0.0029929686784744263
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      },
+      "F1": {
+        "mean": 0.002394078612327576,
+        "ci95": [
+          0.0010763657093048095,
+          0.0036639578342437746
+        ],
+        "method": "article bootstrap percentile",
+        "resamples": 2000,
+        "seed": 42
+      }
+    }
+  }
+}
