@@ -1,0 +1,243 @@
+{
+  "scope": "Post-hoc host linkage, not original publishers or document types",
+  "script": "e00c5ab776f313fce26d16020951a0ce9ee2044a2393fa69e213d2d6cd1950cf",
+  "dataset_revision": "71e854248c3af4f12ad04abfb85848a0d648ae9e",
+  "cohort_sha256": [
+    "3200748c0747581f15f77ca501c5cec9f885ccad6c5749e8d527918e463a3454",
+    "401402bf8f92785f0d244aa72f0bfca1c07f18c342b74b62236f4ee6aea960a3"
+  ],
+  "languages": {
+    "bo": {
+      "train": {
+        "n": 300,
+        "linked": 300,
+        "multi_host": 7,
+        "observed_hosts": {
+          "tb.kangbatv.com": 6,
+          "tb.tibet.cn": 25,
+          "tb.xzxw.com": 119,
+          "ti.kbcmw.com": 66,
+          "www.amdotibet.cn": 18,
+          "www.qhtb.cn": 28,
+          "www.shangri-latibet.cn": 38,
+          "www.tibetcnr.com": 4,
+          "www.zgzzsfw.com": 4
+        },
+        "most_frequent_host": "tb.xzxw.com",
+        "with_gov_cn": 0,
+        "bang_title": 0,
+        "bang_body": 0,
+        "replacement_title": 0,
+        "replacement_body": 0,
+        "linked_title_also_matches": 300,
+        "top_host_title_also_matches": 119
+      },
+      "validation": {
+        "n": 30,
+        "linked": 30,
+        "multi_host": 0,
+        "observed_hosts": {
+          "tb.kangbatv.com": 1,
+          "tb.tibet.cn": 2,
+          "tb.xzxw.com": 12,
+          "ti.kbcmw.com": 8,
+          "www.qhtb.cn": 1,
+          "www.shangri-latibet.cn": 6
+        },
+        "most_frequent_host": "tb.xzxw.com",
+        "with_gov_cn": 0,
+        "bang_title": 0,
+        "bang_body": 0,
+        "replacement_title": 0,
+        "replacement_body": 0,
+        "linked_title_also_matches": 30,
+        "top_host_title_also_matches": 12
+      },
+      "evaluation": {
+        "n": 500,
+        "linked": 136,
+        "multi_host": 18,
+        "observed_hosts": {
+          "himalayabon.com": 11,
+          "tb.kangbatv.com": 39,
+          "tb.tibet.cn": 23,
+          "tb.xzxw.com": 14,
+          "ti.kbcmw.com": 3,
+          "www.amdotibet.cn": 1,
+          "www.himalayabon.com": 15,
+          "www.qhtb.cn": 14,
+          "www.shangri-latibet.cn": 31,
+          "www.tibetcnr.com": 2,
+          "www.zgzzsfw.com": 1
+        },
+        "most_frequent_host": "tb.kangbatv.com",
+        "with_gov_cn": 0,
+        "bang_title": 0,
+        "bang_body": 0,
+        "replacement_title": 0,
+        "replacement_body": 0,
+        "linked_title_also_matches": 132,
+        "top_host_title_also_matches": 39
+      }
+    },
+    "mn": {
+      "train": {
+        "n": 300,
+        "linked": 300,
+        "multi_host": 19,
+        "observed_hosts": {
+          "mgl.als.gov.cn": 37,
+          "mgl.bynr.gov.cn": 23,
+          "mgl.cyzq.gov.cn": 3,
+          "mgl.hlbe.gov.cn": 108,
+          "mgl.kyqq.gov.cn": 4,
+          "mgl.nmg.gov.cn": 4,
+          "mgl.nmxhq.gov.cn": 1,
+          "mgl.ordos.gov.cn": 68,
+          "mgl.shangdu.gov.cn": 1,
+          "mgl.sntyq.gov.cn": 1,
+          "mgl.szwq.gov.cn": 3,
+          "mgl.tmtzq.gov.cn": 5,
+          "mgl.wsq.gov.cn": 3,
+          "mgl.wulanchabu.gov.cn": 38,
+          "mgl.xlgl.gov.cn": 28,
+          "mgl.zhuozi.gov.cn": 1
+        },
+        "most_frequent_host": "mgl.hlbe.gov.cn",
+        "with_gov_cn": 300,
+        "bang_title": 0,
+        "bang_body": 0,
+        "replacement_title": 0,
+        "replacement_body": 0,
+        "linked_title_also_matches": 300,
+        "top_host_title_also_matches": 107
+      },
+      "validation": {
+        "n": 30,
+        "linked": 30,
+        "multi_host": 0,
+        "observed_hosts": {
+          "mgl.als.gov.cn": 4,
+          "mgl.bynr.gov.cn": 3,
+          "mgl.hlbe.gov.cn": 7,
+          "mgl.ordos.gov.cn": 7,
+          "mgl.szwq.gov.cn": 1,
+          "mgl.tmtzq.gov.cn": 1,
+          "mgl.wsq.gov.cn": 1,
+          "mgl.wulanchabu.gov.cn": 6
+        },
+        "most_frequent_host": "mgl.hlbe.gov.cn",
+        "with_gov_cn": 30,
+        "bang_title": 0,
+        "bang_body": 0,
+        "replacement_title": 0,
+        "replacement_body": 0,
+        "linked_title_also_matches": 30,
+        "top_host_title_also_matches": 7
+      },
+      "evaluation": {
+        "n": 500,
+        "linked": 177,
+        "multi_host": 16,
+        "observed_hosts": {
+          "mgl.als.gov.cn": 2,
+          "mgl.bynr.gov.cn": 26,
+          "mgl.chifeng.gov.cn": 1,
+          "mgl.cyhq.gov.cn": 1,
+          "mgl.hlbe.gov.cn": 127,
+          "mgl.kyqq.gov.cn": 1,
+          "mgl.nmg.gov.cn": 3,
+          "mgl.ordos.gov.cn": 7,
+          "mgl.tmtzq.gov.cn": 4,
+          "mgl.wulanchabu.gov.cn": 11,
+          "mgl.xlgl.gov.cn": 13,
+          "mgl.zlq.gov.cn": 1,
+          "mgl.zxbq.gov.cn": 1
+        },
+        "most_frequent_host": "mgl.hlbe.gov.cn",
+        "with_gov_cn": 177,
+        "bang_title": 0,
+        "bang_body": 0,
+        "replacement_title": 0,
+        "replacement_body": 0,
+        "linked_title_also_matches": 171,
+        "top_host_title_also_matches": 126
+      }
+    },
+    "ug": {
+      "train": {
+        "n": 300,
+        "linked": 300,
+        "multi_host": 13,
+        "observed_hosts": {
+          "uy.aksxw.com": 191,
+          "uy.ts.cn": 17,
+          "uygur.xinjiang.gov.cn": 22,
+          "www.nur.cn": 45,
+          "xjrbuy.ts.cn": 38
+        },
+        "most_frequent_host": "uy.aksxw.com",
+        "with_gov_cn": 22,
+        "bang_title": 23,
+        "bang_body": 11,
+        "replacement_title": 0,
+        "replacement_body": 0,
+        "linked_title_also_matches": 300,
+        "top_host_title_also_matches": 191
+      },
+      "validation": {
+        "n": 30,
+        "linked": 30,
+        "multi_host": 1,
+        "observed_hosts": {
+          "uy.aksxw.com": 18,
+          "uy.ts.cn": 4,
+          "uygur.xinjiang.gov.cn": 4,
+          "www.nur.cn": 4,
+          "xjrbuy.ts.cn": 1
+        },
+        "most_frequent_host": "uy.aksxw.com",
+        "with_gov_cn": 4,
+        "bang_title": 0,
+        "bang_body": 0,
+        "replacement_title": 0,
+        "replacement_body": 0,
+        "linked_title_also_matches": 30,
+        "top_host_title_also_matches": 18
+      },
+      "evaluation": {
+        "n": 500,
+        "linked": 189,
+        "multi_host": 9,
+        "observed_hosts": {
+          "uy.aksxw.com": 176,
+          "uy.ts.cn": 3,
+          "uygur.xinjiang.gov.cn": 17,
+          "xjrbuy.ts.cn": 2
+        },
+        "most_frequent_host": "uy.aksxw.com",
+        "with_gov_cn": 17,
+        "bang_title": 22,
+        "bang_body": 38,
+        "replacement_title": 0,
+        "replacement_body": 0,
+        "linked_title_also_matches": 185,
+        "top_host_title_also_matches": 173
+      }
+    }
+  },
+  "between_splits": {
+    "evaluation_train": {
+      "language_id": 0,
+      "normalized_body": 0
+    },
+    "evaluation_validation": {
+      "language_id": 0,
+      "normalized_body": 0
+    },
+    "train_validation": {
+      "language_id": 0,
+      "normalized_body": 0
+    }
+  }
+}

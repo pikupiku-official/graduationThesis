@@ -1,0 +1,1358 @@
+{
+  "audit_id": "cmhg_manuscript_audit_v5",
+  "completed_jst": "2026-12-16T14:21:11+09:00",
+  "status": "passed",
+  "scope": "Markdown transcription and provenance. No human judgment, submission or layout check.",
+  "summary": {
+    "numeric_tables": 16,
+    "other_tables": 2,
+    "expected_cells": 576,
+    "matched_cells": 576,
+    "prose_checks": 72,
+    "references": 16,
+    "inline_citations": 26,
+    "local_links": 247,
+    "abstract_chars_without_header_date_newlines": 597
+  },
+  "mismatches": [],
+  "negative_controls_detected": [
+    "reversed_sign",
+    "missing_row",
+    "abstract_count"
+  ],
+  "sha256": {
+    "paper": "b19afc13a5c5f1af6056641b495eadbe846f4889d0cb9bf8ded8bc66e65d088e",
+    "abstract": "282955584e3917b4f4ec0fe0f23db673fd2165df5dd38759cbe98d4247f43097",
+    "bib": "4067c04d1b8c25e4efdcb9b44e3fce7bd3d2ebaf64789e4863dd920d12d2bf77",
+    "script": "f705155b04ae29c4e6a4080f28186c8f41a5b9b5bd8b86736bb24739505af320",
+    "literature_notes": "d3aff1be1c46baa1bc655fc6a4e67bb44f4b88a747e46655ee2f86a5568ef6cf"
+  },
+  "stage_A": {
+    "status": "stage_A_passed",
+    "completed_jst": "2026-12-11T22:39:35+09:00",
+    "matched": [
+      "task_language_article_id",
+      "NFC_and_whitespace_normalized_body_from_source_CSV",
+      "reference",
+      "ordered_choices",
+      "prompt_tokens",
+      "output_budget",
+      "inference_signature"
+    ],
+    "predictions_sha256": {
+      "before": "f2d8ebe590165cde68343a7f8e7f245df1528aaf1c138c3b6f2007599770f550",
+      "after": "a8c13463fd02eff86f43f125edac88d6a54153486198aa742f068d1eb3286bd6"
+    },
+    "verified_scripts": [
+      "analyze_cmhg_adaptation_v1",
+      "evaluate_cmhg_outputs",
+      "score_cmhg_reference_checks_v1",
+      "analyze_cmhg_reference_checks_v1",
+      "audit_cmhg_sources_v1",
+      "score_cmhg_reassigned_v1",
+      "analyze_cmhg_reassigned_v1",
+      "check_cmhg_article_evidence_v1",
+      "check_cmhg_number_context_v1"
+    ]
+  },
+  "inputs": {
+    "A": {
+      "path": "results/cmhg_thesis_audit_v1.json",
+      "sha256": "606327d7ad26b7821860fcd63147d6fc60a2b65d6a34ad241559f8998289a01a"
+    },
+    "M": {
+      "path": "results/cmhg_qlora_eval_v1_results.json",
+      "sha256": "f803ee2ff0ff5a9bb05c78a39676df8bcf9a54be200940de0c3cee8f5f8d5679"
+    },
+    "D": {
+      "path": "results/cmhg_adaptation_diagnostics_v1.json",
+      "sha256": "a92459c468f8b0c842c9caacb1ebf411ed2ddf089327e069402aeae95dd69918"
+    },
+    "T": {
+      "path": "results/cmhg_qlora_train_v1_completion.json",
+      "sha256": "88b4e21c52feb6af02dbd187771749549f42db366594fffb80f9f5734eaad125"
+    },
+    "V": {
+      "path": "results/cmhg_qlora_data_v2_verification.json",
+      "sha256": "b194bfc337c380a03dd61c4aad3fc10bd1146cdee071940ceb01da349e30c7fd"
+    },
+    "R": {
+      "path": "results/cmhg_reference_checks_v1.json",
+      "sha256": "af25edfeb1abdd7e5e7716e4b103f419cf490e18a774f3d9811fb8103c4f9e1a"
+    },
+    "Q": {
+      "path": "results/cmhg_reassigned_v1.json",
+      "sha256": "e5f1094cc8cfc62fdf2dd61697dee7e6fecc9cf20f5cf6f73f71202c203de2fc"
+    },
+    "H": {
+      "path": "results/cmhg_source_linkage_v1.json",
+      "sha256": "f0397f0144f874470ffcb48da12b495f6683c623562cd433102b93f1cdf32094"
+    },
+    "X": {
+      "path": "results/cmhg_article_evidence_v1.json",
+      "sha256": "86ff9dd30e3ef7c9cedcfc3a436b574636161a2c13b152384bfcc4e0bb347819"
+    },
+    "B": {
+      "path": "results/cmhg_cino_bertscore_v1_paired.json",
+      "sha256": "d10800ceeb8a93e46562bcb60cc34f98911323a067ad16c8842c299cf88bbf03"
+    },
+    "O": {
+      "path": "results/cmhg_cino_bertscore_v1_diagnostics.json",
+      "sha256": "47a9b8697eb0cd5b960ff910032989f57cfd4dd354537edc84dce07362254373"
+    },
+    "L": {
+      "path": "results/cmhg_main_v1_tokenization_audit.json",
+      "sha256": "740820c7a1c62b4227107cc9ee42c0de2c64d41a2ab31d9fe8968101a8b995e2"
+    },
+    "S": {
+      "path": "results/cmhg_selection_controls_v1_summary.json",
+      "sha256": "b912ab13e591da80844d87fa7414c7d3808589859b64415fec1fcd9e33dad5b7"
+    },
+    "before": {
+      "path": "results/cmhg_cino_bertscore_v1_before.json",
+      "sha256": "dfeab4e71e32785413370b3fb82e7a3e19772637b133845af90edd228c55cea0"
+    },
+    "after": {
+      "path": "results/cmhg_cino_bertscore_v1_after.json",
+      "sha256": "fd1dbb62a8ffd6f2a4f1b75546c9e119bf91f59d1b48d5713ae2693226dc2dcc"
+    },
+    "data": {
+      "path": "experiments/cmhg_qlora_data_v2/protocol.json",
+      "sha256": "255cb561c5543adcc7805137fcd107f69eceb79d0b70d50f19ce75615f76244e"
+    },
+    "main": {
+      "path": "experiments/cmhg_main_v1/protocol.json",
+      "sha256": "5d5895bad9436ba893d420602b9ceb9871f54d53d377f9e23242caf2c978086a"
+    },
+    "train": {
+      "path": "experiments/cmhg_qlora_train_v1/protocol.json",
+      "sha256": "44fff62ed8b25cd8ab17cf6ff5f345346fe65faf6ab506c09cfac2de15b5f71a"
+    },
+    "eval": {
+      "path": "experiments/cmhg_qlora_eval_v1/protocol.json",
+      "sha256": "45b5545518c5bdc0a4839ee8537a4727c19507d99fba0b9f66ff308dfb5b5918"
+    },
+    "metric": {
+      "path": "experiments/cmhg_cino_bertscore_v1/protocol.json",
+      "sha256": "1ee1d096003c6783a82356468687467b4fee114757a44a54c3a43feb8ef67331"
+    },
+    "controls": {
+      "path": "outputs/cmhg_cino_bertscore_v1/historical_direct/controls.json",
+      "sha256": "3320c1dbb7d793ec6d7b9242f4262fe1d6f69c359f3ffe14f94b0e06fc320b99"
+    },
+    "AI": {
+      "path": "results/cmhg_ai_faithfulness_v1_review.json",
+      "sha256": "69ea782af6251c33a430bc96419fb9a456b55878a37412fd68be0485eca5a851"
+    },
+    "pool": {
+      "path": "experiments/cmhg_main_v1/audit.json",
+      "sha256": "6bc7d6e685af2e41e6876018dc32c0d1d4fa8afda753cadf1e455c031633987d"
+    },
+    "choices": {
+      "path": "experiments/cmhg_main_v1/selection.json",
+      "sha256": "c688327f6398b1f113948fa6ff553213faa87908df7d4f3482abcdb28f7cd59e"
+    },
+    "N": {
+      "path": "results/cmhg_number_context_v1.json",
+      "sha256": "851d0d999782886833abbe0776f726922eeafebe49621b5f038e0aba644211d1"
+    }
+  },
+  "tables": {
+    "表1": {
+      "line": 91,
+      "rows": 4,
+      "data_cells": 24,
+      "sources": "H data main",
+      "matched_cells": 24
+    },
+    "表1補表": {
+      "line": 114,
+      "rows": 3,
+      "data_cells": 21,
+      "sources": "T train M",
+      "matched_cells": 21
+    },
+    "表2": {
+      "line": 178,
+      "rows": 3,
+      "data_cells": 15,
+      "sources": "M",
+      "matched_cells": 15
+    },
+    "表3": {
+      "line": 192,
+      "rows": 3,
+      "data_cells": 24,
+      "sources": "M",
+      "matched_cells": 24
+    },
+    "表4": {
+      "line": 202,
+      "rows": 12,
+      "data_cells": 72,
+      "sources": "D",
+      "matched_cells": 72
+    },
+    "表5a": {
+      "line": 233,
+      "rows": 3,
+      "data_cells": 15,
+      "sources": "M",
+      "matched_cells": 15
+    },
+    "表5b": {
+      "line": 241,
+      "rows": 3,
+      "data_cells": 15,
+      "sources": "before after B",
+      "matched_cells": 15
+    },
+    "表6a": {
+      "line": 257,
+      "rows": 12,
+      "data_cells": 96,
+      "sources": "D",
+      "matched_cells": 96
+    },
+    "表6b": {
+      "line": 282,
+      "rows": 9,
+      "data_cells": 36,
+      "sources": "D",
+      "matched_cells": 36
+    },
+    "表6c": {
+      "line": 302,
+      "rows": 3,
+      "data_cells": 15,
+      "sources": "R",
+      "matched_cells": 15
+    },
+    "表7a": {
+      "line": 316,
+      "rows": 6,
+      "data_cells": 30,
+      "sources": "R",
+      "matched_cells": 30
+    },
+    "表7b": {
+      "line": 331,
+      "rows": 6,
+      "data_cells": 36,
+      "sources": "R Q",
+      "matched_cells": 36
+    },
+    "表8a": {
+      "line": 348,
+      "rows": 3,
+      "data_cells": 18,
+      "sources": "R Q",
+      "matched_cells": 18
+    },
+    "表8b": {
+      "line": 358,
+      "rows": 3,
+      "data_cells": 21,
+      "sources": "Q",
+      "matched_cells": 21
+    },
+    "付表A": {
+      "line": 478,
+      "rows": 18,
+      "data_cells": 108,
+      "sources": "M",
+      "matched_cells": 108
+    },
+    "付表C": {
+      "line": 528,
+      "rows": 6,
+      "data_cells": 30,
+      "sources": "O controls",
+      "matched_cells": 30
+    }
+  },
+  "quantitative_paragraphs": {
+    "columns": [
+      "document",
+      "line",
+      "evidence",
+      "mode",
+      "values"
+    ],
+    "entries": [
+      [
+        "abstract",
+        5,
+        "train, main",
+        "sequence",
+        [
+          "900件",
+          "4",
+          "500記事"
+        ]
+      ],
+      [
+        "abstract",
+        7,
+        "M, D.mn.choice_transitions, R.mn.profile.after",
+        "sequence",
+        [
+          "3件",
+          "33件",
+          "67件"
+        ]
+      ],
+      [
+        "abstract",
+        9,
+        "M, Q.mn.numbers",
+        "sequence",
+        [
+          "0",
+          "28件",
+          "18件"
+        ]
+      ],
+      [
+        "main",
+        27,
+        "train, data, main",
+        "phrases",
+        [
+          300,
+          900,
+          500
+        ]
+      ],
+      [
+        "main",
+        73,
+        "A.article_pairing",
+        "phrases",
+        [
+          "500記事",
+          "1,500記事",
+          "3,000",
+          "6,000"
+        ]
+      ],
+      [
+        "main",
+        77,
+        "main.dataset_revision, Xu et al. 2025 Table 4",
+        "phrases",
+        [
+          "71e854248c3af4f12ad04abfb85848a0d648ae9e",
+          "66%と34%",
+          "100%と0%",
+          "85%と15%"
+        ]
+      ],
+      [
+        "main",
+        81,
+        "pool.annotated_rows, main.near_duplicate_rule, main.article_token_budget, Xu 2025 §4.2",
+        "sequence",
+        [
+          "4",
+          "8,192",
+          "9,000",
+          "5",
+          "0.8",
+          "1件",
+          "500件",
+          "500件",
+          "2025",
+          "4.2"
+        ]
+      ],
+      [
+        "main",
+        83,
+        "Q.mn.n_blank_after_removing_FEFF",
+        "sequence",
+        [
+          "1件",
+          "1件"
+        ]
+      ],
+      [
+        "main",
+        85,
+        "D.reference_absent.n",
+        "sequence",
+        [
+          "31件",
+          "32件",
+          "75件"
+        ]
+      ],
+      [
+        "main",
+        87,
+        "data.body, article, target, sequence",
+        "sequence",
+        [
+          "80",
+          "4,096",
+          "64",
+          "8",
+          "384",
+          "1,024"
+        ]
+      ],
+      [
+        "main",
+        89,
+        "data.audit_pool, V.records_verified, V.protected_unique_bodies_checked",
+        "phrases",
+        [
+          600,
+          990,
+          "8,912",
+          300,
+          30
+        ]
+      ],
+      [
+        "main",
+        100,
+        "data.max_sequence_tokens, main.article_token_budget",
+        "phrases",
+        [
+          "1,024",
+          "8,192"
+        ]
+      ],
+      [
+        "main",
+        104,
+        "train.model_revision, Qwen card",
+        "phrases",
+        [
+          "40c069824f4251a91eefaf281ebe4c544efd3e18",
+          "14.8B"
+        ]
+      ],
+      [
+        "main",
+        106,
+        "train.lora",
+        "phrases",
+        [
+          "rank 8",
+          "alpha 16",
+          "dropout 0.05"
+        ]
+      ],
+      [
+        "main",
+        110,
+        "train.optimizer, T",
+        "phrases",
+        [
+          "学習率0.0001",
+          "seedは42",
+          "勾配蓄積は6例",
+          "150更新",
+          "300更新"
+        ]
+      ],
+      [
+        "main",
+        112,
+        "T.validation_examples",
+        "phrases",
+        [
+          "90例"
+        ]
+      ],
+      [
+        "main",
+        124,
+        "T.dependencies, T.gpu, A.provenance.python",
+        "phrases",
+        [
+          "3.12.10",
+          "RTX 5060 Ti",
+          "2.14.0+cu130",
+          "5.17.0",
+          "0.50.2",
+          "0.22.0"
+        ]
+      ],
+      [
+        "main",
+        126,
+        "choices.records.choices.role, main.selection_design, prepare_cmhg_main",
+        "phrases",
+        [
+          "冒頭500コードポイント",
+          "各番号が125記事",
+          "1番に375件",
+          "2番に125件",
+          "3・4番には入らなかった"
+        ]
+      ],
+      [
+        "main",
+        128,
+        "eval.generate, A.article_pairing",
+        "sequence",
+        [
+          "42",
+          "384",
+          "8",
+          "3,000",
+          "0件"
+        ]
+      ],
+      [
+        "main",
+        132,
+        "eval.generate, main.selection_parse_rule",
+        "sequence",
+        [
+          "384",
+          "384",
+          "1",
+          "4",
+          "1",
+          "500件"
+        ]
+      ],
+      [
+        "main",
+        136,
+        "R.checks.reproduced, score_cmhg_reference_checks",
+        "phrases",
+        [
+          "3,000件",
+          "SacreBLEU 2.5.1",
+          "1〜6-gram",
+          "空白込み",
+          "β=2"
+        ]
+      ],
+      [
+        "main",
+        140,
+        "metric.n_per_language, eval.primary_metrics/secondary_metrics",
+        "phrases",
+        [
+          "500記事",
+          "95%区間",
+          "当初の6指標"
+        ]
+      ],
+      [
+        "main",
+        142,
+        "eval.bootstrap",
+        "phrases",
+        [
+          "2,000回",
+          "seedは42"
+        ]
+      ],
+      [
+        "main",
+        162,
+        "main.n_per_language, R.tie_tolerance, Q.placebo.chrF",
+        "sequence",
+        [
+          "3",
+          "500件",
+          "4",
+          "5",
+          "5"
+        ]
+      ],
+      [
+        "main",
+        172,
+        "main.n_per_language",
+        "sequence",
+        [
+          "500記事"
+        ]
+      ],
+      [
+        "main",
+        174,
+        "H.evaluation.linked, linked_title_also_matches, with_gov_cn, observed_hosts",
+        "sequence",
+        [
+          "136件",
+          "177件",
+          "189件",
+          "132件",
+          "171件",
+          "185件",
+          "177件",
+          "300件",
+          "189件",
+          "176件"
+        ]
+      ],
+      [
+        "main",
+        186,
+        "M.generation_token_limit_rate, D.eos_at_limit, M.empty_generation_rate",
+        "sequence",
+        [
+          "384",
+          "60件",
+          "12件",
+          "70件",
+          "107件",
+          "3件",
+          "17件",
+          "384",
+          "0件",
+          "0件"
+        ]
+      ],
+      [
+        "main",
+        188,
+        "R.mn.profile.after.flags",
+        "sequence",
+        [
+          "0件",
+          "21件",
+          "0件",
+          "21件",
+          "20件",
+          "1件",
+          "21件",
+          "0",
+          "0.913888"
+        ]
+      ],
+      [
+        "main",
+        200,
+        "M.selection_accuracy, M.invalid_choice_rate",
+        "sequence",
+        [
+          "466件",
+          "474件",
+          "+1.6 pp",
+          "+0.2",
+          "+3.2",
+          "474件",
+          "479件",
+          "+1.0 pp",
+          "−0.6",
+          "+2.6",
+          "443件",
+          "440件",
+          "−0.6 pp",
+          "−3.8",
+          "+2.6",
+          "0",
+          "0件",
+          "33件",
+          "6.6%",
+          "+4.4",
+          "+8.8 pp",
+          "0件"
+        ]
+      ],
+      [
+        "main",
+        219,
+        "D.choice_transitions.I",
+        "sequence",
+        [
+          "0件"
+        ]
+      ],
+      [
+        "main",
+        221,
+        "D.mn.choice_transitions, R.mn.profile.after.flags",
+        "sequence",
+        [
+          "443件",
+          "407件",
+          "5件",
+          "31件",
+          "57件",
+          "33件",
+          "2件",
+          "3件",
+          "36件",
+          "33件",
+          "33件",
+          "2"
+        ]
+      ],
+      [
+        "main",
+        223,
+        "D.bo/ug.choice_transitions",
+        "sequence",
+        [
+          "4件",
+          "5件",
+          "12件",
+          "10件",
+          "0件"
+        ]
+      ],
+      [
+        "main",
+        227,
+        "R.mn.profile.flags",
+        "sequence",
+        [
+          "1件",
+          "67件",
+          "67件",
+          "33件",
+          "34件",
+          "433件",
+          "0件",
+          "21記事",
+          "11件",
+          "10件"
+        ]
+      ],
+      [
+        "main",
+        229,
+        "R.profile.flags, H.bang_title",
+        "sequence",
+        [
+          "44件",
+          "67件",
+          "14件",
+          "500件",
+          "300件",
+          "22件",
+          "6件",
+          "2件",
+          "0件"
+        ]
+      ],
+      [
+        "main",
+        251,
+        "X.cross_checks.opposite",
+        "sequence",
+        [
+          "93件",
+          "73件",
+          "101件"
+        ]
+      ],
+      [
+        "main",
+        253,
+        "R.checks",
+        "sequence",
+        [
+          "3,000件",
+          "4.44",
+          "2.38",
+          "3"
+        ]
+      ],
+      [
+        "main",
+        276,
+        "D.cap_transitions.n",
+        "sequence",
+        [
+          "01",
+          "11件",
+          "82件",
+          "17件",
+          "10",
+          "59件",
+          "45件",
+          "3件",
+          "82件",
+          "45件",
+          "37件"
+        ]
+      ],
+      [
+        "main",
+        278,
+        "D.cap_transitions.mean_delta/down/contribution",
+        "sequence",
+        [
+          "01",
+          "−0.0639",
+          "−0.0386",
+          "−0.2083",
+          "01",
+          "82件",
+          "50件",
+          "01",
+          "17件",
+          "15件",
+          "01",
+          "−0.00632",
+          "00",
+          "+0.04575",
+          "10",
+          "+0.03258",
+          "11",
+          "+0.01715",
+          "+0.0892",
+          "10",
+          "+0.01841",
+          "00",
+          "+0.02818",
+          "−0.00708"
+        ]
+      ],
+      [
+        "main",
+        296,
+        "D.all/reference_absent.after_minus_before",
+        "sequence",
+        [
+          "3",
+          "+0.0142",
+          "469件",
+          "+0.0250",
+          "−0.0036",
+          "+0.0067",
+          "+0.0892",
+          "+0.0860",
+          "+0.0219",
+          "+0.0282"
+        ]
+      ],
+      [
+        "main",
+        298,
+        "D.whitespace_removed.after_minus_before",
+        "sequence",
+        [
+          "+0.0142",
+          "+0.0911",
+          "+0.0268",
+          "0"
+        ]
+      ],
+      [
+        "main",
+        300,
+        "Q.mn.sensitivity",
+        "sequence",
+        [
+          "1件",
+          "499件",
+          "+0.0893",
+          "+0.0613",
+          "+0.1191",
+          "+0.005168",
+          "+0.002773",
+          "+0.007754",
+          "+7.4 pp",
+          "−0.6 pp",
+          "+6.6 pp",
+          "1"
+        ]
+      ],
+      [
+        "main",
+        310,
+        "R.profile.reference_median_chars",
+        "sequence",
+        [
+          "68.5",
+          "119",
+          "83",
+          "2",
+          "0",
+          "1"
+        ]
+      ],
+      [
+        "main",
+        312,
+        "R.profile.contained_in_body, X.ug.substring",
+        "sequence",
+        [
+          "96件",
+          "92件",
+          "104件",
+          "129件",
+          "23件",
+          "98件",
+          "88件",
+          "−0.0173",
+          "500件",
+          "−0.00305",
+          "389件",
+          "+0.03164"
+        ]
+      ],
+      [
+        "main",
+        329,
+        "R.mn.similar",
+        "sequence",
+        [
+          "0.2028",
+          "0.2478",
+          "0.976354",
+          "0.980385"
+        ]
+      ],
+      [
+        "main",
+        342,
+        "Q.placebo, R.mn.chrF.tied_top",
+        "sequence",
+        [
+          "500記事",
+          "2",
+          "5",
+          "3件",
+          "24件"
+        ]
+      ],
+      [
+        "main",
+        344,
+        "Q.mn.bang_rank",
+        "sequence",
+        [
+          "21件",
+          "4",
+          "0",
+          "21件",
+          "12件"
+        ]
+      ],
+      [
+        "main",
+        356,
+        "Q.numbers.after, R.numbers",
+        "sequence",
+        [
+          "2",
+          "272件",
+          "2",
+          "89件",
+          "61件",
+          "62件",
+          "26件"
+        ]
+      ],
+      [
+        "main",
+        366,
+        "Q.numbers",
+        "sequence",
+        [
+          "241件",
+          "50件",
+          "25件",
+          "28件",
+          "18件",
+          "18件",
+          "15件"
+        ]
+      ],
+      [
+        "main",
+        368,
+        "N.mn.all, R.mn.numbers",
+        "sequence",
+        [
+          "500件",
+          "278件",
+          "68件",
+          "44件",
+          "0件",
+          "89件",
+          "11件"
+        ]
+      ],
+      [
+        "main",
+        370,
+        "N.mn.restricted",
+        "sequence",
+        [
+          "314件",
+          "47件",
+          "12件",
+          "8件"
+        ]
+      ],
+      [
+        "main",
+        378,
+        "R.mn.own/similar/own_minus_similar",
+        "sequence",
+        [
+          "+0.0892",
+          "+0.0450",
+          "+0.0442",
+          "+0.005142",
+          "+0.004031",
+          "+0.001112"
+        ]
+      ],
+      [
+        "main",
+        382,
+        "R.mn.sole_top, Q.mn.bang_rank",
+        "sequence",
+        [
+          "321件",
+          "325件",
+          "4件",
+          "96件",
+          "92件",
+          "377件",
+          "372件"
+        ]
+      ],
+      [
+        "main",
+        384,
+        "R.mn.CINO.sole_top, Q.mn.bang_rank; lower bound",
+        "sequence",
+        [
+          "289件",
+          "362件",
+          "21件",
+          "12件",
+          "362件",
+          "12件",
+          "73件",
+          "61件"
+        ]
+      ],
+      [
+        "main",
+        388,
+        "R.bo.profile.P/R",
+        "sequence",
+        [
+          "106",
+          "73.5",
+          "68.5",
+          "+0.1071",
+          "−0.0334"
+        ]
+      ],
+      [
+        "main",
+        390,
+        "B.bo.P/R",
+        "sequence",
+        [
+          "0",
+          "+0.002644",
+          "+0.000212",
+          "0"
+        ]
+      ],
+      [
+        "main",
+        392,
+        "R.bo.profile.by_reference_in_body",
+        "sequence",
+        [
+          "31件",
+          "−0.1479",
+          "469件",
+          "+0.0250"
+        ]
+      ],
+      [
+        "main",
+        394,
+        "R.numbers",
+        "sequence",
+        [
+          "1",
+          "272件"
+        ]
+      ],
+      [
+        "main",
+        396,
+        "Q.mn.numbers, N.mn.all.lost_both_up_unmatched_before",
+        "sequence",
+        [
+          "28件",
+          "18件",
+          "18件",
+          "9件",
+          "9件"
+        ]
+      ],
+      [
+        "main",
+        402,
+        "R.mn.profile.after.flags, eval.generate",
+        "sequence",
+        [
+          "21件",
+          "20件",
+          "20件",
+          "384"
+        ]
+      ],
+      [
+        "main",
+        404,
+        "D.mn.choice_transitions, eval.generate",
+        "sequence",
+        [
+          "36件",
+          "5件",
+          "31件",
+          "33件",
+          "3件",
+          "33件",
+          "8"
+        ]
+      ],
+      [
+        "main",
+        406,
+        "R.mn.profile.after.flags",
+        "sequence",
+        [
+          "33件",
+          "67件",
+          "34件",
+          "44件",
+          "14件"
+        ]
+      ],
+      [
+        "main",
+        408,
+        "D.mn.cap_transitions, L.raw_reference_tokens",
+        "sequence",
+        [
+          "82件",
+          "25件",
+          "94",
+          "157",
+          "62",
+          "384",
+          "14件"
+        ]
+      ],
+      [
+        "main",
+        410,
+        "S.paired_article_input_difference, by_correct_position.with_article",
+        "sequence",
+        [
+          "1",
+          "2",
+          "4",
+          "69.15",
+          "61.80",
+          "65.55 pp",
+          "1",
+          "74.8%",
+          "3",
+          "97.6%"
+        ]
+      ],
+      [
+        "main",
+        414,
+        "H.mn.evaluation.linked, Xu 2025",
+        "phrases",
+        [
+          "177件"
+        ]
+      ],
+      [
+        "main",
+        416,
+        "data.max_sequence_tokens, L.raw_body_tokens.median",
+        "sequence",
+        [
+          "1,024",
+          "2,337",
+          "2,705",
+          "2,582.5"
+        ]
+      ],
+      [
+        "main",
+        426,
+        "AI.examples",
+        "sequence",
+        [
+          "12"
+        ]
+      ],
+      [
+        "main",
+        432,
+        "train, main",
+        "sequence",
+        [
+          "900件",
+          "500記事"
+        ]
+      ],
+      [
+        "main",
+        434,
+        "M.selection_accuracy, D.mn.choice_transitions, R.mn.profile",
+        "sequence",
+        [
+          "+1.6",
+          "−0.6",
+          "+1.0 pp",
+          "0",
+          "5件",
+          "31件",
+          "33件",
+          "33件",
+          "67件",
+          "3件"
+        ]
+      ],
+      [
+        "main",
+        436,
+        "M.mean_article_chrF, B.F1, R.own_minus_similar",
+        "sequence",
+        [
+          "0"
+        ]
+      ],
+      [
+        "main",
+        438,
+        "Q.mn.bang_rank/numbers",
+        "sequence",
+        [
+          "21件",
+          "12件",
+          "4",
+          "28件",
+          "18件"
+        ]
+      ],
+      [
+        "main",
+        526,
+        "metric, before/after.languages.truncated",
+        "phrases",
+        [
+          "hfl/cino-base-v2",
+          "4e4eb5114da7a9eef6e3bcdeb997c20090afb4e8",
+          "第12層",
+          "0.3.13",
+          "float32",
+          "2スレッド",
+          "バッチサイズ4",
+          "seed 42",
+          512,
+          "各1,500件",
+          "切り詰めは0件"
+        ]
+      ],
+      [
+        "main",
+        539,
+        "O.identity, O.number_string_changed, metric.controls",
+        "sequence",
+        [
+          "10件",
+          "30件",
+          "3件",
+          "1"
+        ]
+      ]
+    ]
+  },
+  "citation_lines_by_bib_key": {
+    "people2014-minority-editions": [
+      13
+    ],
+    "cac2017-headlines": [
+      13
+    ],
+    "dettmers-etal-2023-qlora": [
+      45,
+      106
+    ],
+    "dor2003-newspaper": [
+      11,
+      424
+    ],
+    "he-etal-2023-blind": [
+      57
+    ],
+    "hu-etal-2021-lora": [
+      45,
+      106
+    ],
+    "pohle-thiel2020-digital-sovereignty": [
+      428
+    ],
+    "popovic-2015-chrf": [
+      53,
+      134
+    ],
+    "qwen3-14b-model-card": [
+      47,
+      104
+    ],
+    "su-etal-2026-reinforcement": [
+      39
+    ],
+    "unesco2025-multilingualism-roadmap": [
+      428
+    ],
+    "xu-etal-2025-cmhg": [
+      19,
+      35,
+      37,
+      77,
+      81,
+      414
+    ],
+    "yang-etal-2022-cino": [
+      55
+    ],
+    "zhang-etal-2025-milic": [
+      61
+    ],
+    "zhang-etal-2020-bertscore": [
+      55
+    ],
+    "zheng-etal-2024-selectors": [
+      63
+    ]
+  },
+  "relative_link_occurrences": {
+    "paper/卒業論文.md": 39,
+    "paper/要旨.md": 0,
+    "README.md": 34,
+    "paper/README.md": 12,
+    "experiments/README.md": 16,
+    "docs/研究設計_確定版.md": 43,
+    "docs/研究実行仕様書.md": 18,
+    "docs/進捗管理.md": 49,
+    "docs/仮完成_再開手順.md": 15,
+    "docs/文献調査.md": 12,
+    "results/cmhg_reference_checks_v1.md": 7,
+    "experiments/cmhg_reference_checks_v1/README.md": 2
+  }
+}

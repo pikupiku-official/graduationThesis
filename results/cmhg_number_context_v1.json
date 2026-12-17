@@ -1,0 +1,99 @@
+{
+  "analysis": "89eee422d5078e7c95e6cb35fe5f2dbed816219a68f8da2f17677e0aef2e2f3a",
+  "base": "af25edfeb1abdd7e5e7716e4b103f419cf490e18a774f3d9811fb8103c4f9e1a",
+  "previous": "e5f1094cc8cfc62fdf2dd61697dee7e6fecc9cf20f5cf6f73f71202c203de2fc",
+  "scope": "Descriptive only. Unmatched = at least one exact Unicode decimal string absent in the body.",
+  "restricted": "Both generations below budget, at least one Unicode letter each, no ASCII ! or U+FFFD.",
+  "languages": {
+    "bo": {
+      "all": {
+        "n": 500,
+        "reference_any_digit": 50,
+        "reference_unmatched": 14,
+        "before_digit": 97,
+        "before_unmatched": 2,
+        "after_digit": 47,
+        "after_unmatched": 0,
+        "target": 36,
+        "lost": 8,
+        "lost_both_up": 1,
+        "lost_both_up_no_digits_after": 1,
+        "lost_both_up_unmatched_before": 0
+      },
+      "restricted": {
+        "n": 429,
+        "reference_any_digit": 44,
+        "reference_unmatched": 13,
+        "before_digit": 86,
+        "before_unmatched": 2,
+        "after_digit": 40,
+        "after_unmatched": 0,
+        "target": 31,
+        "lost": 7,
+        "lost_both_up": 0,
+        "lost_both_up_no_digits_after": 0,
+        "lost_both_up_unmatched_before": 0
+      }
+    },
+    "mn": {
+      "all": {
+        "n": 500,
+        "reference_any_digit": 89,
+        "reference_unmatched": 11,
+        "before_digit": 278,
+        "before_unmatched": 44,
+        "after_digit": 68,
+        "after_unmatched": 0,
+        "target": 79,
+        "lost": 28,
+        "lost_both_up": 18,
+        "lost_both_up_no_digits_after": 15,
+        "lost_both_up_unmatched_before": 9
+      },
+      "restricted": {
+        "n": 314,
+        "reference_any_digit": 54,
+        "reference_unmatched": 7,
+        "before_digit": 148,
+        "before_unmatched": 17,
+        "after_digit": 47,
+        "after_unmatched": 0,
+        "target": 47,
+        "lost": 12,
+        "lost_both_up": 8,
+        "lost_both_up_no_digits_after": 7,
+        "lost_both_up_unmatched_before": 4
+      }
+    },
+    "ug": {
+      "all": {
+        "n": 500,
+        "reference_any_digit": 133,
+        "reference_unmatched": 8,
+        "before_digit": 194,
+        "before_unmatched": 6,
+        "after_digit": 139,
+        "after_unmatched": 1,
+        "target": 126,
+        "lost": 27,
+        "lost_both_up": 7,
+        "lost_both_up_no_digits_after": 4,
+        "lost_both_up_unmatched_before": 1
+      },
+      "restricted": {
+        "n": 474,
+        "reference_any_digit": 128,
+        "reference_unmatched": 7,
+        "before_digit": 185,
+        "before_unmatched": 6,
+        "after_digit": 133,
+        "after_unmatched": 1,
+        "target": 122,
+        "lost": 27,
+        "lost_both_up": 7,
+        "lost_both_up_no_digits_after": 4,
+        "lost_both_up_unmatched_before": 1
+      }
+    }
+  }
+}
